@@ -2,6 +2,11 @@ import os
 import json
 import httpx
 
+def _chunks(seq, n):
+    for i in range(0, len(seq), n):
+        yield seq[i:i + n]
+
+
 CATEGORIES = ["Politics", "National", "Sports", "Business", "Technology", "Other"]
 
 
@@ -207,20 +212,26 @@ def summarize(stories):
     if api_key:
         try:
             print(f"[summarize] using primary {provider} / {model}")
-            result = _call_llm(provider, base_url, model, api_key, stories)
+            result = []
+            for chunk in _chunks(stories, 5):
+                result.extend(_call_llm(provider, base_url, model, api_key, chunk))
             used_provider = (provider, base_url, model, api_key)
         except Exception as e:
             print(f"[summarize] primary failed ({provider}): {e}")
+            result = None
 
     # fallback provider
     if result is None and fb:
         f_provider, f_url, f_model, f_key = fb
         try:
             print(f"[summarize] using fallback {f_provider} / {f_model}")
-            result = _call_llm(f_provider, f_url, f_model, f_key, stories)
+            result = []
+            for chunk in _chunks(stories, 5):
+                result.extend(_call_llm(f_provider, f_url, f_model, f_key, chunk))
             used_provider = (f_provider, f_url, f_model, f_key)
         except Exception as e:
             print(f"[summarize] fallback failed ({f_provider}): {e}")
+            result = None
 
     if result is None:
         print("[summarize] all providers failed; using RSS snippets")
@@ -238,7 +249,9 @@ def summarize(stories):
             p, u, m, k = used_provider
             try:
                 print(f"[summarize] retrying {len(bad_idx)} weak items with {p}")
-                retry_res = _call_llm(p, u, m, k, bad_stories)
+                retry_res = []
+                for chunk in _chunks(bad_stories, 5):
+                    retry_res.extend(_call_llm(p, u, m, k, chunk))
             except Exception as e:
                 print(f"[summarize] retry failed: {e}")
         if retry_res:
