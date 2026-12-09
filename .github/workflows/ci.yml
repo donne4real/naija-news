@@ -17,7 +17,7 @@ jobs:
       - name: Install dependencies
         run: |
           pip install -r requirements.txt
-          pip install pytest ruff
+          pip install pytest ruff pyyaml
       - name: Lint
         run: ruff check src tests
       - name: Run unit tests

@@ -1,0 +1,44 @@
+name: Digest freshness check
+
+# GitHub only emails when a run *fails*. If the scheduled run never fires (as on
+# 2026-12-03) nothing is sent, so this independent check opens an issue instead.
+on:
+  schedule:
+    - cron: "30 14 * * *"   # after the 01:00 and 13:00 UTC digest runs
+  workflow_dispatch:
+    inputs:
+      max_age_hours:
+        description: "Override the age limit (use 1 to test the issue-opening path)"
+        required: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check newest digest age
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MAX_AGE_HOURS: ${{ inputs.max_age_hours || '36' }}
+        run: |
+          set -euo pipefail
+          latest=$(ls public/digests/*.html | sed 's#.*/##; s#\.html##' | sort | tail -1)
+          age_h=$(( ( $(date -u +%s) - $(date -u -d "$latest 00:00:00" +%s) ) / 3600 ))
+          echo "newest digest: $latest (${age_h}h old, limit ${MAX_AGE_HOURS}h)"
+          title="No new digest published in over ${MAX_AGE_HOURS}h"
+          open=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
+          if [ "$age_h" -gt "$MAX_AGE_HOURS" ]; then
+            if [ -z "$open" ]; then
+              gh issue create --title "$title" \
+                --body "The newest digest is **$latest** (${age_h}h old). The scheduled runs may have been skipped or failed. Check [Actions](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/workflows/digest.yml) and run the workflow manually if needed."
+            else
+              echo "Issue #$open already open"
+            fi
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --comment "Fresh digest ($latest) found; closing."
+          fi

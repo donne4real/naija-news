@@ -105,7 +105,7 @@ def main():
     log.info(f"[run] {len(stories)} unique stories")
 
     # filter out stories already published on previous days
-    seen_path = os.path.join(base, "published.json")
+    seen_path = os.getenv("PUBLISHED_FILE") or os.path.join(base, "published.json")
     seen = load_seen(seen_path)
     seen_norm = {dedup.normalize_url(u) for u in seen}
     before = len(stories)
