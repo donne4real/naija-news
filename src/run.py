@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from dotenv import load_dotenv
 load_dotenv()
 
-from src import sites, fetch, dedup, enrich, summarize, render, publish, fx
+from src import sites, fetch, dedup, enrich, summarize, render, publish, fx, fuel
 import logging
 
 from src.config import CATEGORIES, env_int, log
@@ -171,6 +171,7 @@ def main():
     log.info(f"[run] balanced to {len(summarized)} items: { {c: n for c, n in counts.items() if n} }")
 
     rates = fx.get_rates()
+    rates["fuel"] = fuel.get_prices()
     log.info(f"[run] fx: {rates}")
 
     render.render_all(summarized, date_str, out_path, fx=rates)

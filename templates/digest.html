@@ -59,6 +59,15 @@ body.dark input{background:#1e1e1e;color:#e6e6e6;border-color:#444}
   </div>
   {% endif %}
 
+  {% if fx and fx.fuel %}
+  <div class="fx">
+    <span>⛽ <b>Fuel (₦/litre):</b></span>
+    {% if fx.fuel.petrol %}<span>Petrol {{ "{:,.0f}".format(fx.fuel.petrol) }}</span>{% endif %}
+    {% if fx.fuel.diesel %}<span>Diesel {{ "{:,.0f}".format(fx.fuel.diesel) }}</span>{% endif %}
+    <span style="color:#6b6b6b;font-size:12px">(as of {{ fx.fuel.updated }}{% if fx.fuel.source %} · {{ fx.fuel.source }}{% endif %})</span>
+  </div>
+  {% endif %}
+
   {% for cat in categories %}
   <div class="section">
     <h2>{{ cat }}</h2>

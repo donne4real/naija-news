@@ -23,6 +23,9 @@ Optionally override `LLM_BASE_URL`, `LLM_MODEL`, `LLM_API_KEY`. Provider-specifi
 - `SITE_URL`: public site URL used in the RSS feed, sitemap and canonical links.
 - `DIGEST_SIZE`, `MAX_PER_CATEGORY`, `TOP_N`, `FEED_CAP`, `DEDUP_THRESHOLD`, `RANK_*`: see `.env.example`.
 
+## Fuel-price strip
+There is no reliable free API for Nigerian pump prices, so edit `data/fuel.json` (`petrol`, `diesel` in NGN/litre, `updated` as YYYY-MM-DD, optional `source`) when prices change. The strip is hidden while values are empty or older than 45 days (`FUEL_MAX_AGE_DAYS`). Env vars `FUEL_PETROL_NGN`, `FUEL_DIESEL_NGN`, `FUEL_UPDATED` override the file.
+
 ## Configure GitHub Actions secrets
 OPENAI_API_KEY, OPENAI_MODEL, RESEND_* (optional), CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, PAGES_PROJECT_NAME.
 

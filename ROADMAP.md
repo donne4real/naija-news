@@ -6,6 +6,7 @@
 - [x] Categories (incl. Entertainment), per-category cap, relevance/clickbait filter
 - [x] Archive, search, RSS feed, sitemap, robots, canonical/OG tags, 404 page, dark mode
 - [x] Tests + CI (pytest, ruff), Dependabot, retries, parallel fetching
+- [x] Fuel-price strip (manual `data/fuel.json`, auto-hides when stale)
 - [x] Security pass: escaped search/email output, safe links, per-recipient email
 
 ## Next (needs you)
@@ -15,6 +16,6 @@
 
 ## Ideas
 - Embedding-based dedup/ranking; "story timeline" for follow-up coverage
-- Pidgin / Yoruba summaries; WhatsApp channel broadcast; fuel-price strip next to FX
+- Pidgin / Yoruba summaries; WhatsApp channel broadcast
 - Sharded search index (Pagefind) once the archive is large
 - One-click unsubscribe with a real subscriber store
