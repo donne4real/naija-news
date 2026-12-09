@@ -30,12 +30,12 @@ jobs:
           latest=$(ls public/digests/*.html | sed 's#.*/##; s#\.html##' | sort | tail -1)
           age_h=$(( ( $(date -u +%s) - $(date -u -d "$latest 00:00:00" +%s) ) / 3600 ))
           echo "newest digest: $latest (${age_h}h old, limit ${MAX_AGE_HOURS}h)"
-          title="No new digest published in over ${MAX_AGE_HOURS}h"
+          title="Digest is stale: no new digest published recently"
           open=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
           if [ "$age_h" -gt "$MAX_AGE_HOURS" ]; then
             if [ -z "$open" ]; then
               gh issue create --title "$title" \
-                --body "The newest digest is **$latest** (${age_h}h old). The scheduled runs may have been skipped or failed. Check [Actions](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/workflows/digest.yml) and run the workflow manually if needed."
+                --body "The newest digest is **$latest** (${age_h}h old; limit ${MAX_AGE_HOURS}h). The scheduled runs may have been skipped or failed. Check [Actions](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/workflows/digest.yml) and run the workflow manually if needed."
             else
               echo "Issue #$open already open"
             fi
