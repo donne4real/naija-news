@@ -37,6 +37,8 @@ let INDEX=[];
 fetch('search-index.json').then(r=>r.json()).then(d=>{INDEX=d;render('');}).catch(()=>{document.getElementById('results').textContent='No search index.';});
 const q=document.getElementById('q');
 q.addEventListener('input',()=>render(q.value.trim().toLowerCase()));
+function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function safeUrl(u){return /^https?:\/\//i.test(u||'')?u:'';}
 function render(term){
   const res=document.getElementById('results');
   const matches=INDEX.filter(it=>{
@@ -47,10 +49,10 @@ function render(term){
   if(!matches.length){res.innerHTML='<p style="color:#888">No matches.</p>';return;}
   res.innerHTML=matches.map(it=>`
     <div class="card">
-      <h3>${it.title}</h3>
-      <div class="sources">${(it.sources||[]).join(', ')} · ${it.date} · ${it.category}</div>
-      <div class="summary">${it.summary}</div>
-      ${it.url?`<p><a href="${it.url}" target="_blank" rel="noopener">Read original →</a></p>`:''}
+      <h3>${esc(it.title)}</h3>
+      <div class="sources">${esc((it.sources||[]).join(', '))} · ${esc(it.date)} · ${esc(it.category)}</div>
+      <div class="summary">${esc(it.summary)}</div>
+      ${safeUrl(it.url)?`<p><a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">Read original →</a></p>`:''}
     </div>`).join('');
 }
 </script>

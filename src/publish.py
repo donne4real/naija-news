@@ -1,4 +1,5 @@
 import os
+import html
 import httpx
 
 CATEGORIES = ["Politics", "National", "Sports", "Business", "Technology", "Other"]
@@ -12,6 +13,15 @@ def _group(items):
             cat = "National"
         g[cat].append(it)
     return g
+
+
+def _e(v):
+    return html.escape(str(v or ""), quote=True)
+
+
+def _safe_url(u):
+    u = str(u or "")
+    return u if u.lower().startswith(("http://", "https://")) else "#"
 
 
 def _build_html(items, date_str, fx):
@@ -36,12 +46,12 @@ def _build_html(items, date_str, fx):
         parts.append(f"<h2 style='color:#008751;border-bottom:2px solid #008751;padding-bottom:4px'>{cat}</h2>")
         for it in g[cat]:
             parts.append("<div style='background:#fff;border:1px solid #eee;border-radius:8px;padding:14px;margin:10px 0'>")
-            parts.append(f"<h3 style='margin:0 0 6px;font-size:16px'>{it['title']}</h3>")
-            parts.append(f"<div style='font-size:12px;color:#888;margin-bottom:8px'>{', '.join(it['sources'])}</div>")
-            parts.append(f"<p style='line-height:1.6;margin:6px 0'>{it['summary']}</p>")
+            parts.append(f"<h3 style='margin:0 0 6px;font-size:16px'>{_e(it['title'])}</h3>")
+            parts.append(f"<div style='font-size:12px;color:#888;margin-bottom:8px'>{_e(', '.join(it['sources']))}</div>")
+            parts.append(f"<p style='line-height:1.6;margin:6px 0'>{_e(it['summary'])}</p>")
             if it.get("why"):
-                parts.append(f"<div style='background:#eaf5ef;padding:8px 12px;border-left:4px solid #FFC107;margin:8px 0;font-size:14px'><b>Why it matters:</b> {it['why']}</div>")
-            parts.append(f"<p style='margin:6px 0'><a href='{it['link']}' style='color:#008751'>Read original →</a></p>")
+                parts.append(f"<div style='background:#eaf5ef;padding:8px 12px;border-left:4px solid #FFC107;margin:8px 0;font-size:14px'><b>Why it matters:</b> {_e(it['why'])}</div>")
+            parts.append(f"<p style='margin:6px 0'><a href='{_e(_safe_url(it['link']))}' style='color:#008751'>Read original →</a></p>")
             parts.append("</div>")
 
     parts.append("<p style='font-size:12px;color:#888;margin-top:20px'>Naija News Digest · Automated daily roundup.</p>")
