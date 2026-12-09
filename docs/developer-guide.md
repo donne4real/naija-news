@@ -137,6 +137,8 @@ See `.env.example`. Key groups:
 
 ## 10. Testing / dry runs
 
+`RERENDER_ONLY=1 python -m src.run` rebuilds all pages from `public/digests/*.json` without any network use. `tests/test_e2e.py` runs the whole pipeline with mocked feeds/LLM and also executes the workflow's real commit script in a throwaway git repo (needs `pyyaml`, `bash`, `git`).
+
 Automated tests live in `tests/` (`python -m pytest`); CI also runs `ruff check src tests` on every push/PR. Dependabot opens weekly dependency PRs. To dry-run the pipeline safely:
 - `python3 -m src.run` — skips if today's digest exists.
 - `FORCE_RUN=1 OUT_DIR=/tmp/out RESEND_API_KEY= BEEHIIV_API_KEY= python3 -m src.run` — forces a full run into a scratch folder without sending email. (It still appends to `published.json`; `git checkout published.json` afterwards.)
