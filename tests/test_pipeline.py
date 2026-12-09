@@ -291,3 +291,21 @@ def test_drop_near_duplicates_removes_followups_but_keeps_distinct_stories():
     ]
     out = run.drop_near_duplicates(items)
     assert [i["link"] for i in out] == ["https://x.ng/1", "https://x.ng/3", "https://x.ng/4"]
+
+
+def test_pages_have_valid_json_ld_and_accessible_markup(tmp_path):
+    import re
+    items = [{"title": 'Quote " and <b>tag</b>', "sources": ["A"], "link": "https://x.ng/1?a=1&b=2",
+              "published": "2026-12-09T01:00:00+00:00", "summary": "A summary long enough to display.",
+              "why": "w", "category": "National"}]
+    render.render_all(items, "2026-12-09", str(tmp_path))
+    for page in ("index.html", "digests/2026-12-09.html"):
+        html = (tmp_path / page).read_text(encoding="utf-8")
+        blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+        assert len(blocks) == 1
+        data = json.loads(blocks[0])
+        assert data["mainEntity"]["itemListElement"][0]["url"] == "https://x.ng/1?a=1&b=2"
+        assert "</script>" not in blocks[0] and "<b>" not in blocks[0]   # tojson escapes markup
+        assert 'role="main"' in html and "prefers-color-scheme" in html
+    search = (tmp_path / "search.html").read_text(encoding="utf-8")
+    assert 'aria-label="Search past stories"' in search

@@ -182,3 +182,18 @@ def test_workflow_commit_step_pushes_even_with_unstaged_files_and_a_moved_remote
                    capture_output=True, text=True)
     log = _git(bare, "log", "--format=%s", "main")
     assert "Archive digest" in log and "concurrent" in log
+
+
+def test_rerender_rebuilds_pages_from_saved_digests_without_network(tmp_path):
+    out = tmp_path / "public"
+    items = [{"title": "Saved story", "sources": ["A"], "link": "https://x.ng/1", "published": "2026-12-01T00:00:00+00:00",
+              "summary": "A saved summary that is long enough to show.", "why": "w", "category": "National"}]
+    ddir = out / "digests"
+    ddir.mkdir(parents=True)
+    for d in ("2026-12-01", "2026-12-02"):
+        (ddir / f"{d}.json").write_text(json.dumps({"date": d, "fx": {}, "items": items}), encoding="utf-8")
+    with patch("requests.get", side_effect=AssertionError("network used")), patch("httpx.post", side_effect=AssertionError("network used")):
+        assert run.rerender(str(out)) == 2
+    assert (out / "digests" / "2026-12-01.html").is_file() and (out / "digests" / "2026-12-02.html").is_file()
+    assert "Saved story" in (out / "index.html").read_text(encoding="utf-8")
+    assert "2026-12-02" in (out / "digest.json").read_text(encoding="utf-8")   # newest wins the homepage

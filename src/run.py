@@ -103,11 +103,33 @@ def balance(items, cap, per_cat):
     return balanced, counts
 
 
+def rerender(out_path):
+    """Rebuild every page from the saved digest JSON files (no fetching, no LLM).
+
+    Used to roll out template/SEO changes immediately instead of waiting for the
+    next daily run. Dates are rendered oldest to newest so the last one wins index.html.
+    """
+    ddir = os.path.join(out_path, "digests")
+    dates = sorted(f[:-5] for f in os.listdir(ddir) if f.endswith(".json")) if os.path.isdir(ddir) else []
+    if not dates:
+        log.warning("[run] nothing to re-render: no digest JSON files found")
+        return 0
+    for d in dates:
+        with open(os.path.join(ddir, f"{d}.json"), encoding="utf-8") as fh:
+            data = json.load(fh)
+        render.render_all(data.get("items", []), d, out_path, fx=data.get("fx"))
+    log.info(f"[run] re-rendered {len(dates)} digests (latest {dates[-1]})")
+    return len(dates)
+
+
 def main():
     logging.basicConfig(level=logging.INFO, format="%(message)s")
     date_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     out_path = os.path.join(base, OUT_DIR)
+    if os.getenv("RERENDER_ONLY"):
+        rerender(out_path)
+        return
     digest_file = os.path.join(out_path, "digests", f"{date_str}.html")
 
     # skip if today's digest already exists (avoid overwriting / repeats)
