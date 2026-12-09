@@ -1,8 +1,21 @@
 import os
 import re
 from datetime import datetime, timezone
+from urllib.parse import urlsplit
 
 STOP = set("the a an and or of in to for on at with by is are was were be been being this that these those from as it its".split())
+
+
+def normalize_url(url):
+    """Canonical form of a story URL: no scheme, www, query, fragment or trailing slash."""
+    try:
+        parts = urlsplit((url or "").strip())
+    except ValueError:
+        return (url or "").strip().lower()
+    host = parts.netloc.lower()
+    if host.startswith("www."):
+        host = host[4:]
+    return f"{host}{parts.path.rstrip('/')}".lower()
 
 
 def _tokens(title):
@@ -58,9 +71,13 @@ def dedup(items, threshold=None):
 
 def rank(stories, top_n=5):
     now = datetime.now(timezone.utc)
+    source_weight = float(os.getenv("RANK_SOURCE_WEIGHT") or "2")
+    recency_hours = float(os.getenv("RANK_RECENCY_HOURS") or "48")
+    if recency_hours <= 0:
+        recency_hours = 48.0
     def score(s):
         hours = max((now - s["published"]).total_seconds() / 3600.0, 0)
-        recency = max(0, 48 - hours) / 48.0
-        return len(s["sources"]) * 2 + recency
+        recency = max(0, recency_hours - hours) / recency_hours
+        return len(s["sources"]) * source_weight + recency
     stories.sort(key=score, reverse=True)
     return stories[:top_n]

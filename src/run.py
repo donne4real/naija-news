@@ -35,11 +35,14 @@ def main():
     seen = set()
     if os.path.exists(seen_path):
         try:
-            seen = set(json.load(open(seen_path)))
-        except Exception:
+            with open(seen_path, encoding="utf-8") as fh:
+                seen = set(json.load(fh))
+        except Exception as e:
+            print(f"[run] WARNING: could not read published.json ({e}); starting empty")
             seen = set()
+    seen_norm = {dedup.normalize_url(u) for u in seen}
     before = len(stories)
-    stories = [s for s in stories if s.get("link") not in seen]
+    stories = [s for s in stories if dedup.normalize_url(s.get("link")) not in seen_norm]
     print(f"[run] filtered {before - len(stories)} already-published stories; {len(stories)} remain")
 
     top = dedup.rank(stories, top_n=int(os.getenv("TOP_N") or "24"))
@@ -50,53 +53,70 @@ def main():
     # inject up to 3 tech stories if not already present
     existing_links = {s["link"] for s in top}
     injected = 0
+    tech_to_inject = []
     for tc in tech_candidates:
-        if tc["link"] not in existing_links and injected < 3:
-            top = top[:-1] + [tc]
+        if tc["link"] not in existing_links and len(tech_to_inject) < 3:
+            tech_to_inject.append(tc)
             existing_links.add(tc["link"])
-            injected += 1
-    print(f"[run] top {len(top)} selected")
+    if tech_to_inject:
+        top = top[:len(top) - len(tech_to_inject)] + tech_to_inject
+        injected = len(tech_to_inject)
+    print(f"[run] top {len(top)} selected (injected {injected} tech)")
 
     for s in top:
         s["article_text"] = enrich.fetch_article_text(s["link"])
 
     summarized = summarize.summarize(top)
 
+    # TechCabal stories are technology coverage; keep them out of Business/Other buckets
+    for it in summarized:
+        if "TechCabal" in (it.get("sources") or []) and it.get("category") != "Technology":
+            it["category"] = "Technology"
+
     cap = int(os.getenv("DIGEST_SIZE") or "15")
     cats = ["Politics", "National", "Sports", "Business", "Technology", "Other"]
     balanced = []
     counts = {c: 0 for c in cats}
-    per_cat = int(os.getenv('MAX_PER_CATEGORY') or str(max(1, cap // len(cats))))
-    # first pass: take up to per_cat from each category
-    for cat in cats:
-        for it in summarized:
-            if it.get("category", "National") == cat and counts[cat] < per_cat and len(balanced) < cap:
-                balanced.append(it)
-                counts[cat] += 1
-    # second pass: fill remaining slots
-    for it in summarized:
-        if it not in balanced and len(balanced) < cap:
-            balanced.append(it)
-            c = it.get("category", "National")
-            if c in counts:
-                counts[c] += 1
+    balanced_links = set()
+    per_cat = int(os.getenv('MAX_PER_CATEGORY') or "3")
+    # round-robin selection with a hard per-category cap so no single
+    # category (e.g. Politics) can dominate the final digest
+    while len(balanced) < cap:
+        added = False
+        for cat in cats:
+            if len(balanced) >= cap:
+                break
+            for it in summarized:
+                link = it.get("link")
+                if (it.get("category", "National") == cat
+                        and link not in balanced_links
+                        and counts.get(cat, 0) < per_cat):
+                    balanced.append(it)
+                    balanced_links.add(link)
+                    counts[cat] = counts.get(cat, 0) + 1
+                    added = True
+                    break
+        if not added:
+            break
     summarized = balanced
     print(f"[run] balanced to {len(summarized)} items: { {c:counts[c] for c in cats} }")
-
-    # record published links
-    new_links = [it.get("link") for it in summarized if it.get("link")]
-    seen.update(new_links)
-    try:
-        json.dump(sorted(seen), open(seen_path, "w"), indent=2)
-        print(f"[run] recorded {len(new_links)} new links in published.json")
-    except Exception as e:
-        print(f"[run] could not save published.json: {e}")
 
     rates = fx.get_rates()
     print(f"[run] fx: {rates}")
 
     render.render_all(summarized, date_str, out_path, fx=rates)
     print(f"[run] rendered to {out_path}")
+
+    # record published links only after a successful render, so a crash
+    # earlier in the run does not permanently burn these stories
+    new_links = [it.get("link") for it in summarized if it.get("link")]
+    seen.update(new_links)
+    try:
+        with open(seen_path, "w", encoding="utf-8") as fh:
+            json.dump(sorted(seen), fh, indent=2)
+        print(f"[run] recorded {len(new_links)} new links in published.json")
+    except Exception as e:
+        print(f"[run] could not save published.json: {e}")
 
     publish.publish_all(summarized, date_str, fx=rates)
     print("[run] done")

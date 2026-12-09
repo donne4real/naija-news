@@ -141,3 +141,19 @@ def test_publish_html_and_resend_mock(monkeypatch):
         sent_json = mock_post.call_args.kwargs["json"]
         assert sent_json["to"] == ["reader@example.com"]
         assert "2026-11-23" in sent_json["subject"]
+
+
+def test_normalize_url_collapses_variants():
+    a = dedup.normalize_url("https://www.punchng.com/story-1/?utm_source=x#top")
+    b = dedup.normalize_url("http://punchng.com/story-1")
+    assert a == b == "punchng.com/story-1"
+
+
+def test_email_html_escapes_untrusted_text():
+    items = [{
+        "title": "<script>alert(1)</script>", "sources": ["A"], "summary": "<img src=x onerror=1>",
+        "why": "<b>x</b>", "link": "javascript:alert(1)", "category": "National",
+    }]
+    out = publish._build_html(items, "2026-12-09", None)
+    assert "<script>" not in out and "<img" not in out
+    assert "javascript:" not in out

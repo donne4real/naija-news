@@ -42,7 +42,7 @@ GitHub sometimes starts scheduled jobs 5–20 minutes late; that's normal. The d
 | `BEEHIIV_SUBSCRIBE_URL` | your publication's subscribe page | `.env` + GitHub secret |
 | `RESEND_API_KEY` / `RESEND_FROM` / `RESEND_TO` | resend.com (optional fallback) | `.env` + GitHub secret |
 
-Tuning vars (optional, defaults shown): `DEDUP_THRESHOLD=0.45`, `RANK_SOURCE_WEIGHT=2`, `RANK_RECENCY_HOURS=48`, `TOP_N=24`, `DIGEST_SIZE=15`, `MAX_PER_CATEGORY=3`.
+Tuning vars (optional, defaults shown): `DEDUP_THRESHOLD=0.45`, `RANK_SOURCE_WEIGHT=2`, `RANK_RECENCY_HOURS=48`, `TOP_N=24`, `DIGEST_SIZE=15`, `MAX_PER_CATEGORY=3`, `FEED_CAP=30`.
 
 - **`.env` is git-ignored** and must never be committed or shared. Keep a copy in a password manager.
 - GitHub secrets live at **repo → Settings → Secrets and variables → Actions**. GitHub never shows a secret's value again; you can only replace it.
