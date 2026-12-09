@@ -9,8 +9,79 @@ from dotenv import load_dotenv
 load_dotenv()
 
 from src import sites, fetch, dedup, enrich, summarize, render, publish, fx
+from src.config import CATEGORIES, env_int
 
 OUT_DIR = os.getenv("OUT_DIR") or "public"
+
+
+def load_seen(path):
+    if not os.path.exists(path):
+        return set()
+    try:
+        with open(path, encoding="utf-8") as fh:
+            return set(json.load(fh))
+    except Exception as e:
+        print(f"[run] WARNING: could not read published.json ({e}); starting empty")
+        return set()
+
+
+def save_seen(path, seen):
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(sorted(seen), fh, indent=2)
+
+
+def inject_tech(top, stories, limit=3, tech_sources=frozenset({"TechCabal"})):
+    """Make sure tech outlets are represented: swap up to `limit` tech stories into the tail."""
+    candidates = sorted((s for s in stories if tech_sources & set(s["sources"])),
+                        key=lambda x: x["published"], reverse=True)
+    existing = {s["link"] for s in top}
+    extra = []
+    for tc in candidates:
+        if tc["link"] not in existing and len(extra) < limit:
+            extra.append(tc)
+            existing.add(tc["link"])
+    if extra:
+        top = top[:len(top) - len(extra)] + extra
+    return top, len(extra)
+
+
+def filter_quality(items, min_relevance):
+    """Drop clickbait and stories with little Nigerian relevance; strip scoring fields."""
+    kept = [it for it in items
+            if not it.get("clickbait") and it.get("relevance", 10) >= min_relevance]
+    dropped = len(items) - len(kept)
+    # never filter down to nothing: if the model was over-harsh, keep the originals
+    if len(kept) < max(3, len(items) // 3):
+        print(f"[run] quality filter too aggressive ({len(kept)}/{len(items)}); keeping all")
+        kept = list(items)
+        dropped = 0
+    for it in kept:
+        it.pop("relevance", None)
+        it.pop("clickbait", None)
+    return kept, dropped
+
+
+def balance(items, cap, per_cat):
+    """Round-robin across categories with a hard per-category cap (no backfill by design)."""
+    balanced, links = [], set()
+    counts = {c: 0 for c in CATEGORIES}
+    while len(balanced) < cap:
+        added = False
+        for cat in CATEGORIES:
+            if len(balanced) >= cap:
+                break
+            for it in items:
+                link = it.get("link")
+                if (it.get("category", "National") == cat
+                        and link not in links and counts[cat] < per_cat):
+                    balanced.append(it)
+                    links.add(link)
+                    counts[cat] += 1
+                    added = True
+                    break
+        if not added:
+            break
+    return balanced, counts
 
 
 def main():
@@ -32,74 +103,26 @@ def main():
 
     # filter out stories already published on previous days
     seen_path = os.path.join(base, "published.json")
-    seen = set()
-    if os.path.exists(seen_path):
-        try:
-            with open(seen_path, encoding="utf-8") as fh:
-                seen = set(json.load(fh))
-        except Exception as e:
-            print(f"[run] WARNING: could not read published.json ({e}); starting empty")
-            seen = set()
+    seen = load_seen(seen_path)
     seen_norm = {dedup.normalize_url(u) for u in seen}
     before = len(stories)
     stories = [s for s in stories if dedup.normalize_url(s.get("link")) not in seen_norm]
     print(f"[run] filtered {before - len(stories)} already-published stories; {len(stories)} remain")
 
-    top = dedup.rank(stories, top_n=int(os.getenv("TOP_N") or "24"))
-    # ensure tech sources represented
-    tech_sources = {"TechCabal"}
-    tech_candidates = [s for s in stories if tech_sources & set(s["sources"])]
-    tech_candidates.sort(key=lambda x: x["published"], reverse=True)
-    # inject up to 3 tech stories if not already present
-    existing_links = {s["link"] for s in top}
-    injected = 0
-    tech_to_inject = []
-    for tc in tech_candidates:
-        if tc["link"] not in existing_links and len(tech_to_inject) < 3:
-            tech_to_inject.append(tc)
-            existing_links.add(tc["link"])
-    if tech_to_inject:
-        top = top[:len(top) - len(tech_to_inject)] + tech_to_inject
-        injected = len(tech_to_inject)
+    top = dedup.rank(stories, top_n=env_int("TOP_N", 24))
+    top, injected = inject_tech(top, stories)
     print(f"[run] top {len(top)} selected (injected {injected} tech)")
 
-    for s in top:
-        s["article_text"] = enrich.fetch_article_text(s["link"])
+    for s, text in zip(top, enrich.fetch_many([s["link"] for s in top])):
+        s["article_text"] = text
 
     summarized = summarize.summarize(top)
 
-    # TechCabal stories are technology coverage; keep them out of Business/Other buckets
-    for it in summarized:
-        if "TechCabal" in (it.get("sources") or []) and it.get("category") != "Technology":
-            it["category"] = "Technology"
+    summarized, dropped = filter_quality(summarized, env_int("MIN_RELEVANCE", 4))
+    print(f"[run] quality filter dropped {dropped} stories")
 
-    cap = int(os.getenv("DIGEST_SIZE") or "15")
-    cats = ["Politics", "National", "Sports", "Business", "Technology", "Other"]
-    balanced = []
-    counts = {c: 0 for c in cats}
-    balanced_links = set()
-    per_cat = int(os.getenv('MAX_PER_CATEGORY') or "3")
-    # round-robin selection with a hard per-category cap so no single
-    # category (e.g. Politics) can dominate the final digest
-    while len(balanced) < cap:
-        added = False
-        for cat in cats:
-            if len(balanced) >= cap:
-                break
-            for it in summarized:
-                link = it.get("link")
-                if (it.get("category", "National") == cat
-                        and link not in balanced_links
-                        and counts.get(cat, 0) < per_cat):
-                    balanced.append(it)
-                    balanced_links.add(link)
-                    counts[cat] = counts.get(cat, 0) + 1
-                    added = True
-                    break
-        if not added:
-            break
-    summarized = balanced
-    print(f"[run] balanced to {len(summarized)} items: { {c:counts[c] for c in cats} }")
+    summarized, counts = balance(summarized, env_int("DIGEST_SIZE", 15), env_int("MAX_PER_CATEGORY", 3))
+    print(f"[run] balanced to {len(summarized)} items: { {c: n for c, n in counts.items() if n} }")
 
     rates = fx.get_rates()
     print(f"[run] fx: {rates}")
@@ -112,8 +135,7 @@ def main():
     new_links = [it.get("link") for it in summarized if it.get("link")]
     seen.update(new_links)
     try:
-        with open(seen_path, "w", encoding="utf-8") as fh:
-            json.dump(sorted(seen), fh, indent=2)
+        save_seen(seen_path, seen)
         print(f"[run] recorded {len(new_links)} new links in published.json")
     except Exception as e:
         print(f"[run] could not save published.json: {e}")
