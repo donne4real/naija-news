@@ -309,3 +309,18 @@ def test_pages_have_valid_json_ld_and_accessible_markup(tmp_path):
         assert 'role="main"' in html and "prefers-color-scheme" in html
     search = (tmp_path / "search.html").read_text(encoding="utf-8")
     assert 'aria-label="Search past stories"' in search
+
+
+def test_canonical_sitemap_and_feed_links_use_extensionless_urls(tmp_path):
+    import re
+    items = [{"title": "T", "sources": ["A"], "link": "https://x.ng/1", "published": "2026-12-09T01:00:00+00:00",
+              "summary": "A summary long enough to display.", "why": "w", "category": "National"}]
+    render.render_all(items, "2026-12-09", str(tmp_path))
+    page = (tmp_path / "digests" / "2026-12-09.html").read_text(encoding="utf-8")
+    assert 'rel="canonical" href="https://naija-news.pages.dev/digests/2026-12-09"' in page
+    assert ".html" not in re.search(r'<meta property="og:url" content="([^"]*)"', page).group(1)
+    sitemap = (tmp_path / "sitemap.xml").read_text(encoding="utf-8")
+    assert ".html" not in sitemap and "/digests/2026-12-09<" in sitemap
+    feed = (tmp_path / "feed.xml").read_text(encoding="utf-8")
+    assert "<link>https://naija-news.pages.dev/digests/2026-12-09</link>" in feed
+    assert 'isPermaLink="true">https://naija-news.pages.dev/digests/2026-12-09.html<' in feed  # guid kept stable

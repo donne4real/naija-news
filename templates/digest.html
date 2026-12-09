@@ -8,8 +8,8 @@
 <meta property="og:title" content="Naija News Digest — {{ date }}" />
 <meta property="og:description" content="Daily roundup of top Nigerian news stories, summarized." />
 <meta property="og:type" content="article" />
-<meta property="og:url" content="{{ site_url }}/digests/{{ date }}.html" />
-<link rel="canonical" href="{{ site_url }}/digests/{{ date }}.html" />
+<meta property="og:url" content="{{ site_url }}/digests/{{ date }}" />
+<link rel="canonical" href="{{ site_url }}/digests/{{ date }}" />
 <link rel="alternate" type="application/rss+xml" title="Naija News Digest RSS" href="feed.xml" />
 <style>
 body{font-family:system-ui,Arial,sans-serif;margin:0;background:#f5f7fa;color:#222}
@@ -41,7 +41,7 @@ body.dark input{background:#1e1e1e;color:#e6e6e6;border-color:#444}
 </style>
   <meta property="og:image" content="{{ site_url }}/og.png" />
 {% set ld_items = [] %}{% for it in items %}{% set _ = ld_items.append({"@type": "ListItem", "position": loop.index, "url": it.link|safe_url, "name": it.title}) %}{% endfor %}
-<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Naija News Digest - " ~ date, "url": site_url ~ '/digests/' ~ date ~ '.html', "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "Naija News Digest", "url": site_url}, "mainEntity": {"@type": "ItemList", "itemListElement": ld_items}} | tojson }}</script>
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Naija News Digest - " ~ date, "url": site_url ~ '/digests/' ~ date, "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "Naija News Digest", "url": site_url}, "mainEntity": {"@type": "ItemList", "itemListElement": ld_items}} | tojson }}</script>
 </head>
 <body>
 <button id="themeToggle" onclick="toggleTheme()">🌙 Dark</button>

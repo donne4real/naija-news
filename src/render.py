@@ -117,7 +117,7 @@ def render_all(items, date_str, out_dir, fx=None):
             continue
         rss_items.append(f"""    <item>
       <title>Naija News Digest — {d}</title>
-      <link>{site}/digests/{d}.html</link>
+      <link>{site}/digests/{d}</link>
       <guid isPermaLink="true">{site}/digests/{d}.html</guid>
       <description>{description}</description>
       <pubDate>{pub}</pubDate>
@@ -147,7 +147,7 @@ def render_all(items, date_str, out_dir, fx=None):
         f.write(env.get_template("404.html").render())
 
     # sitemap + robots
-    urls = [f"{site}/", f"{site}/archive.html", f"{site}/search.html"] + [f"{site}/digests/{d}.html" for d in digests]
+    urls = [f"{site}/", f"{site}/archive", f"{site}/search"] + [f"{site}/digests/{d}" for d in digests]  # Pages serves extensionless URLs; .html 308-redirects
     sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                + "\n".join(f"  <url><loc>{_html.escape(u)}</loc></url>" for u in urls) + "\n</urlset>\n")
