@@ -63,6 +63,23 @@ def filter_quality(items, min_relevance):
     return kept, dropped
 
 
+def drop_near_duplicates(items, min_shared=3, min_jaccard=0.25):
+    """Drop later stories that cover the same event as an earlier (higher-ranked) one.
+
+    Headline-level dedup misses follow-ups such as "X appears in court" vs "AGF
+    intervenes in X trial"; here we compare the finished titles with a looser rule
+    that still needs several shared distinctive words.
+    """
+    kept, kept_tokens = [], []
+    for it in items:
+        toks = dedup._tokens(it.get("title", ""))
+        dup = any(len(toks & k) >= min_shared and dedup._sim(toks, k) >= min_jaccard for k in kept_tokens)
+        if not dup:
+            kept.append(it)
+            kept_tokens.append(toks)
+    return kept
+
+
 def balance(items, cap, per_cat):
     """Round-robin across categories with a hard per-category cap (no backfill by design)."""
     balanced, links = [], set()
@@ -123,6 +140,10 @@ def main():
 
     summarized, dropped = filter_quality(summarized, env_int("MIN_RELEVANCE", 4))
     log.info(f"[run] quality filter dropped {dropped} stories")
+
+    before = len(summarized)
+    summarized = drop_near_duplicates(summarized)
+    log.info(f"[run] dropped {before - len(summarized)} near-duplicate stories")
 
     summarized, counts = balance(summarized, env_int("DIGEST_SIZE", 15), env_int("MAX_PER_CATEGORY", 3))
     log.info(f"[run] balanced to {len(summarized)} items: { {c: n for c, n in counts.items() if n} }")

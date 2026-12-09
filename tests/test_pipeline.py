@@ -279,3 +279,15 @@ def test_render_writes_404_og_image_and_optional_analytics(tmp_path, monkeypatch
     monkeypatch.setenv("CF_ANALYTICS_TOKEN", "tok123")
     render.render_all(items, "2026-12-09", str(tmp_path))
     assert "tok123" in (tmp_path / "index.html").read_text(encoding="utf-8")
+
+
+def test_drop_near_duplicates_removes_followups_but_keeps_distinct_stories():
+    from src import run
+    items = [
+        _story(1, title="Soyombo, Ojukwu appear in court for trial over alleged cyberstalking"),
+        _story(2, title="AGF intervenes in Soyombo, Ojukwu's cyberstalking trial, seeks meeting"),
+        _story(3, title="Kano gov orders probe into 12-year-old killed by stray bullet"),
+        _story(4, title="Kano gov mourns vigilante commander, scholarship board official"),
+    ]
+    out = run.drop_near_duplicates(items)
+    assert [i["link"] for i in out] == ["https://x.ng/1", "https://x.ng/3", "https://x.ng/4"]
