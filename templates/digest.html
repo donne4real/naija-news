@@ -8,7 +8,8 @@
 <meta property="og:title" content="Naija News Digest — {{ date }}" />
 <meta property="og:description" content="Daily roundup of top Nigerian news stories, summarized." />
 <meta property="og:type" content="article" />
-<meta property="og:url" content="https://naija-news.pages.dev/digests/{{ date }}.html" />
+<meta property="og:url" content="{{ site_url }}/digests/{{ date }}.html" />
+<link rel="canonical" href="{{ site_url }}/digests/{{ date }}.html" />
 <link rel="alternate" type="application/rss+xml" title="Naija News Digest RSS" href="feed.xml" />
 <style>
 body{font-family:system-ui,Arial,sans-serif;margin:0;background:#f5f7fa;color:#222}
@@ -44,7 +45,6 @@ body.dark input{background:#1e1e1e;color:#e6e6e6;border-color:#444}
 <div class="wrap">
   <h1>🇳🇬 Naija News Digest</h1>
   <div class="sub"><a href="search.html">Search</a> · <a href="archive.html">Past roundups</a></div>
-  <div class="sub"><a href="archive.html">Past roundups →</a></div>
   <div class="sub">{{ date }} · Top stories by category</div>
 
   {% if fx and fx.usd %}
@@ -66,11 +66,11 @@ body.dark input{background:#1e1e1e;color:#e6e6e6;border-color:#444}
       <div class="summary">{{ it.summary }}</div>
       {% if it.why %}<div class="why"><strong>Why it matters:</strong> {{ it.why }}</div>{% endif %}
       <p>
-      <a href="{{ it.link }}" target="_blank" rel="noopener">Read original →</a>
+      <a href="{{ it.link|safe_url }}" target="_blank" rel="noopener">Read original →</a>
       &nbsp;·&nbsp;
-      <a href="https://wa.me/?text={{ (it.title ~ ' - ' ~ it.link)|urlencode }}" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://wa.me/?text={{ (it.title ~ ' - ' ~ (it.link|safe_url))|urlencode }}" target="_blank" rel="noopener">WhatsApp</a>
       &nbsp;·&nbsp;
-      <a href="https://twitter.com/intent/tweet?text={{ it.title|urlencode }}&url={{ it.link|urlencode }}" target="_blank" rel="noopener">X</a>
+      <a href="https://twitter.com/intent/tweet?text={{ it.title|urlencode }}&url={{ (it.link|safe_url)|urlencode }}" target="_blank" rel="noopener">X</a>
     </p>
     </div>
     {% endfor %}

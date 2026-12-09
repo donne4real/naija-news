@@ -2,7 +2,7 @@ import os
 import html
 import httpx
 
-CATEGORIES = ["Politics", "National", "Sports", "Business", "Technology", "Other"]
+from src.config import CATEGORIES, site_url
 
 
 def _group(items):
@@ -54,9 +54,22 @@ def _build_html(items, date_str, fx):
             parts.append(f"<p style='margin:6px 0'><a href='{_e(_safe_url(it['link']))}' style='color:#008751'>Read original →</a></p>")
             parts.append("</div>")
 
-    parts.append("<p style='font-size:12px;color:#888;margin-top:20px'>Naija News Digest · Automated daily roundup.</p>")
+    parts.append(f"<p style='font-size:12px;color:#888;margin-top:20px'>Naija News Digest · Automated daily roundup · <a href='{_e(site_url())}' style='color:#888'>Read online</a>. "
+                 "Summaries are AI-generated; always check the original story. To unsubscribe, reply with &quot;unsubscribe&quot;.</p>")
     parts.append("</div>")
     return "\n".join(parts)
+
+
+def _build_text(items, date_str, fx):
+    lines = [f"Naija News Digest - {date_str}", ""]
+    if fx and fx.get("usd"):
+        lines += [f"USD/NGN {fx['usd']:.2f}", ""]
+    g = _group(items)
+    for cat in CATEGORIES:
+        for it in g[cat]:
+            lines += [f"[{cat}] {it['title']}", str(it.get("summary") or ""), _safe_url(it.get("link")), ""]
+    lines.append("Summaries are AI-generated; check the original story. Reply 'unsubscribe' to stop.")
+    return "\n".join(lines)
 
 
 def send_beehiiv(items, date_str, fx=None):
@@ -96,19 +109,24 @@ def send_resend(items, date_str, fx=None):
         return False
     frm = os.getenv("RESEND_FROM", "Naija News <digest@example.com>")
     html = _build_html(items, date_str, fx)
-    try:
-        r = httpx.post(
-            "https://api.resend.com/emails",
-            headers={"Authorization": f"Bearer {api_key}"},
-            json={"from": frm, "to": recipients, "subject": f"Naija News Digest — {date_str}", "html": html},
-            timeout=30,
-        )
-        r.raise_for_status()
-        print("[publish] resend sent")
-        return True
-    except Exception as e:
-        print(f"[publish] resend failed: {e}")
-        return False
+    text = _build_text(items, date_str, fx)
+    sent = 0
+    # one message per recipient so addresses are never exposed to each other
+    for rcpt in recipients:
+        try:
+            r = httpx.post(
+                "https://api.resend.com/emails",
+                headers={"Authorization": f"Bearer {api_key}"},
+                json={"from": frm, "to": [rcpt], "subject": f"Naija News Digest — {date_str}",
+                      "html": html, "text": text},
+                timeout=30,
+            )
+            r.raise_for_status()
+            sent += 1
+        except Exception as e:
+            print(f"[publish] resend failed for one recipient: {e}")
+    print(f"[publish] resend sent {sent}/{len(recipients)}")
+    return sent > 0
 
 
 def publish_all(items, date_str, fx=None):

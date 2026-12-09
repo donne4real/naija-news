@@ -2,12 +2,19 @@ import os
 import json
 import html as _html
 from datetime import datetime, timezone
+from email.utils import format_datetime
 from jinja2 import Environment, FileSystemLoader
+
+from src.config import CATEGORIES, site_url
 
 
 def _env():
     base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    return Environment(loader=FileSystemLoader(os.path.join(base, "templates")), autoescape=True)
+    env = Environment(loader=FileSystemLoader(os.path.join(base, "templates")), autoescape=True)
+    # block javascript:/data: links coming from third-party feeds
+    env.filters["safe_url"] = lambda u: u if str(u or "").lower().startswith(("http://", "https://")) else "#"
+    env.globals["site_url"] = site_url()
+    return env
 
 
 def render_all(items, date_str, out_dir, fx=None):
@@ -18,7 +25,7 @@ def render_all(items, date_str, out_dir, fx=None):
     index_tpl = env.get_template("index.html")
 
     # group by category in fixed order
-    cats = ["Politics", "National", "Sports", "Business", "Technology", "Other"]
+    cats = CATEGORIES
     grouped = {c: [] for c in cats}
     for it in items:
         cat = it.get("category", "National")
@@ -89,6 +96,7 @@ def render_all(items, date_str, out_dir, fx=None):
         json.dump(search_items, f, ensure_ascii=False)
 
     # RSS feed: one item per daily digest (accumulated archive)
+    site = site_url()
     rss_items = []
     for d in digests:
         desc_parts = []
@@ -97,22 +105,27 @@ def render_all(items, date_str, out_dir, fx=None):
             try:
                 dd = json.load(open(jpath, encoding="utf-8"))
                 for it in dd.get("items", [])[:5]:
-                    desc_parts.append(f"- {it.get('title','')}")
+                    desc_parts.append(f"- {it.get('title','')} ({it.get('link','')})")
             except Exception:
                 pass
         description = _html.escape("\n".join(desc_parts)) if desc_parts else f"Daily roundup for {d}"
+        try:
+            pub = format_datetime(datetime.strptime(d, "%Y-%m-%d").replace(hour=1, tzinfo=timezone.utc), usegmt=True)
+        except ValueError:
+            continue
         rss_items.append(f"""    <item>
       <title>Naija News Digest — {d}</title>
-      <link>https://naija-news.pages.dev/digests/{d}.html</link>
-      <guid isPermaLink="true">https://naija-news.pages.dev/digests/{d}.html</guid>
+      <link>{site}/digests/{d}.html</link>
+      <guid isPermaLink="true">{site}/digests/{d}.html</guid>
       <description>{description}</description>
-      <pubDate>{d}T01:00:00Z</pubDate>
+      <pubDate>{pub}</pubDate>
     </item>""")
     rss = f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Naija News Digest</title>
-    <link>https://naija-news.pages.dev/</link>
+    <link>{site}/</link>
+    <atom:link href="{site}/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily roundup of top Nigerian news stories</description>
     <language>en</language>
     <lastBuildDate>{datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S GMT")}</lastBuildDate>
@@ -122,6 +135,16 @@ def render_all(items, date_str, out_dir, fx=None):
     with open(os.path.join(out_dir, "feed.xml"), "w", encoding="utf-8") as f:
         f.write(rss)
 
+
+    # sitemap + robots
+    urls = [f"{site}/", f"{site}/archive.html", f"{site}/search.html"] + [f"{site}/digests/{d}.html" for d in digests]
+    sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+               + "\n".join(f"  <url><loc>{_html.escape(u)}</loc></url>" for u in urls) + "\n</urlset>\n")
+    with open(os.path.join(out_dir, "sitemap.xml"), "w", encoding="utf-8") as f:
+        f.write(sitemap)
+    with open(os.path.join(out_dir, "robots.txt"), "w", encoding="utf-8") as f:
+        f.write(f"User-agent: *\nAllow: /\nSitemap: {site}/sitemap.xml\n")
 
     # search page
     search_tpl = env.get_template("search.html")

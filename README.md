@@ -18,6 +18,11 @@ Without `LLM_API_KEY` (or provider key), falls back to RSS snippets.
 Set `LLM_PROVIDER` to one of: openai, groq, openrouter, mistral, deepseek, gemini, anthropic, together.
 Optionally override `LLM_BASE_URL`, `LLM_MODEL`, `LLM_API_KEY`. Provider-specific keys are also supported.
 
+## Tuning
+- `MIN_RELEVANCE` (default 4): the LLM scores each story 0-10 for Nigerian relevance; lower-scored stories and clickbait are dropped.
+- `SITE_URL`: public site URL used in the RSS feed, sitemap and canonical links.
+- `DIGEST_SIZE`, `MAX_PER_CATEGORY`, `TOP_N`, `FEED_CAP`, `DEDUP_THRESHOLD`, `RANK_*`: see `.env.example`.
+
 ## Configure GitHub Actions secrets
 OPENAI_API_KEY, OPENAI_MODEL, RESEND_* (optional), CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, PAGES_PROJECT_NAME.
 

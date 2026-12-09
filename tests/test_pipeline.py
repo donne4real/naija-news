@@ -104,7 +104,10 @@ def test_render_all_generates_html_json_search_and_rss(tmp_path):
     assert len(search_idx) == 2
 
     rss_xml = (tmp_path / "feed.xml").read_text(encoding="utf-8")
-    assert "<rss version=\"2.0\">" in rss_xml
+    assert "<rss version=\"2.0\"" in rss_xml
+    assert "GMT" in rss_xml  # RFC-822 pubDate
+    assert (tmp_path / "sitemap.xml").is_file()
+    assert "Sitemap:" in (tmp_path / "robots.txt").read_text()
     assert "Naija News Digest — 2026-11-23" in rss_xml
 
 
@@ -157,3 +160,92 @@ def test_email_html_escapes_untrusted_text():
     out = publish._build_html(items, "2026-12-09", None)
     assert "<script>" not in out and "<img" not in out
     assert "javascript:" not in out
+
+
+def _story(n, cat="National", **kw):
+    d = {"title": f"Story {n}", "link": f"https://x.ng/{n}", "category": cat,
+         "sources": ["A"], "published": datetime.now(timezone.utc)}
+    d.update(kw)
+    return d
+
+
+def test_balance_respects_per_category_cap_and_total():
+    from src import run
+    items = [_story(i, "Politics") for i in range(6)] + [_story(10 + i, "Sports") for i in range(2)]
+    out, counts = run.balance(items, cap=15, per_cat=3)
+    assert counts["Politics"] == 3 and counts["Sports"] == 2
+    assert len(out) == 5  # no backfill past the per-category cap
+
+
+def test_filter_quality_drops_clickbait_and_irrelevant():
+    from src import run
+    items = [_story(i, relevance=8, clickbait=False) for i in range(4)]
+    items += [_story(90, relevance=1, clickbait=False), _story(91, relevance=9, clickbait=True)]
+    kept, dropped = run.filter_quality(items, min_relevance=4)
+    assert dropped == 2 and len(kept) == 4
+    assert all("relevance" not in k and "clickbait" not in k for k in kept)
+
+
+def test_filter_quality_keeps_all_when_model_is_overharsh():
+    from src import run
+    items = [_story(i, relevance=0, clickbait=False) for i in range(6)]
+    kept, dropped = run.filter_quality(items, min_relevance=4)
+    assert len(kept) == 6 and dropped == 0
+
+
+def test_norm_cat_exact_and_synonyms():
+    assert summarize._norm_cat("Tech") == "Technology"
+    assert summarize._norm_cat("sport") == "Sports"
+    assert summarize._norm_cat("a") == "National"  # no more loose substring matching
+    assert summarize._norm_cat("nation") == "National"
+
+
+def test_call_llm_handles_missing_ids_and_bad_fields():
+    stories = [
+        {"title": "One", "sources": ["A"], "link": "https://x.ng/1",
+         "published": datetime.now(timezone.utc), "snippets": ["Snippet one is here."]},
+        {"title": "Two", "sources": ["B"], "link": "https://x.ng/2",
+         "published": datetime.now(timezone.utc), "snippets": ["Snippet two is here."]},
+    ]
+    content = json.dumps({"items": [
+        {"id": "1", "summary": "A good summary of story one that is long enough.", "why": "Matters.",
+         "category": "tech", "relevance": "not-a-number", "clickbait": "yes"},
+        "garbage",
+    ]})
+    resp = MagicMock()
+    resp.json.return_value = {"choices": [{"message": {"content": content}}]}
+    with patch.object(summarize, "_post_chat", return_value=resp):
+        out = summarize._call_llm("openai", "http://x", "m", "k", stories)
+    assert out[0]["category"] == "Technology" and out[0]["relevance"] == 5
+    assert out[0]["clickbait"] is False  # only a real boolean True counts
+    assert out[1]["_missing"] is True and "Snippet two" in out[1]["summary"]
+
+
+def test_fetch_date_fallback_is_not_now():
+    from src import fetch
+    d = fetch._parse_date({})
+    assert d < datetime.now(timezone.utc) - timedelta(hours=23)
+
+
+def test_get_with_retry_retries_5xx_then_succeeds(monkeypatch):
+    from src import config
+    monkeypatch.setattr(config.time, "sleep", lambda s: None)
+    bad = MagicMock(status_code=503)
+    good = MagicMock(status_code=200)
+    good.raise_for_status.return_value = None
+    with patch.object(config.requests, "get", side_effect=[bad, good]) as g:
+        assert config.get_with_retry("http://x") is good
+        assert g.call_count == 2
+
+
+def test_resend_sends_one_message_per_recipient(monkeypatch):
+    monkeypatch.setenv("RESEND_API_KEY", "k")
+    monkeypatch.setenv("RESEND_TO", "a@x.com, b@x.com")
+    ok = MagicMock()
+    ok.raise_for_status.return_value = None
+    items = [{"title": "T", "sources": ["A"], "summary": "S", "link": "https://x.ng/1", "category": "National"}]
+    with patch("httpx.post", return_value=ok) as post:
+        assert publish.send_resend(items, "2026-12-09") is True
+        assert post.call_count == 2
+        assert [c.kwargs["json"]["to"] for c in post.call_args_list] == [["a@x.com"], ["b@x.com"]]
+        assert "text" in post.call_args.kwargs["json"]
