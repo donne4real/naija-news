@@ -9,7 +9,9 @@ from dotenv import load_dotenv
 load_dotenv()
 
 from src import sites, fetch, dedup, enrich, summarize, render, publish, fx
-from src.config import CATEGORIES, env_int
+import logging
+
+from src.config import CATEGORIES, env_int, log
 
 OUT_DIR = os.getenv("OUT_DIR") or "public"
 
@@ -21,7 +23,7 @@ def load_seen(path):
         with open(path, encoding="utf-8") as fh:
             return set(json.load(fh))
     except Exception as e:
-        print(f"[run] WARNING: could not read published.json ({e}); starting empty")
+        log.warning(f"[run] WARNING: could not read published.json ({e}); starting empty")
         return set()
 
 
@@ -52,7 +54,7 @@ def filter_quality(items, min_relevance):
     dropped = len(items) - len(kept)
     # never filter down to nothing: if the model was over-harsh, keep the originals
     if len(kept) < max(3, len(items) // 3):
-        print(f"[run] quality filter too aggressive ({len(kept)}/{len(items)}); keeping all")
+        log.info(f"[run] quality filter too aggressive ({len(kept)}/{len(items)}); keeping all")
         kept = list(items)
         dropped = 0
     for it in kept:
@@ -85,6 +87,7 @@ def balance(items, cap, per_cat):
 
 
 def main():
+    logging.basicConfig(level=logging.INFO, format="%(message)s")
     date_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     out_path = os.path.join(base, OUT_DIR)
@@ -92,14 +95,14 @@ def main():
 
     # skip if today's digest already exists (avoid overwriting / repeats)
     if os.path.exists(digest_file) and not os.getenv("FORCE_RUN"):
-        print(f"[run] digest for {date_str} already exists; skipping. Set FORCE_RUN=1 to override.")
+        log.info(f"[run] digest for {date_str} already exists; skipping. Set FORCE_RUN=1 to override.")
         return
 
-    print("[run] fetching feeds...")
+    log.info("[run] fetching feeds...")
     items = fetch.fetch_all(sites.SOURCES)
-    print(f"[run] fetched {len(items)} raw items")
+    log.info(f"[run] fetched {len(items)} raw items")
     stories = dedup.dedup(items)
-    print(f"[run] {len(stories)} unique stories")
+    log.info(f"[run] {len(stories)} unique stories")
 
     # filter out stories already published on previous days
     seen_path = os.path.join(base, "published.json")
@@ -107,28 +110,28 @@ def main():
     seen_norm = {dedup.normalize_url(u) for u in seen}
     before = len(stories)
     stories = [s for s in stories if dedup.normalize_url(s.get("link")) not in seen_norm]
-    print(f"[run] filtered {before - len(stories)} already-published stories; {len(stories)} remain")
+    log.info(f"[run] filtered {before - len(stories)} already-published stories; {len(stories)} remain")
 
     top = dedup.rank(stories, top_n=env_int("TOP_N", 24))
     top, injected = inject_tech(top, stories)
-    print(f"[run] top {len(top)} selected (injected {injected} tech)")
+    log.info(f"[run] top {len(top)} selected (injected {injected} tech)")
 
-    for s, text in zip(top, enrich.fetch_many([s["link"] for s in top])):
+    for s, text in zip(top, enrich.fetch_many([s["link"] for s in top]), strict=True):
         s["article_text"] = text
 
     summarized = summarize.summarize(top)
 
     summarized, dropped = filter_quality(summarized, env_int("MIN_RELEVANCE", 4))
-    print(f"[run] quality filter dropped {dropped} stories")
+    log.info(f"[run] quality filter dropped {dropped} stories")
 
     summarized, counts = balance(summarized, env_int("DIGEST_SIZE", 15), env_int("MAX_PER_CATEGORY", 3))
-    print(f"[run] balanced to {len(summarized)} items: { {c: n for c, n in counts.items() if n} }")
+    log.info(f"[run] balanced to {len(summarized)} items: { {c: n for c, n in counts.items() if n} }")
 
     rates = fx.get_rates()
-    print(f"[run] fx: {rates}")
+    log.info(f"[run] fx: {rates}")
 
     render.render_all(summarized, date_str, out_path, fx=rates)
-    print(f"[run] rendered to {out_path}")
+    log.info(f"[run] rendered to {out_path}")
 
     # record published links only after a successful render, so a crash
     # earlier in the run does not permanently burn these stories
@@ -136,12 +139,12 @@ def main():
     seen.update(new_links)
     try:
         save_seen(seen_path, seen)
-        print(f"[run] recorded {len(new_links)} new links in published.json")
+        log.info(f"[run] recorded {len(new_links)} new links in published.json")
     except Exception as e:
-        print(f"[run] could not save published.json: {e}")
+        log.warning(f"[run] could not save published.json: {e}")
 
     publish.publish_all(summarized, date_str, fx=rates)
-    print("[run] done")
+    log.info("[run] done")
 
 
 if __name__ == "__main__":

@@ -5,7 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from dateutil import parser as dateparser
 
-from src.config import get_with_retry
+from src.config import log, get_with_retry
 
 
 def _parse_date(entry):
@@ -59,9 +59,9 @@ def fetch_source(src, cap=None):
                 "summary": _clean_html(e.get("summary") or e.get("description") or ""),
                 "published": _parse_date(e),
             })
-        print(f"[fetch] {src['name']}: {len(items)} items")
+        log.info(f"[fetch] {src['name']}: {len(items)} items")
     except Exception as ex:
-        print(f"[fetch] {src['name']} failed: {ex}")
+        log.warning(f"[fetch] {src['name']} failed: {ex}")
     return items
 
 

@@ -3,7 +3,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from bs4 import BeautifulSoup
 
-from src.config import get_with_retry
+from src.config import log, get_with_retry
 
 # Text that shows up when we were served a bot-wall / paywall instead of the article.
 _JUNK_MARKERS = (
@@ -23,7 +23,7 @@ def fetch_article_text(url, max_chars=4000):
     try:
         r = get_with_retry(url)
     except Exception as e:
-        print(f"[enrich] fetch failed {url}: {e}")
+        log.warning(f"[enrich] fetch failed {url}: {e}")
         return ""
     soup = BeautifulSoup(r.text, "html.parser")
     for tag in soup(["script", "style", "nav", "footer", "header", "aside", "form"]):
@@ -43,7 +43,7 @@ def fetch_article_text(url, max_chars=4000):
         text = " ".join(paras)
     text = re.sub(r"\s+", " ", text).strip()
     if _looks_blocked(text):
-        print(f"[enrich] blocked/paywalled page, using snippet: {url}")
+        log.info(f"[enrich] blocked/paywalled page, using snippet: {url}")
         return ""
     return text[:max_chars]
 

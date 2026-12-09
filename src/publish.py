@@ -2,7 +2,7 @@ import os
 import html
 import httpx
 
-from src.config import CATEGORIES, site_url
+from src.config import log, CATEGORIES, site_url
 
 
 def _group(items):
@@ -27,7 +27,7 @@ def _safe_url(u):
 def _build_html(items, date_str, fx):
     parts = []
     parts.append("<div style='font-family:system-ui,Arial,sans-serif;max-width:640px;margin:0 auto;padding:20px;color:#222'>")
-    parts.append(f"<h1 style='color:#008751'>🇳🇬 Naija News Digest</h1>")
+    parts.append("<h1 style='color:#008751'>🇳🇬 Naija News Digest</h1>")
     parts.append(f"<p style='color:#666'>{date_str} &middot; Top stories by category</p>")
 
     if fx and fx.get("usd"):
@@ -88,12 +88,12 @@ def send_beehiiv(items, date_str, fx=None):
     try:
         r = httpx.post(url, headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}, json=payload, timeout=60)
         r.raise_for_status()
-        print("[publish] beehiiv post created")
+        log.info("[publish] beehiiv post created")
         return True
     except Exception as e:
-        print(f"[publish] beehiiv failed: {e}")
+        log.warning(f"[publish] beehiiv failed: {e}")
         try:
-            print(r.text[:300])
+            log.info(r.text[:300])
         except Exception:
             pass
         return False
@@ -124,8 +124,8 @@ def send_resend(items, date_str, fx=None):
             r.raise_for_status()
             sent += 1
         except Exception as e:
-            print(f"[publish] resend failed for one recipient: {e}")
-    print(f"[publish] resend sent {sent}/{len(recipients)}")
+            log.warning(f"[publish] resend failed for one recipient: {e}")
+    log.info(f"[publish] resend sent {sent}/{len(recipients)}")
     return sent > 0
 
 
@@ -134,4 +134,4 @@ def publish_all(items, date_str, fx=None):
         return
     if send_resend(items, date_str, fx=fx):
         return
-    print("[publish] no email provider configured")
+    log.info("[publish] no email provider configured")

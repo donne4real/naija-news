@@ -1,5 +1,7 @@
 import httpx
 
+from src.config import log
+
 
 def get_rates():
     """Return dict with NGN rates: usd, gbp, eur (NGN per 1 unit)."""
@@ -20,5 +22,5 @@ def get_rates():
                 out["eur"] = ngn / eur
             out["updated"] = d.get("time_last_update_utc")
     except Exception as e:
-        print(f"[fx] failed: {e}")
+        log.warning(f"[fx] failed: {e}")
     return out

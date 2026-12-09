@@ -31,6 +31,19 @@ def _sim(a, b):
     return inter / union if union else 0.0
 
 
+def _same_story(a, b, threshold):
+    """Jaccard overlap, or one headline being (almost) contained in the other.
+
+    The containment test catches a short wire headline repeated inside a longer
+    paraphrase; requiring 3+ shared words stops two stories that only share a name.
+    """
+    if _sim(a, b) >= threshold:
+        return True
+    inter = len(a & b)
+    smaller = min(len(a), len(b))
+    return inter >= 3 and smaller > 0 and inter / smaller >= 0.8
+
+
 def dedup(items, threshold=None):
     if threshold is None:
         threshold = float(os.getenv('DEDUP_THRESHOLD') or '0.45')
@@ -40,11 +53,13 @@ def dedup(items, threshold=None):
         best = None
         best_score = 0.0
         for st in stories:
+            if not _same_story(toks, st["_tokens"], threshold):
+                continue
             s = _sim(toks, st["_tokens"])
-            if s > best_score:
+            if best is None or s > best_score:
                 best_score = s
                 best = st
-        if best is not None and best_score >= threshold:
+        if best is not None:
             best["items"].append(it)
             best["sources"].append(it["source"])
             if it["published"] < best["published"]:

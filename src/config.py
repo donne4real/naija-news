@@ -1,13 +1,17 @@
 """Shared constants and environment helpers."""
+import logging
 import os
 import time
 
 import requests
 
-CATEGORIES = ["Politics", "National", "Sports", "Business", "Technology", "Other"]
+CATEGORIES = ["Politics", "National", "Sports", "Business", "Technology", "Entertainment", "Other"]
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
+
+
+log = logging.getLogger("naija")
 
 
 def site_url():

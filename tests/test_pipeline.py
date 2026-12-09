@@ -249,3 +249,20 @@ def test_resend_sends_one_message_per_recipient(monkeypatch):
         assert post.call_count == 2
         assert [c.kwargs["json"]["to"] for c in post.call_args_list] == [["a@x.com"], ["b@x.com"]]
         assert "text" in post.call_args.kwargs["json"]
+
+
+def test_dedup_merges_contained_headline_but_not_shared_name_only():
+    items = [
+        _make_item("Tinubu signs 2027 budget into law", "Punch", "https://p.ng/1"),
+        _make_item("President Tinubu signs 2027 budget into law at Aso Rock ceremony", "Vanguard", "https://v.ng/1"),
+        _make_item("Tinubu visits Lagos flood victims", "Channels", "https://c.ng/1"),
+    ]
+    stories = dedup.dedup(items, threshold=0.6)
+    assert len(stories) == 2
+    merged = next(s for s in stories if len(s["sources"]) == 2)
+    assert merged["sources"] == ["Punch", "Vanguard"]
+
+
+def test_entertainment_category_is_recognised():
+    assert summarize._norm_cat("Music") == "Entertainment"
+    assert summarize._norm_cat("entertainment") == "Entertainment"

@@ -3,7 +3,7 @@ import json
 import time
 import httpx
 
-from src.config import CATEGORIES
+from src.config import log, CATEGORIES
 
 def _chunks(seq, n):
     for i in range(0, len(seq), n):
@@ -13,7 +13,9 @@ def _chunks(seq, n):
 _CAT_SYNONYMS = {
     "tech": "Technology", "technology": "Technology", "sport": "Sports", "sports": "Sports",
     "politic": "Politics", "politics": "Politics", "economy": "Business", "finance": "Business",
-    "business": "Business", "national": "National", "general": "National", "other": "Other",
+    "business": "Business", "entertainment": "Entertainment", "music": "Entertainment",
+    "celebrity": "Entertainment", "lifestyle": "Entertainment", "culture": "Entertainment",
+    "national": "National", "general": "National", "other": "Other",
 }
 
 
@@ -269,30 +271,30 @@ def summarize(stories):
     # try primary
     if api_key:
         try:
-            print(f"[summarize] using primary {provider} / {model}")
+            log.info(f"[summarize] using primary {provider} / {model}")
             result = []
             for chunk in _chunks(stories, 5):
                 result.extend(_call_llm(provider, base_url, model, api_key, chunk))
             used_provider = (provider, base_url, model, api_key)
         except Exception as e:
-            print(f"[summarize] primary failed ({provider}): {e}")
+            log.warning(f"[summarize] primary failed ({provider}): {e}")
             result = None
 
     # fallback provider
     if result is None and fb:
         f_provider, f_url, f_model, f_key = fb
         try:
-            print(f"[summarize] using fallback {f_provider} / {f_model}")
+            log.info(f"[summarize] using fallback {f_provider} / {f_model}")
             result = []
             for chunk in _chunks(stories, 5):
                 result.extend(_call_llm(f_provider, f_url, f_model, f_key, chunk))
             used_provider = (f_provider, f_url, f_model, f_key)
         except Exception as e:
-            print(f"[summarize] fallback failed ({f_provider}): {e}")
+            log.warning(f"[summarize] fallback failed ({f_provider}): {e}")
             result = None
 
     if result is None:
-        print("[summarize] all providers failed; using RSS snippets")
+        log.warning("[summarize] all providers failed; using RSS snippets")
         out = _fallback(stories)
         for it in out:
             it["summary"] = _clean_summary(it["summary"])
@@ -306,12 +308,12 @@ def summarize(stories):
         if used_provider:
             p, u, m, k = used_provider
             try:
-                print(f"[summarize] retrying {len(bad_idx)} weak items with {p}")
+                log.info(f"[summarize] retrying {len(bad_idx)} weak items with {p}")
                 retry_res = []
                 for chunk in _chunks(bad_stories, 5):
                     retry_res.extend(_call_llm(p, u, m, k, chunk))
             except Exception as e:
-                print(f"[summarize] retry failed: {e}")
+                log.warning(f"[summarize] retry failed: {e}")
         if retry_res:
             for j, i in enumerate(bad_idx):
                 if j < len(retry_res):
