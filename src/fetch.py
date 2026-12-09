@@ -52,11 +52,15 @@ def fetch_source(src, cap=None):
         r = get_with_retry(src["url"])
         feed = feedparser.parse(r.content)
         for e in feed.entries[:cap]:
+            body = _clean_html((e.get("content") or [{}])[0].get("value", ""))
+            summary = _clean_html(e.get("summary") or e.get("description") or "")
+            if len(body) > len(summary):
+                summary = body[:2500]  # full text shipped in the feed: no need to scrape the page
             items.append({
                 "source": src["name"],
                 "title": (e.get("title") or "").strip(),
                 "link": (e.get("link") or "").strip(),
-                "summary": _clean_html(e.get("summary") or e.get("description") or ""),
+                "summary": summary,
                 "published": _parse_date(e),
             })
         log.info(f"[fetch] {src['name']}: {len(items)} items")

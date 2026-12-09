@@ -23,7 +23,7 @@ Every day, 01:00 UTC (≈ 08:00/09:00 pm Virginia, ≈ 02:00 Lagos next day)
 │  3. rank by cross-source coverage + recency                  │
 │  4. fetch article text; summarize top stories with an LLM     │
 │     (Anthropic Claude Haiku → Gemini Flash fallback)          │
-│  5. assign a category (Politics, National, Sports, …)        │
+│  5. categorise; drop clickbait / low Nigerian relevance      │
 │  6. fetch USD/GBP/EUR → NGN exchange rates                   │
 │  7. render static HTML + JSON + archive page                 │
 │  8. post to Beehiiv (email newsletter) — Resend fallback     │

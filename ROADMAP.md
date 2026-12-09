@@ -1,19 +1,20 @@
-# Naija News Digest — Roadmap / Next Steps (saved 2026-11-18)
+# Naija News Digest — Roadmap (updated 2026-12-09)
 
 ## Done
-- [x] MVP pipeline: fetch RSS → dedup → rank → summarize (Claude Haiku + Gemini fallback) → render HTML/JSON
-- [x] Cloudflare Pages deploy (manual via Wrangler) — live at https://naija-news.pages.dev
-- [x] GitHub repo pushed: https://github.com/donne4real/naija-news
+- [x] MVP pipeline: fetch RSS → dedup → rank → summarize (LLM + fallback) → render HTML/JSON
+- [x] Cloudflare Pages deploy and nightly GitHub Actions run (with backup cron) — https://naija-news.pages.dev
+- [x] Categories (incl. Entertainment), per-category cap, relevance/clickbait filter
+- [x] Archive, search, RSS feed, sitemap, robots, canonical/OG tags, 404 page, dark mode
+- [x] Tests + CI (pytest, ruff), Dependabot, retries, parallel fetching
+- [x] Security pass: escaped search/email output, safe links, per-recipient email
 
-## Tomorrow
-1. **Custom domain** — point a domain at the Pages project (Cloudflare dashboard → Pages → naija-news → Custom domains).
-2. **Email delivery** — wire Resend (or Beehiiv) in `src/publish.py` using `RESEND_API_KEY` / `RESEND_TO`; test one send.
-3. **Categories** — tag stories (politics, business, sports, etc.) and render grouped sections; possibly filter top 5 per category.
-4. **Ranking tuning** — adjust dedup threshold and score weights in `src/dedup.py` (source count vs recency); add manual overrides.
-5. **Archive / save each day** — ensure `public/digests/YYYY-MM-DD.html` accumulates; add an archive index page listing past digests.
-6. **GitHub Actions secrets** — add the 7 secrets so the nightly cron auto-rebuilds.
+## Next (needs you)
+1. **Subscribe flow** — create a Beehiiv (or Resend) audience, then add `BEEHIIV_SUBSCRIBE_URL` (and `BEEHIIV_API_KEY` / `BEEHIIV_PUBLICATION_ID` for sending) as GitHub secrets.
+2. **Custom domain** — Cloudflare Pages → Custom domains, then set the `SITE_URL` secret.
+3. **Analytics** — enable Cloudflare Web Analytics and set the `CF_ANALYTICS_TOKEN` secret.
 
-## Secrets needed
-LLM_PROVIDER, ANTHROPIC_API_KEY, LLM_FALLBACK_PROVIDER, GEMINI_API_KEY,
-CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, PAGES_PROJECT_NAME
-(+ optional RESEND_API_KEY/RESEND_FROM/RESEND_TO)
+## Ideas
+- Embedding-based dedup/ranking; "story timeline" for follow-up coverage
+- Pidgin / Yoruba summaries; WhatsApp channel broadcast; fuel-price strip next to FX
+- Sharded search index (Pagefind) once the archive is large
+- One-click unsubscribe with a real subscriber store

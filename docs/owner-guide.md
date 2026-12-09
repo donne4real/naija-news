@@ -42,7 +42,9 @@ GitHub sometimes starts scheduled jobs 5–20 minutes late; that's normal. The d
 | `BEEHIIV_SUBSCRIBE_URL` | your publication's subscribe page | `.env` + GitHub secret |
 | `RESEND_API_KEY` / `RESEND_FROM` / `RESEND_TO` | resend.com (optional fallback) | `.env` + GitHub secret |
 
-Tuning vars (optional, defaults shown): `DEDUP_THRESHOLD=0.45`, `RANK_SOURCE_WEIGHT=2`, `RANK_RECENCY_HOURS=48`, `TOP_N=24`, `DIGEST_SIZE=15`, `MAX_PER_CATEGORY=3`, `FEED_CAP=30`.
+Tuning vars (optional, defaults shown): `DEDUP_THRESHOLD=0.45`, `RANK_SOURCE_WEIGHT=2`, `RANK_RECENCY_HOURS=48`, `TOP_N=24`, `DIGEST_SIZE=15`, `MAX_PER_CATEGORY=3`, `FEED_CAP=30`, `MIN_RELEVANCE=4` (stories the AI scores below this for Nigerian relevance, plus clickbait, are dropped).
+
+Site settings (optional): `SITE_URL` (set to your custom domain once you have one), `CF_ANALYTICS_TOKEN` (Cloudflare Web Analytics token; no tracking script is added when unset).
 
 - **`.env` is git-ignored** and must never be committed or shared. Keep a copy in a password manager.
 - GitHub secrets live at **repo → Settings → Secrets and variables → Actions**. GitHub never shows a secret's value again; you can only replace it.
@@ -117,9 +119,10 @@ CLOUDFLARE_API_TOKEN=... CLOUDFLARE_ACCOUNT_ID=... npx wrangler pages deploy pub
 - **Add secrets to GitHub** (if not done): `LLM_PROVIDER`, `ANTHROPIC_API_KEY`, `LLM_FALLBACK_PROVIDER`, `GEMINI_API_KEY`, `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `PAGES_PROJECT_NAME`, `BEEHIIV_API_KEY`, `BEEHIIV_PUBLICATION_ID`, `BEEHIIV_SUBSCRIBE_URL` (+ optional Resend + tuning vars).
 - **Custom domain:** Cloudflare dashboard → Pages → naija-news → Custom domains.
 - **RSS feed** for the digest — implemented (`/feed.xml`, one item per daily roundup).
-- **Search** across archived digests — not yet implemented.
-- **Dark mode** toggle — not yet implemented.
-- Once a year, check dependency updates: `pip list --outdated`, update `requirements.txt`, test, push.
+- **Search** across archived digests — implemented (`/search.html`).
+- **Dark mode** toggle — implemented.
+- Dependabot opens weekly PRs for Python packages and GitHub Actions. Merge them once the CI check is green.
+- GitHub occasionally skips scheduled runs, so the workflow has a backup cron at 13:00 UTC; it does nothing if that day's digest already exists.
 
 ## 9. Making changes
 

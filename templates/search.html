@@ -61,6 +61,7 @@ function render(term){
 function toggleTheme(){const b=document.body;b.classList.toggle('dark');const dark=b.classList.contains('dark');localStorage.setItem('theme',dark?'dark':'light');var t=document.getElementById('themeToggle');if(t)t.textContent=dark?'☀️ Light':'🌙 Dark';}
 (function(){if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark');var t=document.getElementById('themeToggle');if(t)t.textContent='☀️ Light';}})();
 </script>
+{% if analytics_token %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ analytics_token }}"}'></script>{% endif %}
 </body>
 </html>
 EOF

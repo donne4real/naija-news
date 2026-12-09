@@ -3,6 +3,7 @@ name: Daily Naija News Digest
 on:
   schedule:
     - cron: "0 1 * * *"
+    - cron: "0 13 * * *"  # backup: GitHub sometimes drops scheduled runs; run.py skips if today exists
   workflow_dispatch:
 
 jobs:
@@ -42,6 +43,7 @@ jobs:
           MIN_RELEVANCE: ${{ secrets.MIN_RELEVANCE }}
           MAX_PER_CATEGORY: ${{ secrets.MAX_PER_CATEGORY }}
           SITE_URL: ${{ secrets.SITE_URL }}
+          CF_ANALYTICS_TOKEN: ${{ secrets.CF_ANALYTICS_TOKEN }}
           BEEHIIV_API_KEY: ${{ secrets.BEEHIIV_API_KEY }}
           BEEHIIV_PUBLICATION_ID: ${{ secrets.BEEHIIV_PUBLICATION_ID }}
           BEEHIIV_SUBSCRIBE_URL: ${{ secrets.BEEHIIV_SUBSCRIBE_URL }}

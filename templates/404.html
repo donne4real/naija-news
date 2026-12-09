@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found — Naija News Digest</title>
+<style>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#f5f7fa;color:#222;text-align:center}
+.wrap{max-width:600px;margin:0 auto;padding:80px 20px}
+h1{color:#008751}
+a{color:#008751}
+@media (prefers-color-scheme:dark){body{background:#121212;color:#e6e6e6}a{color:#4caf50}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>🇳🇬 Page not found</h1>
+  <p>That page doesn't exist. Try <a href="/">today's digest</a>, the <a href="/archive.html">archive</a> or <a href="/search.html">search</a>.</p>
+</div>
+{% if analytics_token %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ analytics_token }}"}'></script>{% endif %}
+</body>
+</html>

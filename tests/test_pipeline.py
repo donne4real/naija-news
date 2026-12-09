@@ -266,3 +266,16 @@ def test_dedup_merges_contained_headline_but_not_shared_name_only():
 def test_entertainment_category_is_recognised():
     assert summarize._norm_cat("Music") == "Entertainment"
     assert summarize._norm_cat("entertainment") == "Entertainment"
+
+
+def test_render_writes_404_og_image_and_optional_analytics(tmp_path, monkeypatch):
+    items = [{"title": "T", "sources": ["A"], "link": "https://x.ng/1", "published": "2026-12-09T01:00:00+00:00",
+              "summary": "A summary that is long enough to be shown.", "why": "w", "category": "National"}]
+    monkeypatch.delenv("CF_ANALYTICS_TOKEN", raising=False)
+    render.render_all(items, "2026-12-09", str(tmp_path))
+    assert (tmp_path / "404.html").is_file() and (tmp_path / "og.png").is_file()
+    assert "cloudflareinsights" not in (tmp_path / "index.html").read_text(encoding="utf-8")
+    assert "/og.png" in (tmp_path / "index.html").read_text(encoding="utf-8")
+    monkeypatch.setenv("CF_ANALYTICS_TOKEN", "tok123")
+    render.render_all(items, "2026-12-09", str(tmp_path))
+    assert "tok123" in (tmp_path / "index.html").read_text(encoding="utf-8")

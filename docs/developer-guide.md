@@ -57,14 +57,16 @@ naija-news/
 ## 3. Data sources
 
 ### RSS feeds (`src/sites.py`)
-~13 Nigerian news sites. Each entry: `{"name": ..., "url": ...}`. `fetch.py` uses `feedparser` + `requests` with a browser User-Agent. Failed feeds are logged and skipped (never fail the run).
+~13 Nigerian news sites. Each entry: `{"name": ..., "url": ...}`. `fetch.py` fetches feeds in parallel (8 threads) with `feedparser` + `requests` and a browser User-Agent. Requests retry with backoff on timeouts, 429 and 5xx (`config.get_with_retry`). Failed feeds are logged and skipped (never fail the run). If a feed ships full article text (`content:encoded`) it is used as the story text. Items with no date are assumed to be 24h old.
 
 ### LLM summarization (`src/summarize.py`)
 - Provider-agnostic OpenAI-compatible client. Supported: `openai`, `groq`, `openrouter`, `mistral`, `deepseek`, `gemini`, `anthropic`, `together`.
 - Resolution order: `LLM_PROVIDER` → env-specific key → generic `LLM_API_KEY` → `LLM_BASE_URL`/`LLM_MODEL` overrides.
 - Automatic fallback: primary → `LLM_FALLBACK_PROVIDER` → RSS snippets.
 - Anthropic returns JSON wrapped in markdown fences; the code strips them before `json.loads`.
-- Prompt asks for `summary`, `why`, and `category` (Politics/National/Sports/Business/Technology/Other).
+- Prompt asks for `summary`, `why`, `category` (Politics/National/Sports/Business/Technology/Entertainment/Other), `relevance` (0-10 Nigerian relevance) and `clickbait`. Story text is marked as untrusted data in the prompt.
+- Responses are validated: malformed items are ignored, missing stories are flagged and retried, categories map through exact match + synonyms (unknown → National). HTTP calls retry on timeouts/429/5xx.
+- `CATEGORIES` lives in `src/config.py`.
 
 ### Exchange rates (`src/fx.py`)
 `https://open.er-api.com/v6/latest/USD` — free, no key. Computes NGN per USD/GBP/EUR.
@@ -77,18 +79,19 @@ naija-news/
 
 1. Compute `date_str` (UTC). **Skip** if `public/digests/{date}.html` exists (unless `FORCE_RUN=1`).
 2. Fetch all RSS feeds → raw items.
-3. `dedup.dedup()` clusters by title similarity (threshold `DEDUP_THRESHOLD`).
-4. Filter out links already in `published.json` (prevents repeats across days).
+3. `dedup.dedup()` clusters by title similarity (Jaccard ≥ `DEDUP_THRESHOLD`, or a headline contained in another: 3+ shared words and ≥80% of the shorter one).
+4. Filter out links already in `published.json` (prevents repeats across days). Links are compared in normalised form (`dedup.normalize_url`: no scheme/`www`/query/fragment/trailing slash).
 5. `dedup.rank()` scores by `len(sources)*RANK_SOURCE_WEIGHT + recency` (recency window `RANK_RECENCY_HOURS`), takes `TOP_N`.
 6. Inject up to 3 TechCabal stories (to guarantee a Technology section).
-7. `enrich.fetch_article_text()` fetches article text for each candidate.
+7. `enrich.fetch_many()` fetches article text for each candidate in parallel; blocked/paywalled pages are detected and fall back to the feed snippet.
 8. `summarize.summarize()` calls the LLM; falls back to snippets.
-9. Balance into categories (up to `MAX_PER_CATEGORY` each, total `DIGEST_SIZE`).
-10. Record new links in `published.json`.
+9. `filter_quality()` drops clickbait and stories below `MIN_RELEVANCE` (skipped if it would remove most stories).
+10. `balance()` picks round-robin across categories (up to `MAX_PER_CATEGORY` each, total `DIGEST_SIZE`; no backfill past the cap).
 11. `fx.get_rates()`.
-12. `render.render_all()` writes `index.html`, `digests/{date}.html`, `archive.html`, `digest.json`.
-13. `publish.publish_all()` posts to Beehiiv (or Resend).
-14. Deploy (via workflow) to Cloudflare Pages.
+12. `render.render_all()` writes `index.html`, `digests/{date}.html`, `archive.html`, `digest.json`, `feed.xml`, `sitemap.xml`, `robots.txt`, `404.html`, `search.html` and copies `static/` (OG image).
+13. Record new links in `published.json` (only after a successful render).
+14. `publish.publish_all()` posts to Beehiiv (or Resend: one message per recipient, HTML + plain text).
+15. Deploy (via workflow) to Cloudflare Pages.
 
 ## 5. Dedup & ranking (`src/dedup.py`)
 
@@ -114,7 +117,8 @@ See `.env.example`. Key groups:
 - **LLM:** `LLM_PROVIDER`, `LLM_API_KEY`, `LLM_MODEL`, `LLM_BASE_URL`, `LLM_FALLBACK_PROVIDER`, `LLM_FALLBACK_MODEL`, plus provider-specific keys.
 - **Email:** `BEEHIIV_API_KEY`, `BEEHIIV_PUBLICATION_ID`, `BEEHIIV_SUBSCRIBE_URL`, `RESEND_API_KEY`, `RESEND_FROM`, `RESEND_TO`.
 - **Cloudflare:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `PAGES_PROJECT_NAME`.
-- **Tuning:** `DEDUP_THRESHOLD`, `RANK_SOURCE_WEIGHT`, `RANK_RECENCY_HOURS`, `TOP_N`, `DIGEST_SIZE`, `MAX_PER_CATEGORY`.
+- **Tuning:** `DEDUP_THRESHOLD`, `RANK_SOURCE_WEIGHT`, `RANK_RECENCY_HOURS`, `TOP_N`, `DIGEST_SIZE`, `MAX_PER_CATEGORY`, `FEED_CAP`, `MIN_RELEVANCE` (default 4).
+- **Site:** `SITE_URL` (used in RSS, sitemap, canonical/OG URLs), `CF_ANALYTICS_TOKEN` (optional Cloudflare Web Analytics beacon; omitted when unset).
 - **Control:** `FORCE_RUN`, `OUT_DIR`.
 
 ## 8. Deployment
@@ -133,9 +137,9 @@ See `.env.example`. Key groups:
 
 ## 10. Testing / dry runs
 
-There are no automated tests. To test safely:
+Automated tests live in `tests/` (`python -m pytest`); CI also runs `ruff check src tests` on every push/PR. Dependabot opens weekly dependency PRs. To dry-run the pipeline safely:
 - `python3 -m src.run` — skips if today's digest exists.
-- `FORCE_RUN=1 python3 -m src.run` — forces a full run (will create a Beehiiv post).
+- `FORCE_RUN=1 OUT_DIR=/tmp/out RESEND_API_KEY= BEEHIIV_API_KEY= python3 -m src.run` — forces a full run into a scratch folder without sending email. (It still appends to `published.json`; `git checkout published.json` afterwards.)
 - To test publishing without re-running the pipeline, load `public/digest.json` and call `publish.publish_all(...)`.
 - To test the LLM fallback, unset `ANTHROPIC_API_KEY` and set `LLM_PROVIDER=anthropic`.
 

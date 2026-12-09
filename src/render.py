@@ -1,5 +1,6 @@
 import os
 import json
+import shutil
 import html as _html
 from datetime import datetime, timezone
 from email.utils import format_datetime
@@ -14,6 +15,7 @@ def _env():
     # block javascript:/data: links coming from third-party feeds
     env.filters["safe_url"] = lambda u: u if str(u or "").lower().startswith(("http://", "https://")) else "#"
     env.globals["site_url"] = site_url()
+    env.globals["analytics_token"] = (os.getenv("CF_ANALYTICS_TOKEN") or "").strip()
     return env
 
 
@@ -135,6 +137,14 @@ def render_all(items, date_str, out_dir, fx=None):
     with open(os.path.join(out_dir, "feed.xml"), "w", encoding="utf-8") as f:
         f.write(rss)
 
+
+    # static assets (OG image, ...) and 404 page
+    static_dir = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "static")
+    if os.path.isdir(static_dir):
+        for fn in os.listdir(static_dir):
+            shutil.copy2(os.path.join(static_dir, fn), os.path.join(out_dir, fn))
+    with open(os.path.join(out_dir, "404.html"), "w", encoding="utf-8") as f:
+        f.write(env.get_template("404.html").render())
 
     # sitemap + robots
     urls = [f"{site}/", f"{site}/archive.html", f"{site}/search.html"] + [f"{site}/digests/{d}.html" for d in digests]
