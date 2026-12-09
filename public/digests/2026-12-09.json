@@ -4,7 +4,13 @@
     "usd": 1364.289747,
     "gbp": 1774.3327142695503,
     "eur": 1481.8203261701885,
-    "updated": "Wed, 09 Dec 2026 00:02:32 +0000"
+    "updated": "Wed, 09 Dec 2026 00:02:32 +0000",
+    "fuel": {
+      "petrol": 1260.0,
+      "diesel": null,
+      "updated": "2026-12-09",
+      "source": "fueltracker.ng"
+    }
   },
   "items": [
     {
