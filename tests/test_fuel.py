@@ -45,3 +45,15 @@ def test_renders_in_page_and_email(tmp_path):
     assert "Fuel/litre" in publish._build_html([], "2026-12-09", fx)
     render.render_all([], "2026-12-09", str(tmp_path / "b"), fx={"usd": 1500.0, "fuel": {}})
     assert "Fuel (" not in (tmp_path / "b" / "index.html").read_text(encoding="utf-8")
+
+
+def test_rerender_shows_current_fuel_on_latest_only(tmp_path, monkeypatch):
+    from src import run
+    ddir = tmp_path / "digests"
+    ddir.mkdir()
+    for d in ("2026-12-08", "2026-12-09"):
+        (ddir / f"{d}.json").write_text(json.dumps({"date": d, "fx": {"usd": 1500.0}, "items": []}), encoding="utf-8")
+    monkeypatch.setattr(run.fuel, "get_prices", lambda: {"petrol": 1260.0, "diesel": None, "updated": "2026-12-09", "source": "x"})
+    run.rerender(str(tmp_path))
+    assert "Petrol 1,260" in (tmp_path / "index.html").read_text(encoding="utf-8")
+    assert "Petrol" not in (tmp_path / "digests" / "2026-12-08.html").read_text(encoding="utf-8")

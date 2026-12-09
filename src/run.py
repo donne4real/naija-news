@@ -117,7 +117,11 @@ def rerender(out_path):
     for d in dates:
         with open(os.path.join(ddir, f"{d}.json"), encoding="utf-8") as fh:
             data = json.load(fh)
-        render.render_all(data.get("items", []), d, out_path, fx=data.get("fx"))
+        rates = dict(data.get("fx") or {})
+        if d == dates[-1]:
+            # fuel prices are manual data: show the current values on the latest page
+            rates["fuel"] = fuel.get_prices()
+        render.render_all(data.get("items", []), d, out_path, fx=rates)
     log.info(f"[run] re-rendered {len(dates)} digests (latest {dates[-1]})")
     return len(dates)
 
