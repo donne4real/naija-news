@@ -7,12 +7,12 @@
 - [x] Archive, search, RSS feed, sitemap, robots, canonical/OG tags, 404 page, dark mode
 - [x] Tests + CI (pytest, ruff), Dependabot, retries, parallel fetching
 - [x] Fuel-price strip (manual `data/fuel.json`, auto-hides when stale)
+- [x] Subscribe flow (Beehiiv secrets set, nightly send), custom domain https://news.leyesapps.com, Cloudflare Web Analytics
 - [x] Security pass: escaped search/email output, safe links, per-recipient email
 
 ## Next (needs you)
-1. **Subscribe flow** — create a Beehiiv (or Resend) audience, then add `BEEHIIV_SUBSCRIBE_URL` (and `BEEHIIV_API_KEY` / `BEEHIIV_PUBLICATION_ID` for sending) as GitHub secrets.
-2. **Custom domain** — Cloudflare Pages → Custom domains, then set the `SITE_URL` secret.
-3. **Analytics** — enable Cloudflare Web Analytics and set the `CF_ANALYTICS_TOKEN` secret.
+1. **Fuel prices** — fill in `data/fuel.json` (petrol, diesel, updated date, source) to turn the strip on.
+2. **Search Console** — submit https://news.leyesapps.com/sitemap.xml.
 
 ## Ideas
 - Embedding-based dedup/ranking; "story timeline" for follow-up coverage
