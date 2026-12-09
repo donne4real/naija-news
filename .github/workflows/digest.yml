@@ -58,7 +58,7 @@ jobs:
             echo "No new digest to commit"
           else
             git commit -m "Archive digest $(date -u +%F)"
-            git pull --rebase -q
+            git pull --rebase --autostash -q
             git push
           fi
 
