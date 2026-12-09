@@ -1,16 +1,27 @@
 import re
-import requests
+from concurrent.futures import ThreadPoolExecutor
+
 from bs4 import BeautifulSoup
 
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+from src.config import get_with_retry
+
+# Text that shows up when we were served a bot-wall / paywall instead of the article.
+_JUNK_MARKERS = (
+    "enable javascript", "subscribe to continue", "subscribe to read",
+    "verify you are human", "just a moment", "access denied", "are you a robot",
+)
+
+
+def _looks_blocked(text):
+    low = text.lower()
+    return len(text) < 200 and any(m in low for m in _JUNK_MARKERS)
 
 
 def fetch_article_text(url, max_chars=4000):
     if not url:
         return ""
     try:
-        r = requests.get(url, timeout=20, headers={"User-Agent": UA})
-        r.raise_for_status()
+        r = get_with_retry(url)
     except Exception as e:
         print(f"[enrich] fetch failed {url}: {e}")
         return ""
@@ -31,4 +42,13 @@ def fetch_article_text(url, max_chars=4000):
         paras = [p.get_text(" ", strip=True) for p in soup.find_all("p")]
         text = " ".join(paras)
     text = re.sub(r"\s+", " ", text).strip()
+    if _looks_blocked(text):
+        print(f"[enrich] blocked/paywalled page, using snippet: {url}")
+        return ""
     return text[:max_chars]
+
+
+def fetch_many(urls, workers=8):
+    """Fetch article text for many URLs concurrently; returns texts in input order."""
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        return list(ex.map(fetch_article_text, urls))

@@ -1,11 +1,11 @@
 import os
 import re
 import feedparser
-import requests
-from datetime import datetime, timezone
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
 from dateutil import parser as dateparser
 
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+from src.config import get_with_retry
 
 
 def _parse_date(entry):
@@ -26,7 +26,8 @@ def _parse_date(entry):
                 return datetime(*st[:6], tzinfo=timezone.utc)
             except Exception:
                 pass
-    return datetime.now(timezone.utc)
+    # no usable date: assume a day old so undated items never outrank fresh ones
+    return datetime.now(timezone.utc) - timedelta(hours=24)
 
 
 def _clean_html(html):
@@ -48,8 +49,7 @@ def fetch_source(src, cap=None):
         cap = int(os.getenv("FEED_CAP") or "30")
     items = []
     try:
-        r = requests.get(src["url"], timeout=20, headers={"User-Agent": UA})
-        r.raise_for_status()
+        r = get_with_retry(src["url"])
         feed = feedparser.parse(r.content)
         for e in feed.entries[:cap]:
             items.append({
@@ -66,9 +66,8 @@ def fetch_source(src, cap=None):
 
 
 def fetch_all(sources, cap=None):
-    out = []
     if cap is None:
         cap = int(os.getenv("FEED_CAP") or "30")
-    for s in sources:
-        out.extend(fetch_source(s, cap=cap))
-    return out
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        results = list(ex.map(lambda s: fetch_source(s, cap=cap), sources))
+    return [item for items in results for item in items]
