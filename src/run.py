@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from dotenv import load_dotenv
 load_dotenv()
 
-from src import sites, fetch, dedup, enrich, summarize, render, publish, fx, fuel
+from src import sites, fetch, dedup, enrich, summarize, render, publish, fx, fuel, embed
 import logging
 
 from src.config import CATEGORIES, env_int, log
@@ -63,20 +63,26 @@ def filter_quality(items, min_relevance):
     return kept, dropped
 
 
-def drop_near_duplicates(items, min_shared=3, min_jaccard=0.25):
+def drop_near_duplicates(items, min_shared=3, min_jaccard=0.25, vectors=None):
     """Drop later stories that cover the same event as an earlier (higher-ranked) one.
 
     Headline-level dedup misses follow-ups such as "X appears in court" vs "AGF
     intervenes in X trial"; here we compare the finished titles with a looser rule
     that still needs several shared distinctive words.
     """
-    kept, kept_tokens = [], []
-    for it in items:
+    kept, kept_tokens, kept_vecs = [], [], []
+    thr = embed.threshold()
+    for n, it in enumerate(items):
         toks = dedup._tokens(it.get("title", ""))
+        vec = vectors[n] if vectors else None
         dup = any(len(toks & k) >= min_shared and dedup._sim(toks, k) >= min_jaccard for k in kept_tokens)
+        if not dup and vec is not None:
+            dup = any(embed.cosine(vec, kv) >= thr for kv in kept_vecs)
         if not dup:
             kept.append(it)
             kept_tokens.append(toks)
+            if vec is not None:
+                kept_vecs.append(vec)
     return kept
 
 
@@ -146,6 +152,11 @@ def main():
     log.info(f"[run] fetched {len(items)} raw items")
     stories = dedup.dedup(items)
     log.info(f"[run] {len(stories)} unique stories")
+    vecs = embed.embed_texts([s["title"] for s in stories])
+    if vecs:
+        n0 = len(stories)
+        stories = dedup.merge_stories(stories, embed.group_similar(vecs))
+        log.info(f"[run] semantic dedup merged {n0 - len(stories)} stories; {len(stories)} remain")
 
     # filter out stories already published on previous days
     seen_path = os.getenv("PUBLISHED_FILE") or os.path.join(base, "published.json")
@@ -168,7 +179,8 @@ def main():
     log.info(f"[run] quality filter dropped {dropped} stories")
 
     before = len(summarized)
-    summarized = drop_near_duplicates(summarized)
+    vecs = embed.embed_texts([f"{it.get('title', '')}. {it.get('summary', '')}" for it in summarized])
+    summarized = drop_near_duplicates(summarized, vectors=vecs)
     log.info(f"[run] dropped {before - len(summarized)} near-duplicate stories")
 
     summarized, counts = balance(summarized, env_int("DIGEST_SIZE", 15), env_int("MAX_PER_CATEGORY", 3))

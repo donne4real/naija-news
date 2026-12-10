@@ -84,6 +84,28 @@ def dedup(items, threshold=None):
     return stories
 
 
+def merge_stories(stories, groups):
+    """Merge stories that share a group id (from embedding similarity) into one.
+
+    The earliest-published story provides the title/link; sources and snippets are combined,
+    so a story covered by several outlets ranks higher.
+    """
+    merged = {}
+    for st, gid in zip(stories, groups, strict=True):
+        cur = merged.get(gid)
+        if cur is None:
+            merged[gid] = st
+            continue
+        cur["items"].extend(st["items"])
+        cur["sources"] = sorted(set(cur["sources"]) | set(st["sources"]))
+        for sn in st["snippets"]:
+            if sn not in cur["snippets"]:
+                cur["snippets"].append(sn)
+        if st["published"] < cur["published"]:
+            cur["published"], cur["title"], cur["link"] = st["published"], st["title"], st["link"]
+    return list(merged.values())
+
+
 def rank(stories, top_n=5):
     now = datetime.now(timezone.utc)
     source_weight = float(os.getenv("RANK_SOURCE_WEIGHT") or "2")

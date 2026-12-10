@@ -23,6 +23,9 @@ Optionally override `LLM_BASE_URL`, `LLM_MODEL`, `LLM_API_KEY`. Provider-specifi
 - `SITE_URL`: public site URL used in the RSS feed, sitemap and canonical links.
 - `DIGEST_SIZE`, `MAX_PER_CATEGORY`, `TOP_N`, `FEED_CAP`, `DEDUP_THRESHOLD`, `RANK_*`: see `.env.example`.
 
+## Semantic dedup
+With `GEMINI_API_KEY` set, stories are also compared by meaning (Gemini embeddings): near-identical coverage with different wording is merged before ranking, so multi-outlet stories rank higher, and again on the final digest. `SEMANTIC_THRESHOLD` (default 0.83) tunes strictness; `SEMANTIC_DEDUP=0` disables it. If the embeddings call fails, the pipeline silently uses the word-overlap dedup only.
+
 ## Fuel-price strip
 There is no reliable free API for Nigerian pump prices, so edit `data/fuel.json` (`petrol`, `diesel` in NGN/litre, `updated` as YYYY-MM-DD, optional `source`) when prices change. The strip is hidden while values are empty or older than 45 days (`FUEL_MAX_AGE_DAYS`). Env vars `FUEL_PETROL_NGN`, `FUEL_DIESEL_NGN`, `FUEL_UPDATED` override the file.
 
