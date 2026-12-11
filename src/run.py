@@ -74,7 +74,7 @@ def drop_near_duplicates(items, min_shared=3, min_jaccard=0.25, vectors=None):
     thr = embed.threshold()
     for n, it in enumerate(items):
         toks = dedup._tokens(it.get("title", ""))
-        vec = vectors[n] if vectors else None
+        vec = vectors[n] if (vectors and n < len(vectors)) else None
         dup = any(len(toks & k) >= min_shared and dedup._sim(toks, k) >= min_jaccard for k in kept_tokens)
         if not dup and vec is not None:
             dup = any(embed.cosine(vec, kv) >= thr for kv in kept_vecs)
@@ -170,7 +170,7 @@ def main():
     top, injected = inject_tech(top, stories)
     log.info(f"[run] top {len(top)} selected (injected {injected} tech)")
 
-    for s, text in zip(top, enrich.fetch_many([s["link"] for s in top]), strict=True):
+    for s, text in zip(top, enrich.fetch_many([s["link"] for s in top])):
         s["article_text"] = text
 
     summarized = summarize.summarize(top)

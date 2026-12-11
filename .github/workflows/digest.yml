@@ -55,6 +55,13 @@ jobs:
           BEEHIIV_SUBSCRIBE_URL: ${{ secrets.BEEHIIV_SUBSCRIBE_URL }}
         run: python -m src.run
 
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy public --project-name=naija-news --branch=main
+
       - name: Commit daily digest to archive
         run: |
           git config user.name "github-actions[bot]"
@@ -67,10 +74,3 @@ jobs:
             git pull --rebase --autostash -q
             git push
           fi
-
-      - name: Deploy to Cloudflare Pages
-        uses: cloudflare/wrangler-action@v4
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy public --project-name=naija-news --branch=main

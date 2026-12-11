@@ -91,7 +91,7 @@ def merge_stories(stories, groups):
     so a story covered by several outlets ranks higher.
     """
     merged = {}
-    for st, gid in zip(stories, groups, strict=True):
+    for st, gid in zip(stories, groups):
         cur = merged.get(gid)
         if cur is None:
             merged[gid] = st

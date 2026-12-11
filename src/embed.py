@@ -49,9 +49,9 @@ def embed_texts(texts):
 def cosine(a, b):
     na = math.sqrt(sum(x * x for x in a))
     nb = math.sqrt(sum(x * x for x in b))
-    if not na or not nb:
+    if not na or not nb or len(a) != len(b):
         return 0.0
-    return sum(x * y for x, y in zip(a, b, strict=True)) / (na * nb)
+    return sum(x * y for x, y in zip(a, b)) / (na * nb)
 
 
 def threshold():
