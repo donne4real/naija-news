@@ -7,29 +7,64 @@
 <style>
 body{font-family:system-ui,Arial,sans-serif;margin:0;background:#f5f7fa;color:#222}
 .wrap{max-width:800px;margin:0 auto;padding:24px 20px}
-h1{color:#008751;margin-bottom:4px}
+h1{color:#00703f;margin-bottom:4px}
 .sub{color:#666;font-size:14px;margin-bottom:16px}
-a{color:#008751}
+a{color:#00703f}
 ul{list-style:none;padding:0}
 li{background:#fff;border-radius:8px;padding:12px 16px;margin:8px 0;box-shadow:0 2px 6px rgba(0,0,0,.06)}
 li a{font-weight:600;text-decoration:none}
-.footer{font-size:12px;color:#888;margin-top:24px;text-align:center}
+.footer{font-size:12px;color:#6b6b6b;margin-top:24px;text-align:center}
 
 body.dark{background:#121212;color:#e6e6e6}
 body.dark .card{background:#1e1e1e;box-shadow:0 2px 8px rgba(0,0,0,.4)}
 body.dark .fx{background:#1e1e1e}
+body.dark a,body.dark h1{color:#4caf50}
+body.dark .sub,body.dark .footer,body.dark .sources{color:#b0b0b0}
+body.dark input{background:#1e1e1e;color:#e6e6e6;border-color:#444}
 #themeToggle{position:fixed;top:12px;right:12px;background:#008751;color:#fff;border:none;border-radius:20px;padding:6px 12px;cursor:pointer;font-size:12px;z-index:10}
 </style>
 </head>
 <body>
 <button id="themeToggle" onclick="toggleTheme()">🌙 Dark</button>
-<div class="wrap">
+<div class="wrap" role="main">
   <h1>🇳🇬 Naija News Digest — Archive</h1>
   <div class="sub"><a href="search.html">Search</a> · <a href="archive.html">Past roundups</a></div>
   <div class="sub">Past daily roundups</div>
   <ul>
   
+    <li><a href="digests/2026-12-11.html">2026-12-11</a></li>
+  
+    <li><a href="digests/2026-12-10.html">2026-12-10</a></li>
+  
+    <li><a href="digests/2026-12-09.html">2026-12-09</a></li>
+  
+    <li><a href="digests/2026-12-08.html">2026-12-08</a></li>
+  
+    <li><a href="digests/2026-12-07.html">2026-12-07</a></li>
+  
+    <li><a href="digests/2026-12-06.html">2026-12-06</a></li>
+  
+    <li><a href="digests/2026-12-05.html">2026-12-05</a></li>
+  
+    <li><a href="digests/2026-12-04.html">2026-12-04</a></li>
+  
+    <li><a href="digests/2026-12-02.html">2026-12-02</a></li>
+  
+    <li><a href="digests/2026-12-01.html">2026-12-01</a></li>
+  
+    <li><a href="digests/2026-11-30.html">2026-11-30</a></li>
+  
     <li><a href="digests/2026-11-29.html">2026-11-29</a></li>
+  
+    <li><a href="digests/2026-11-28.html">2026-11-28</a></li>
+  
+    <li><a href="digests/2026-11-27.html">2026-11-27</a></li>
+  
+    <li><a href="digests/2026-11-26.html">2026-11-26</a></li>
+  
+    <li><a href="digests/2026-11-25.html">2026-11-25</a></li>
+  
+    <li><a href="digests/2026-11-24.html">2026-11-24</a></li>
   
     <li><a href="digests/2026-11-23.html">2026-11-23</a></li>
   
@@ -41,12 +76,13 @@ body.dark .fx{background:#1e1e1e}
   
   </ul>
   <p><a href="index.html">← Latest</a></p>
-  <div class="footer">Generated 2026-11-29 01:42 UTC.</div>
+  <div class="footer">Generated 2026-12-11 20:40 UTC.</div>
 </div>
 
 <script>
 function toggleTheme(){const b=document.body;b.classList.toggle('dark');const dark=b.classList.contains('dark');localStorage.setItem('theme',dark?'dark':'light');var t=document.getElementById('themeToggle');if(t)t.textContent=dark?'☀️ Light':'🌙 Dark';}
-(function(){if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark');var t=document.getElementById('themeToggle');if(t)t.textContent='☀️ Light';}})();
+(function(){if((localStorage.getItem('theme')||(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))==='dark'){document.body.classList.add('dark');var t=document.getElementById('themeToggle');if(t)t.textContent='☀️ Light';}})();
 </script>
+
 </body>
 </html>

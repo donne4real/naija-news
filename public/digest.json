@@ -1,176 +1,148 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-12-11",
   "fx": {
-    "usd": 1363.101799,
-    "gbp": 1786.1986804345263,
-    "eur": 1491.9495456625054,
-    "updated": "Sun, 29 Nov 2026 00:02:31 +0000"
+    "usd": 1376.980312,
+    "gbp": 1786.2493312819927,
+    "eur": 1488.017679242775,
+    "updated": "Fri, 11 Dec 2026 00:02:31 +0000",
+    "fuel": {
+      "petrol": 1260.0,
+      "diesel": null,
+      "updated": "2026-12-09",
+      "source": "fueltracker.ng"
+    }
   },
   "items": [
     {
-      "title": "NIGERIA MUST FOLLOW THE MONEY",
+      "title": "2027: Ex-SSG Emerges APC Senatorial Candidate For Lagos West",
       "sources": [
-        "ThisDay"
+        "Channels TV",
+        "Daily Trust",
+        "Tribune"
       ],
-      "link": "https://www.thisdaylive.com/2026/11/29/nigeria-must-follow-the-money/",
-      "published": "2026-11-29T01:05:21+00:00",
-      "summary": "Nigeria's Revenue Service has revealed that inadequate data and poorly organized financial records are hampering efforts to combat illicit financial flows in the country. Preliminary analysis using UN methods identified trillions of naira in potential trade-related illicit financial flow risks, including suspected import under-invoicing and customs duty evasion.",
-      "why": "Addressing illicit financial flows is critical for protecting Nigeria's revenue and funding development as the country faces fiscal constraints and rising public debt.",
+      "link": "https://www.channelstv.com/2026/12/10/2027-ex-ssg-emerges-apc-senatorial-candidate-for-lagos-west/",
+      "published": "2026-12-10T19:22:08+00:00",
+      "summary": "The Lagos State APC has announced Abimbola Salu-Hundeyin, a former Secretary to the Lagos State Government, as its senatorial candidate for Lagos West in the 2027 general elections. Salu-Hundeyin, a lawyer with over three decades of professional experience, secured 112,778 votes in an affirmation exercise and fills the vacancy left by Senator Idiat Adebule's death.",
+      "why": "Important for Lagos politics and the 2027 elections; shows APC's candidate selection process for a major senatorial seat.",
       "category": "Politics"
     },
     {
-      "title": "FATED TO CONTROVERSY: Omo-Agege’s ‘rig and die’ theory has fouled",
+      "title": "Plateau killings: Shettima to visit state, commiserate with victims, families",
       "sources": [
-        "ThisDay"
+        "Punch",
+        "Tribune"
       ],
-      "link": "https://www.thisdaylive.com/2026/11/29/fated-to-controversy-omo-ageges-rig-and-die-theory-has-fouled/",
-      "published": "2026-11-29T01:00:00+00:00",
-      "summary": "Former Deputy Senate President Ovie Omo-Agege's nomination as the NDC candidate for Delta Central Senatorial District in 2027 was nullified by a Federal High Court in Warri. The article traces Omo-Agege's controversial political career, including his party-hopping from PDP to Labour Party to APC, his suspension from the Senate in 2018, and his alleged involvement in the mace theft incident that same year.",
-      "why": "The court ruling and Omo-Agege's controversial political history signal potential instability in Delta State politics ahead of the 2027 elections.",
-      "category": "Politics"
-    },
-    {
-      "title": "Seriki Family Feud Deepens as Late Ambassador’s Widows Head Back to Court over His Will",
-      "sources": [
-        "ThisDay"
-      ],
-      "link": "https://www.thisdaylive.com/2026/11/29/seriki-family-feud-deepens-as-late-ambassadors-widows-head-back-to-court-over-his-will/",
-      "published": "2026-11-29T01:01:47+00:00",
-      "summary": "The Seriki family feud has escalated as Sholape Seriki, widow of late Ambassador Demola Seriki, disclosed that she has been served court papers by another widow, Wosilat Okoya-Seriki, over disputes regarding the ambassador's will and estate administration. The legal proceedings are scheduled for November 26, 2026, with another hearing expected in January 2027.",
-      "why": "The ongoing family dispute highlights the complexities of estate management and succession issues in prominent Nigerian families, particularly involving multiple widows.",
+      "link": "https://tribuneonlineng.com/plateau-killings-shettima-to-visit-state-commiserate-with-victims-families/",
+      "published": "2026-12-10T20:16:45+00:00",
+      "summary": "Vice President Kashim Shettima will visit Plateau State on Friday to assess recent attacks, commiserate with victims and families, and attend a graduation ceremony at the National Institute for Policy and Strategic Studies. The visit represents the Federal Government's commitment to addressing security challenges and restoring peace in affected communities.",
+      "why": "Reflects ongoing security concerns in Plateau State and federal government response to communal violence affecting citizens' safety.",
       "category": "National"
     },
     {
-      "title": "Sanwo-Olu: The Midas Touch of a Leader With a Heart of Gold",
+      "title": "Nigeria’s economic outlook for 2027 positive – CBN",
       "sources": [
-        "ThisDay"
+        "Premium Times",
+        "Vanguard"
       ],
-      "link": "https://www.thisdaylive.com/2026/11/29/sanwo-olu-the-midas-touch-of-a-leader-with-a-heart-of-gold/",
-      "published": "2026-11-29T00:58:11+00:00",
-      "summary": "Governor Babajide Sanwo-Olu's administration in Lagos has completed major infrastructure projects including the Blue Line Rail, Red Line Rail, Lekki Deep Sea Port, and numerous roads across all 20 local government areas. The governor has also invested in healthcare, education, food security through the Imota Rice Mill, and security infrastructure since taking office in May 2019.",
-      "why": "Sanwo-Olu's development record shapes perceptions of governance effectiveness in Nigeria's largest state and may influence electoral considerations.",
-      "category": "National"
-    },
-    {
-      "title": "Gala warned not to rush Osimhen return",
-      "sources": [
-        "Punch"
-      ],
-      "link": "https://punchng.com/gala-warned-not-to-rush-osimhen-return/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-11-29T01:10:14+00:00",
-      "summary": "Former Türkiye assistant coach Abdullah Ercan has warned Galatasaray against rushing Victor Osimhen back for Monday's Istanbul derby against Beşiktaş following his knee surgery. Osimhen, who has been sidelined since November 3, returned to training last week and will be assessed on Sunday before the match.",
-      "why": "Osimhen's fitness status is crucial for Galatasaray's performance and has implications for Nigeria's national team preparations.",
-      "category": "Sports"
-    },
-    {
-      "title": "Interlawa, Benin Arsenal clash at Onikan",
-      "sources": [
-        "Punch"
-      ],
-      "link": "https://punchng.com/interlawa-benin-arsenal-clash-at-onikan/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-11-29T01:02:38+00:00",
-      "summary": "Bottom-placed Inter Lagos will host Benin Arsenal at the Mobolaji Johnson Arena on Sunday in a crucial match for the struggling Lagos side. Inter Lagos sit 20th with seven points from 14 matches, while Benin Arsenal are eighth with 21 points, having won seven and lost seven of their matches.",
-      "why": "The match is significant for Inter Lagos' survival hopes as they attempt to climb out of the relegation zone with limited time remaining in the season.",
-      "category": "Sports"
-    },
-    {
-      "title": "PUNCH retains Newspaper, Editor of the Year at 35th DAME",
-      "sources": [
-        "Punch"
-      ],
-      "link": "https://punchng.com/punch-retains-newspaper-editor-of-the-year-at-35th-dame/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-11-29T01:25:32+00:00",
-      "summary": "PUNCH newspaper has retained the Newspaper of the Year and Editor of the Year awards at the 35th Diamond Awards for Media Excellence for the third consecutive year. Editor Oyetunji Abioye won Editor of the Year, while PUNCH journalists won multiple awards across reporting categories including solid minerals development, sports, and judiciary reporting.",
-      "why": "It demonstrates PUNCH's continued dominance in Nigerian print media and the quality of its investigative journalism.",
+      "link": "https://www.vanguardngr.com/2026/12/nigerias-economic-outlook-for-2027-positive-cbn/",
+      "published": "2026-12-10T21:11:15+00:00",
+      "summary": "Central Bank of Nigeria Governor Olayemi Cardoso has expressed a positive economic outlook for 2027, citing improvements in inflation, external reserves, and diaspora remittances which have reached the $1 billion monthly target. The CBN plans to increase monthly remittances to $1.5 billion by mid-2027 and outlined six strategic priorities including price stability and financial system strengthening.",
+      "why": "Critical for Nigerian economic planning and investor confidence; directly affects business, employment and cost of living for citizens.",
       "category": "Business"
     },
     {
-      "title": "All Eyes on Stanley Amuchie: As Fidelity Bank Prepares for a New Leadership Era",
+      "title": "Borno, Osun, Abuja startups win N10m at USPF innovation challenge",
       "sources": [
-        "ThisDay"
+        "News Agency of Nigeria"
       ],
-      "link": "https://www.thisdaylive.com/2026/11/29/all-eyes-on-stanley-amuchie-as-fidelity-bank-prepares-for-a-new-leadership-era/",
-      "published": "2026-11-29T00:54:35+00:00",
-      "summary": "Stanley Amuchie, Executive Director and Chief Operations Officer at Fidelity Bank, will become Managing Director and CEO on January 1, 2027, succeeding Dr Nneka Onyeali-Ikpe. Amuchie brings 18 years of experience from Zenith Bank and has been credited with digitizing over 92% of customer transactions and acquiring Union Bank UK since joining Fidelity in 2021.",
-      "why": "Leadership transitions at major financial institutions signal strategic direction and investor confidence in continuity and technical expertise.",
-      "category": "Business"
-    },
-    {
-      "title": "LeagueTalk launches ultimate sports fan marketplace",
-      "sources": [
-        "Punch"
-      ],
-      "link": "https://punchng.com/leaguetalk-launches-ultimate-sports-fan-marketplace/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-11-29T01:24:29+00:00",
-      "summary": "LeagueBook has launched LeagueTalk, a sports social commerce platform designed to reconnect fans with sports without betting, offering real-time statistics, fan communities, and official merchandise. The platform operates a 'Bet-Free User Interface' and functions across three phases: pre-match analysis, live match tracking, and post-match highlights with shopping features.",
-      "why": "It represents a significant shift in sports digital engagement by prioritizing fan experience over gambling, creating new opportunities for sports commerce in Nigeria.",
+      "link": "https://nannews.ng/innovation-6/",
+      "published": "2026-12-11T02:03:01+00:00",
+      "summary": "Three technology startups won ₦10 million combined at the 5th USPF Changemaker Challenge: Afara AI from Borno (₦5m), Clisense from Osun (₦3m) and SabiLab from Abuja (₦2m). The competition selected 10 finalists from 2,937 applications to develop ICT solutions for digital inclusion.",
+      "why": "Supports innovation and digital inclusion across Nigeria's underserved communities, advancing national tech development.",
       "category": "Technology"
     },
     {
-      "title": "The Extraordinary Exploits of Morayo Brown",
+      "title": "2027: Amnesty Int’l raises alarm over electoral violence, threats",
       "sources": [
-        "ThisDay"
+        "Punch",
+        "Vanguard"
       ],
-      "link": "https://www.thisdaylive.com/2026/11/29/the-extraordinary-exploits-of-morayo-brown/",
-      "published": "2026-11-29T01:00:09+00:00",
-      "summary": "Morayo Brown, daughter of late human rights lawyer Alao Aka-Bashorun, has built a remarkable career in Nigerian television, rising from content developer to managing director of TVC Entertainment and host of the award-winning Your View show. She recently launched her own production company, MAB Productions, and now hosts The Morayo Show syndicated across multiple platforms.",
-      "why": "Brown's trajectory demonstrates how individual talent and determination can establish a successful media career independent of family legacy in Nigeria's broadcasting industry.",
-      "category": "Technology"
-    },
-    {
-      "title": "Late Benjamin Afakwu: Celebrating a Life of Impact, 20 Years After",
-      "sources": [
-        "ThisDay"
-      ],
-      "link": "https://www.thisdaylive.com/2026/11/29/late-benjamin-afakwu-celebrating-a-life-of-impact-20-years-after/",
-      "published": "2026-11-29T01:03:55+00:00",
-      "summary": "A memorial service was held to honor the life and legacy of Late Architect Benjamin Sunday Afakwu, 20 years after his death in 2006. The event was attended by prominent personalities and celebrated his achievements as a distinguished professional, philanthropist, and Chief Technical Officer at the University of Port Harcourt.",
-      "why": "It highlights the enduring impact of notable Nigerians whose contributions to professional practice and community development continue to be recognized.",
-      "category": "Other"
-    },
-    {
-      "title": "From classmates to judges: Our 45-year marriage story –Justices Taiwo",
-      "sources": [
-        "Punch"
-      ],
-      "link": "https://punchng.com/from-classmates-to-judges-our-45-year-marriage-story-justices-taiwo/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-11-29T01:01:55+00:00",
-      "summary": "Retired Justice Taiwo Taiwo and his wife, retired Justice Oluwatoyin Taiwo, share their 45-year love story that began as classmates at the International School, University of Ibadan in 1975. Both pursued distinguished legal careers, with Oluwatoyin joining the bench before her husband, eventually becoming chief registrar of the Lagos State High Court.",
-      "why": "The couple's journey illustrates the possibility of maintaining a successful marriage while both pursuing high-profile judicial careers in Nigeria.",
-      "category": "Other"
-    },
-    {
-      "title": "Ipswich Women unveil record signing Ademiluyi",
-      "sources": [
-        "Punch"
-      ],
-      "link": "https://punchng.com/ipswich-women-unveil-record-signing-ademiluyi/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-11-29T01:00:07+00:00",
-      "summary": "Ipswich Town Women have completed the permanent signing of British-born Nigerian forward Princess Ademiluyi from NWSL side Gotham FC for a club-record fee on a three-and-a-half-year deal. The 20-year-old has been Ipswich's top scorer this season with four goals and has received her first call-up to the England under-23 side.",
-      "why": "Ademiluyi's record transfer and performance highlight the growing investment in women's football in England and the emergence of young Nigerian talent in the sport.",
-      "category": "Sports"
-    },
-    {
-      "title": "Tinubu or Guinness? Oshiomhole’s Viral Campaign Video Ignites Social Media Debate",
-      "sources": [
-        "ThisDay"
-      ],
-      "link": "https://www.thisdaylive.com/2026/11/29/tinubu-or-guinness-oshiomholes-viral-campaign-video-ignites-social-media-debate/",
-      "published": "2026-11-29T00:58:55+00:00",
-      "summary": "A viral video of Senator Adams Oshiomhole sharing Guinness with youths in Benin bars has sparked social media debate about whether it is a political message for President Tinubu or merely brand promotion. Critics argue the footage represents cheap populism and 'stomach infrastructure' tactics, contrasting with his elite lifestyle, while supporters view it as evidence he remains connected to ordinary Nigerians.",
-      "why": "The controversy highlights the tension between political authenticity and campaign theatrics as Nigeria approaches the 2027 elections.",
+      "link": "https://www.vanguardngr.com/2026/12/2027-amnesty-intl-raises-alarm-over-electoral-violence-threats/",
+      "published": "2026-12-10T20:27:33+00:00",
+      "summary": "Amnesty International has raised alarm over documented threats, violence and intimidation against political actors and voters ahead of Nigeria's 2027 elections, warning of visa bans and sanctions on sponsors of electoral violence if authorities fail to act. The organization cited specific incidents including threats from Sunday Igboho and concerns over armed individuals participating in political campaigns.",
+      "why": "Significant for Nigeria's democratic process and election integrity; highlights security risks that could affect the 2027 elections and national stability.",
       "category": "Politics"
     },
     {
-      "title": "Kwara family seeks abducted daughter’s rescue",
+      "title": "Why US warships operate in Nigerian waters – Navy",
       "sources": [
+        "Daily Trust",
         "Punch"
       ],
-      "link": "https://punchng.com/kwara-family-seeks-abducted-daughters-rescue/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-11-29T00:57:45+00:00",
-      "summary": "The family of 11-year-old Oluwanifemi Abiodun, abducted during a September 2025 attack on Oke-Ode community in Kwara State, has appealed to federal and state governments to intensify rescue efforts after more than 14 months without locating her. The attack also killed vigilante members, displaced families, and destroyed homes in the agrarian community.",
-      "why": "The prolonged abduction and community displacement underscore persistent security challenges in rural Nigeria and the need for coordinated rescue operations.",
+      "link": "https://dailytrust.com/why-us-warships-operate-in-nigerian-waters-navy/",
+      "published": "2026-12-10T19:07:28+00:00",
+      "summary": "The Nigerian Navy clarified that US warships operate in Nigerian waters with official approval to combat piracy and maritime crimes in the Gulf of Guinea, addressing public concerns about sovereignty violations. The Navy stated that foreign naval forces obtain permission before entering Nigerian territorial waters and collaborate through platforms like US Africa Command.",
+      "why": "Maritime security in the Gulf of Guinea affects Nigeria's trade, shipping industry, and regional stability, making foreign naval presence a matter of national interest.",
       "category": "National"
+    },
+    {
+      "title": "Nigerian equities shed N6.1 trillion as cement stocks tumble",
+      "sources": [
+        "Nairametrics",
+        "ThisDay"
+      ],
+      "link": "https://nairametrics.com/2026/12/10/breaking-nigerian-equities-shed-n6-1-trillion-as-cement-stocks-tumble/",
+      "published": "2026-12-10T19:35:32+00:00",
+      "summary": "Nigeria's stock market fell sharply on December 10, 2026, losing N6.1 trillion in market capitalisation as the NGX All-Share Index dropped 2.70%, driven primarily by steep declines in Dangote Cement, BUA Cement, and Dangote Refinery. The industrial goods sector was hit hardest, falling 8.56%, while banking shares remained relatively stable.",
+      "why": "Major stock market movements directly affect investor confidence, pension funds, and the broader economy, signalling economic health or concerns.",
+      "category": "Business"
+    },
+    {
+      "title": "African startups raise $3.28 billion in 11 months",
+      "sources": [
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/10/african-startups-raise-3-28-billion-in-11-months/",
+      "published": "2026-12-10T07:22:45+00:00",
+      "summary": "African startups raised $3.28 billion across 539 deals in the first 11 months of 2026, with November contributing $255 million led by companies like Yoco and Ignite Energy Access. The funding included 128 M&A deals and over 80 market expansions across the continent.",
+      "why": "Demonstrates African startup ecosystem growth and investment momentum, relevant to Nigerian entrepreneurs and investors.",
+      "category": "Technology"
+    },
+    {
+      "title": "ADC vows to resist attempt to postpone 2027 presidential election",
+      "sources": [
+        "Daily Trust",
+        "Punch"
+      ],
+      "link": "https://dailytrust.com/adc-vows-to-resist-attempt-to-postpone-2027-presidential-election/",
+      "published": "2026-12-10T16:02:38+00:00",
+      "summary": "The African Democratic Congress (ADC) warned INEC against postponing the January 16, 2027 presidential election, citing repeated missed statutory deadlines in voter registration and election personnel recruitment as evidence of potential deliberate delay. The party demanded full disclosure of INEC's preparedness and strict compliance with the December 15 deadline for publishing the final voter register.",
+      "why": "Election integrity and timely conduct are fundamental to democratic governance; any postponement would affect Nigeria's political calendar and public confidence in electoral processes.",
+      "category": "Politics"
+    },
+    {
+      "title": "BLord, Tinubu and Dangote: Nigeria’s most-searched people of 2026",
+      "sources": [
+        "Nairametrics",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/09/blord-tinubu-dangote-nigeria-2026/",
+      "published": "2026-12-09T11:17:35+00:00",
+      "summary": "BLord, President Tinubu and Aliko Dangote topped Google's 2026 trending people list in Nigeria, driven by a business dispute involving BLord, scrutiny of the president's economic policies ahead of 2027 elections, and Dangote's refinery public share offering. The rankings reflect rising search interest rather than total searches.",
+      "why": "Reflects major national storylines affecting the economy, politics and energy sector that engaged Nigerian public attention.",
+      "category": "National"
+    },
+    {
+      "title": "Nigeria’s CNG stations hit 128 as FG commissions four new facilities",
+      "sources": [
+        "BusinessDay",
+        "Nairametrics"
+      ],
+      "link": "https://nairametrics.com/2026/12/10/nigerias-cng-stations-hit-128-as-fg-commissions-four-new-facilities/",
+      "published": "2026-12-10T19:17:43+00:00",
+      "summary": "The Federal Government commissioned four new Compressed Natural Gas (CNG) stations, bringing the total to 128 facilities nationwide as part of efforts to expand gas infrastructure and promote CNG adoption for vehicles. The stations were developed through a partnership between AYM Shafa and the Midstream and Downstream Gas Infrastructure Fund.",
+      "why": "CNG infrastructure expansion reduces transport costs for Nigerians, supports the government's energy transition goals, and creates economic opportunities.",
+      "category": "Business"
     }
   ]
 }

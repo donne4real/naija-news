@@ -1,61 +1,238 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Naija News Digest</title>
     <link>https://naija-news.pages.dev/</link>
+    <atom:link href="https://naija-news.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily roundup of top Nigerian news stories</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:42:51 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:40:13 GMT</lastBuildDate>
+    <item>
+      <title>Naija News Digest — 2026-12-11</title>
+      <link>https://naija-news.pages.dev/digests/2026-12-11</link>
+      <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-12-11.html</guid>
+      <description>- 2027: Ex-SSG Emerges APC Senatorial Candidate For Lagos West (https://www.channelstv.com/2026/12/10/2027-ex-ssg-emerges-apc-senatorial-candidate-for-lagos-west/)
+- Plateau killings: Shettima to visit state, commiserate with victims, families (https://tribuneonlineng.com/plateau-killings-shettima-to-visit-state-commiserate-with-victims-families/)
+- Nigeria’s economic outlook for 2027 positive – CBN (https://www.vanguardngr.com/2026/12/nigerias-economic-outlook-for-2027-positive-cbn/)
+- Borno, Osun, Abuja startups win N10m at USPF innovation challenge (https://nannews.ng/innovation-6/)
+- 2027: Amnesty Int’l raises alarm over electoral violence, threats (https://www.vanguardngr.com/2026/12/2027-amnesty-intl-raises-alarm-over-electoral-violence-threats/)</description>
+      <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Naija News Digest — 2026-12-10</title>
+      <link>https://naija-news.pages.dev/digests/2026-12-10</link>
+      <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-12-10.html</guid>
+      <description>- 2027 Election: APC failed Lagosians on basic amenities — Opposition parties (https://www.vanguardngr.com/2026/12/2027-election-apc-failed-lagosians-on-basic-amenities-opposition-parties/)
+- Sanwo-Olu opens Opebi-Mende-Ojota Link Bridge to motorists (https://nairametrics.com/2026/12/09/sanwo-olu-opens-opebi-mende-ojota-link-bridge-to-motorists/)
+- Euromatch NPFL: Ayeni Bemoans Doma’s  Defeat To Rivers United (https://www.completesports.com/euromatch-npfl-ayeni-bemoans-domas-defeat-to-rivers-united/)
+- Cardoso to assume chairmanship of Islamic Finance Council (https://www.vanguardngr.com/2026/12/cardoso-to-assume-chairmanship-of-islamic-finance-council/)
+- From CorelDRAW to iOS apps: How Runor Jiroma turns curiosity into craft (https://techcabal.com/2026/12/09/runor-jiroma-turns-curiosity-into-craft/)</description>
+      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Naija News Digest — 2026-12-09</title>
+      <link>https://naija-news.pages.dev/digests/2026-12-09</link>
+      <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-12-09.html</guid>
+      <description>- Court dismisses El-Rufai’s N1bn rights suit against ICPC, AGF, IGP (https://www.vanguardngr.com/2026/12/court-dismisses-el-rufais-n1bn-rights-suit-against-icpc-agf-igp/)
+- Troops kill suspected terrorist kingpin, arrest alleged supplier in Niger (https://www.vanguardngr.com/2026/12/troops-kill-suspected-terrorist-kingpin-arrest-alleged-supplier-in-niger/)
+- PREVIEW: Arsenal, Madrid clash with contrasting records in crucial UCL tie (https://punchng.com/preview-arsenal-madrid-clash-with-contrasting-records-in-crucial-ucl-tie/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- CBN insists on January 1 deadline for data localisation, warns banks over offshore vendors (https://www.vanguardngr.com/2026/12/cbn-insists-on-january-1-deadline-for-data-localisation-warns-banks-over-offshore-vendors/)
+- Lagos Life Game tops Google’s 2026 Top Trending searches in Nigeria (https://techcabal.com/2026/12/09/lagos-life-game-tops-googles-2026-top-trending-searches-in-nigeria/)</description>
+      <pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Naija News Digest — 2026-12-08</title>
+      <link>https://naija-news.pages.dev/digests/2026-12-08</link>
+      <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-12-08.html</guid>
+      <description>- Tinubu Departs For US Wednesday  To Attend G20 Summit (https://leadership.ng/tinubu-departs-for-us-wednesday-to-attend-g20-summit/)
+- Olawepo-Hashim Seeks AU, UN Intervention Over Shanga, Plateau Killings Worsen (https://leadership.ng/olawepo-hashim-seeks-au-un-intervention-as-shanga-plateau-killings-worsen/)
+- Plateau attacks death toll rises to 106 (https://www.vanguardngr.com/2026/12/plateau-attacks-death-toll-rises-to-106/)
+- Five killed, three injured in multiple-vehicle crash in Ogun (https://www.vanguardngr.com/2026/12/five-killed-three-injured-in-multiple-vehicle-crash-in-ogun/)
+- 20-Year-Old Ethiopian Athlete Found Dead As Husband Becomes Main Suspect (https://leadership.ng/20-year-old-ethiopian-athlete-found-dead-as-husband-becomes-main-suspect/)</description>
+      <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Naija News Digest — 2026-12-07</title>
+      <link>https://naija-news.pages.dev/digests/2026-12-07</link>
+      <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-12-07.html</guid>
+      <description>- 2027: INEC sends 95% election materials to states (https://www.vanguardngr.com/2026/12/2027-inec-sends-95-election-materials-to-states/)
+- Lamido faults Jigawa govt over N151bn road contracts (https://punchng.com/lamido-faults-jigawa-govt-over-n151bn-road-contracts/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- Two found dead in running car in Lagos community (https://www.vanguardngr.com/2026/12/two-found-dead-in-running-car-in-lagos-community/)
+- NAF appoints Air Commodore Edet as new spokesperson (https://www.vanguardngr.com/2026/12/naf-appoints-air-commodore-edet-as-new-spokesperson/)
+- Remo Stars Ladies unveil Flamingos coach Busari (https://punchng.com/remo-stars-ladies-unveil-flamingos-coach-busari/?utm_source=rss.punchng.com&amp;utm_medium=web)</description>
+      <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Naija News Digest — 2026-12-06</title>
+      <link>https://naija-news.pages.dev/digests/2026-12-06</link>
+      <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-12-06.html</guid>
+      <description>- Why I want to be Nigeria’s next president – Sowore (https://www.vanguardngr.com/2026/12/why-i-want-to-be-nigerias-next-president-sowore/)
+- I’ll Pursue Kidnappers from States, Says Obi (https://www.thisdaylive.com/2026/12/06/ill-pursue-kidnappers-from-states-says-obi/)
+- Plateau Attack: Many still missing as death toll hits 80 — Youth group (https://www.vanguardngr.com/2026/12/plateau-attack-many-still-missing-as-death-toll-hits-80-youth-group/)
+- Insecurity: Defence Minister Urges Nigerian Army To Embrace Emerging Technologies, Strengthen Combat Readiness (https://www.channelstv.com/2026/12/05/police-deployinsecurity-defence-minister-urges-nigerian-army-to-embrace-emerging-technologies-strengthen-combat-readiness/)
+- Can Nigeria finally end its reliance on imported sugar? (https://nannews.ng/can-nigeria-finally-end-its-reliance-on-imported-sugar/)</description>
+      <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Naija News Digest — 2026-12-05</title>
+      <link>https://naija-news.pages.dev/digests/2026-12-05</link>
+      <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-12-05.html</guid>
+      <description>- Gambians vote in presidential poll as incumbent seeks third term (https://www.vanguardngr.com/2026/12/gambians-vote-in-presidential-poll-as-incumbent-seeks-third-term/)
+- Okpebholo has nothing to probe in Obaseki’s govt – Ex-governor’s aide (https://www.vanguardngr.com/2026/12/okpebholo-has-nothing-to-probe-in-obasekis-govt-ex-governors-aide/)
+- Oborevwori signs N1.27tn 2027 Delta budget into law (https://punchng.com/oborevwori-signs-n1-27tn-2027-delta-budget-into-law/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- South African golfer, Kenyan chef jailed 15 years each for cannabis smuggling in Nigeria (https://nairametrics.com/2026/12/04/south-african-golfer-kenyan-chef-jailed-15-years-each-for-cannabis-smuggling-in-nigeria/)
+- Ademola Lookman, Atletico Madrid in transfer dilemma (https://www.vanguardngr.com/2026/12/ademola-lookman-atletico-madrid-in-transfer-dilemma/)</description>
+      <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Naija News Digest — 2026-12-04</title>
+      <link>https://naija-news.pages.dev/digests/2026-12-04</link>
+      <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-12-04.html</guid>
+      <description>- 2027 Election: APC trying to sabotage opposition parties  —  Bugaje (https://www.vanguardngr.com/2026/12/2027-election-apc-trying-to-sabotage-opposition-parties-bugaje/)
+- Ebonyi’s N150m campaign billboard levy raises fears of opposition squeeze (https://punchng.com/ebonyis-n150m-campaign-billboard-levy-raises-fears-of-opposition-squeeze/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- $100m Paris Club dispute: Court lifts restrictions on NGF accounts (https://www.vanguardngr.com/2026/12/100m-paris-club-dispute-court-lifts-restrictions-on-ngf-accounts/)
+- Lagos offers free building certification, warns against extortion (https://punchng.com/lagos-offers-free-building-certification-warns-against-extortion/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- No evidence Union Bank directly lent N71bn to Arik Air, EFCC investigator tells court (https://www.premiumtimesng.com/news/top-news/929926-no-evidence-union-bank-directly-lent-n71bn-to-arik-air-efcc-investigator-tells-court.html)</description>
+      <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Naija News Digest — 2026-12-02</title>
+      <link>https://naija-news.pages.dev/digests/2026-12-02</link>
+      <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-12-02.html</guid>
+      <description>- Gombe guber: Appeal Court orders fresh PDP primary, bars Pantami from contesting (https://tribuneonlineng.com/gombe-guber-appeal-court-orders-fresh-pdp-primary-bars-pantami-from-contesting/)
+- Tinubu extends Head of Service’s tenure (https://dailytrust.com/just-in-tinubu-extends-head-of-services-tenure/)
+- NSITF to extend accident, death benefits to Bolt, inDrive drivers (https://nannews.ng/nsitf-to-extend-accident-death-benefits-to-bolt-indrive-drivers/)
+- NHIA assures Jigawa corps members of prompt medical care (https://punchng.com/nhia-assures-jigawa-corps-members-of-prompt-medical-care/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- 2026 CAF Awards: Hakimi Retains Men’s Player Of The Year Award (https://www.completesports.com/2026-caf-awards-hakimi-retains-mens-player-of-the-year-award/)</description>
+      <pubDate>Wed, 02 Dec 2026 01:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Naija News Digest — 2026-12-01</title>
+      <link>https://naija-news.pages.dev/digests/2026-12-01</link>
+      <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-12-01.html</guid>
+      <description>- FG launches spousal residence permit for foreign spouses of Nigerians (https://tribuneonlineng.com/fg-launches-spousal-residence-permit-for-foreign-spouses-of-nigerians/)
+- Military: We won’t allow terrorists, bandits disrupt 2027 elections (https://dailytrust.com/military-we-wont-allow-terrorists-bandits-disrupt-2027-elections/)
+- Nigeria begins construction of over 10,000 housing units in 14 sates – Minister Ata (https://tribuneonlineng.com/nigeria-begins-construction-of-over-10000-housing-units-in-14-sates-minister-ata/)
+- Anambra Students Win National Schools Debate Competition, Head to Morocco (https://www.thisdaylive.com/2026/12/01/anambra-students-win-national-schools-debate-competition-head-to-morocco/)
+- Oluwafemiayo Claims Fifth World Title With Bahrain Para Powerlifting Gold (https://www.completesports.com/oluwafemiayo-claims-fifth-world-title-with-bahrain-para-powerlifting-gold/)</description>
+      <pubDate>Tue, 01 Dec 2026 01:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Naija News Digest — 2026-11-30</title>
+      <link>https://naija-news.pages.dev/digests/2026-11-30</link>
+      <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-11-30.html</guid>
+      <description>- Sanwo-Olu declares three-day mourning, flags at half-mast for Adebule (https://tribuneonlineng.com/sanwo-olu-declares-three-day-mourning-flags-at-half-mast-for-adebule/)
+- Radda, Masari reconcile after Tinubu’s peace directive (https://www.vanguardngr.com/2026/11/radda-masari-reconcile-after-tinubus-peace-directive/)
+- Soludo commissions 5.8km roads built by two Ukpor indigenes (https://www.vanguardngr.com/2026/11/soludo-commissions-5-8km-roads-built-by-two-ukpor-indigenes/)
+- Police rescue two kidnap victims, arrest two in Anambra (https://punchng.com/police-rescue-two-kidnap-victims-arrest-two-in-anambra/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- Noella Foundation Equips 120 Young Nigerians with Practical Skills Through 2026 Vocational Skills Training Programme (https://punchng.com/noella-foundation-equips-120-young-nigerians-with-practical-skills-through-2026-vocational-skills-training-programme/?utm_source=rss.punchng.com&amp;utm_medium=web)</description>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Naija News Digest — 2026-11-29</title>
-      <link>https://naija-news.pages.dev/digests/2026-11-29.html</link>
+      <link>https://naija-news.pages.dev/digests/2026-11-29</link>
       <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-11-29.html</guid>
-      <description>- NIGERIA MUST FOLLOW THE MONEY
-- FATED TO CONTROVERSY: Omo-Agege’s ‘rig and die’ theory has fouled
-- Seriki Family Feud Deepens as Late Ambassador’s Widows Head Back to Court over His Will
-- Sanwo-Olu: The Midas Touch of a Leader With a Heart of Gold
-- Gala warned not to rush Osimhen return</description>
-      <pubDate>2026-11-29T01:00:00Z</pubDate>
+      <description>- NIGERIA MUST FOLLOW THE MONEY (https://www.thisdaylive.com/2026/11/29/nigeria-must-follow-the-money/)
+- FATED TO CONTROVERSY: Omo-Agege’s ‘rig and die’ theory has fouled (https://www.thisdaylive.com/2026/11/29/fated-to-controversy-omo-ageges-rig-and-die-theory-has-fouled/)
+- Seriki Family Feud Deepens as Late Ambassador’s Widows Head Back to Court over His Will (https://www.thisdaylive.com/2026/11/29/seriki-family-feud-deepens-as-late-ambassadors-widows-head-back-to-court-over-his-will/)
+- Sanwo-Olu: The Midas Touch of a Leader With a Heart of Gold (https://www.thisdaylive.com/2026/11/29/sanwo-olu-the-midas-touch-of-a-leader-with-a-heart-of-gold/)
+- Gala warned not to rush Osimhen return (https://punchng.com/gala-warned-not-to-rush-osimhen-return/?utm_source=rss.punchng.com&amp;utm_medium=web)</description>
+      <pubDate>Sun, 29 Nov 2026 01:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Naija News Digest — 2026-11-28</title>
+      <link>https://naija-news.pages.dev/digests/2026-11-28</link>
+      <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-11-28.html</guid>
+      <description>- Australian WWE star Bronson Reed dies at 38 (https://punchng.com/australian-wwe-star-bronson-reed-dies-at-38/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- SDP presidential candidate promises N200/litre petrol without subsidy (https://punchng.com/sdp-presidential-candidate-promises-n200-litre-petrol-without-subsidy/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- Court sentences 2 to death by hanging for killing corps member (https://nannews.ng/court-sentences-2-to-death-by-hanging-for-killing-corps-member/)
+- Messi’s Inter Miami crash out of MLS Cup playoffs (https://punchng.com/messis-inter-miami-crash-out-of-mls-cup-playoffs/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- Kwankwaso, Kano Govt Trade Accusations Over EFCC Probe, 2027 Politics (https://www.thisdaylive.com/2026/11/28/kwankwaso-kano-govt-trade-accusations-over-efcc-probe-2027-politics/)</description>
+      <pubDate>Sat, 28 Nov 2026 01:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Naija News Digest — 2026-11-27</title>
+      <link>https://naija-news.pages.dev/digests/2026-11-27</link>
+      <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-11-27.html</guid>
+      <description>- Trump insists Nvidia CEO not a security threat (https://www.vanguardngr.com/2026/11/trump-insists-nvidia-ceo-not-a-security-threat/)
+- Women decry Jensen Huang’s return as Nvidia CEO (https://punchng.com/women-decry-jensen-huangs-return-as-nvidia-ceo/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- Pochettino seeks lucky break at crisis-hit Man Utd (https://punchng.com/pochettino-seeks-lucky-break-at-crisis-hit-man-utd/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- CBN appoints Murtala Mohammed as acting CEO of Keystone Bank (https://nairametrics.com/2026/11/26/cbn-appoints-murtala-mohammed-as-acting-ceo-of-keystone-bank/)
+- Dangote Refinery Heads for Historic Dec 1 Listing on NGX (https://www.thisdaylive.com/2026/11/27/dangote-refinery-heads-for-historic-dec-1-listing-on-ngx/)</description>
+      <pubDate>Fri, 27 Nov 2026 01:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Naija News Digest — 2026-11-26</title>
+      <link>https://naija-news.pages.dev/digests/2026-11-26</link>
+      <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-11-26.html</guid>
+      <description>- Obaigbena, Others: IGP Overrules AIG Jimoh, Suspends ‘Wanted’ Declaration by Police (https://www.thisdaylive.com/2026/11/26/obaigbena-others-igp-overrules-aig-jimoh-suspends-wanted-declaration-by-police/)
+- One injured as gunmen open fire during NDC rally in Edo (https://dailytrust.com/one-injured-as-gunmen-open-fire-during-ndc-rally-in-edo/)
+- I bought a book on how to have a son – Makinde (https://punchng.com/i-bought-a-book-on-how-to-have-a-son-makinde/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- Cholera: FCT activates emergency operations centre (https://punchng.com/cholera-fct-activates-emergency-operations-centre/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- Oshoala celebrates new milestone with MSc in International Sports Management (https://www.premiumtimesng.com/sports/football/928113-oshoala-celebrates-new-milestone-with-msc-in-international-sports-management.html)</description>
+      <pubDate>Thu, 26 Nov 2026 01:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Naija News Digest — 2026-11-25</title>
+      <link>https://naija-news.pages.dev/digests/2026-11-25</link>
+      <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-11-25.html</guid>
+      <description>- PHOTOS: Tight security in Maiduguri ahead of Tinubu’s campaign rally (https://punchng.com/photos-tight-security-in-maiduguri-ahead-of-tinubus-campaign-rally/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- Adeleke pledges to prioritise welfare, infrastructure in second term (https://punchng.com/adeleke-pledges-to-prioritise-welfare-infrastructure-in-second-term/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- Nollywood legend Pete Edochie dies at 79 (https://www.vanguardngr.com/2026/11/pete-edochie-dies-at-79-of-prostate-cancer/)
+- Veteran actor, Pete Edochie, dies at 79 (https://tribuneonlineng.com/veteran-actor-pete-edochie-dies-at-79/)
+- Ronaldo deserves fitting farewell from Portugal, says Guardiola (https://www.vanguardngr.com/2026/11/ronaldo-deserves-fitting-farewell-from-portugal-says-guardiola/)</description>
+      <pubDate>Wed, 25 Nov 2026 01:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Naija News Digest — 2026-11-24</title>
+      <link>https://naija-news.pages.dev/digests/2026-11-24</link>
+      <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-11-24.html</guid>
+      <description>- Paris Club Refunds: Court freezes N135.5bn linked to Governors’ Forum (https://www.vanguardngr.com/2026/11/paris-club-refunds-court-freezes-n135-5bn-linked-to-governors-forum/)
+- Six killed, several injured in Delta political campaign clash – Police (https://www.vanguardngr.com/2026/11/six-killed-several-injured-in-delta-political-campaign-clash-police/)
+- It was an attempt on my life — Omo-Agege (https://www.vanguardngr.com/2026/11/it-was-an-attempt-on-my-life-omo-agege/)
+- Troops Kill Two Bandits, Recover AK-47 Riffles In Kogi Forest (https://www.channelstv.com/2026/11/24/troops-kill-two-bandits-recover-ak-47-riffles-in-kogi-forest/)
+- NADF supports 4,000 flood-affected rice, maize farmers in Ogun (https://dailytrust.com/nadf-supports-4000-flood-affected-rice-maize-farmers-in-ogun/)</description>
+      <pubDate>Tue, 24 Nov 2026 01:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Naija News Digest — 2026-11-23</title>
-      <link>https://naija-news.pages.dev/digests/2026-11-23.html</link>
+      <link>https://naija-news.pages.dev/digests/2026-11-23</link>
       <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-11-23.html</guid>
-      <description>- NEC approves additional N130bn for police training institutions
-- Ghana Defeat Morocco 1-0 To Win 2026 Amputee Football World Cup In Mexico
-- Lawal flags off APC 2027 campaigns in Zamfara
-- Okpebholo Promises Third Benin Flyover If Tinubu Wins 2027 Election
-- NEC Approves Fresh ₦130bn For Police Colleges, Endorses $850m World Bank Projects</description>
-      <pubDate>2026-11-23T01:00:00Z</pubDate>
+      <description>- NEC approves additional N130bn for police training institutions (https://www.premiumtimesng.com/news/top-news/927441-nec-approves-additional-n130bn-for-police-training-institutions.html)
+- Ghana Defeat Morocco 1-0 To Win 2026 Amputee Football World Cup In Mexico (https://www.completesports.com/ghana-defeat-morocco-1-0-to-win-2026-amputee-football-world-cup-in-mexico/)
+- Lawal flags off APC 2027 campaigns in Zamfara (https://www.vanguardngr.com/2026/11/lawal-flags-off-apc-2027-campaigns-in-zamfara/)
+- Okpebholo Promises Third Benin Flyover If Tinubu Wins 2027 Election (https://www.channelstv.com/2026/11/23/okpebholo-promises-third-benin-flyover-if-tinubu-wins-2027-election/)
+- NEC Approves Fresh ₦130bn For Police Colleges, Endorses $850m World Bank Projects (https://www.channelstv.com/2026/11/23/nec-approves-fresh-%e2%82%a6130bn-for-police-colleges-endorses-850m-world-bank-projects/)</description>
+      <pubDate>Mon, 23 Nov 2026 01:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Naija News Digest — 2026-11-22</title>
-      <link>https://naija-news.pages.dev/digests/2026-11-22.html</link>
+      <link>https://naija-news.pages.dev/digests/2026-11-22</link>
       <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-11-22.html</guid>
-      <description>- Borno: Zulum resettles Mayanti residents, inaugurates 500 houses
-- Reps weigh bill on divorce over sex denial
-- NEMA recovers 24 bodies from Bayelsa boat mishap
-- IPC seeks citizen-focused  election coverage
-- CAF Unveils U-17 Women’s AFCON, Opens Bidding For 2028 Edition</description>
-      <pubDate>2026-11-22T01:00:00Z</pubDate>
+      <description>- Borno: Zulum resettles Mayanti residents, inaugurates 500 houses (https://tribuneonlineng.com/borno-zulum-resettles-mayanti-residents-inaugurates-500-houses/)
+- Reps weigh bill on divorce over sex denial (https://punchng.com/reps-weigh-bill-on-divorce-over-sex-denial/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- NEMA recovers 24 bodies from Bayelsa boat mishap (https://tribuneonlineng.com/nema-recovers-24-bodies-from-bayelsa-boat-mishap/)
+- IPC seeks citizen-focused  election coverage (https://punchng.com/ipc-seeks-citizen-focused-election-coverage/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- CAF Unveils U-17 Women’s AFCON, Opens Bidding For 2028 Edition (https://www.completesports.com/caf-unveils-u-17-womens-afcon-opens-bidding-for-2028-edition/)</description>
+      <pubDate>Sun, 22 Nov 2026 01:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Naija News Digest — 2026-11-20</title>
-      <link>https://naija-news.pages.dev/digests/2026-11-20.html</link>
+      <link>https://naija-news.pages.dev/digests/2026-11-20</link>
       <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-11-20.html</guid>
-      <description>- Obi vows to end kidnappings, corruption
-- Akpabio asks APC to shun violence
-- NAFDAC destroys N100bn fake drugs, banned items
-- Odegbami narrates near-death experience after attack
-- FIFA President Infantino Inspects Ongoing Rehabilitation Work At Warri City Stadium</description>
-      <pubDate>2026-11-20T01:00:00Z</pubDate>
+      <description>- Obi vows to end kidnappings, corruption (https://punchng.com/obi-vows-to-end-kidnappings-corruption/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- Akpabio asks APC to shun violence (https://punchng.com/akpabio-asks-apc-to-shun-violence/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- NAFDAC destroys N100bn fake drugs, banned items (https://punchng.com/nafdac-destroys-n100bn-fake-drugs-banned-items/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- Odegbami narrates near-death experience after attack (https://punchng.com/odegbami-narrates-near-death-experience-after-attack/?utm_source=rss.punchng.com&amp;utm_medium=web)
+- FIFA President Infantino Inspects Ongoing Rehabilitation Work At Warri City Stadium (https://www.completesports.com/fifa-president-infantino-inspects-ongoing-rehabilitation-work-at-warri-city-stadium/)</description>
+      <pubDate>Fri, 20 Nov 2026 01:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Naija News Digest — 2026-11-19</title>
-      <link>https://naija-news.pages.dev/digests/2026-11-19.html</link>
+      <link>https://naija-news.pages.dev/digests/2026-11-19</link>
       <guid isPermaLink="true">https://naija-news.pages.dev/digests/2026-11-19.html</guid>
       <description>Daily roundup for 2026-11-19</description>
-      <pubDate>2026-11-19T01:00:00Z</pubDate>
+      <pubDate>Thu, 19 Nov 2026 01:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

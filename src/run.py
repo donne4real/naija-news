@@ -170,7 +170,7 @@ def main():
     top, injected = inject_tech(top, stories)
     log.info(f"[run] top {len(top)} selected (injected {injected} tech)")
 
-    for s, text in zip(top, enrich.fetch_many([s["link"] for s in top])):
+    for s, text in zip(top, enrich.fetch_many([s["link"] for s in top]), strict=False):
         s["article_text"] = text
 
     summarized = summarize.summarize(top)
