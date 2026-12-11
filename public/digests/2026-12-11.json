@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-11",
+  "fx": {
+    "usd": 1376.980312,
+    "gbp": 1786.2493312819927,
+    "eur": 1488.017679242775,
+    "updated": "Fri, 11 Dec 2026 00:02:31 +0000",
+    "fuel": {
+      "petrol": 1260.0,
+      "diesel": null,
+      "updated": "2026-12-09",
+      "source": "fueltracker.ng"
+    }
+  },
+  "items": [
+    {
+      "title": "2027: Ex-SSG Emerges APC Senatorial Candidate For Lagos West",
+      "sources": [
+        "Channels TV",
+        "Daily Trust",
+        "Tribune"
+      ],
+      "link": "https://www.channelstv.com/2026/12/10/2027-ex-ssg-emerges-apc-senatorial-candidate-for-lagos-west/",
+      "published": "2026-12-10T19:22:08+00:00",
+      "summary": "The Lagos State APC has announced Abimbola Salu-Hundeyin, a former Secretary to the Lagos State Government, as its senatorial candidate for Lagos West in the 2027 general elections. Salu-Hundeyin, a lawyer with over three decades of professional experience, secured 112,778 votes in an affirmation exercise and fills the vacancy left by Senator Idiat Adebule's death.",
+      "why": "Important for Lagos politics and the 2027 elections; shows APC's candidate selection process for a major senatorial seat.",
+      "category": "Politics"
+    },
+    {
+      "title": "Plateau killings: Shettima to visit state, commiserate with victims, families",
+      "sources": [
+        "Punch",
+        "Tribune"
+      ],
+      "link": "https://tribuneonlineng.com/plateau-killings-shettima-to-visit-state-commiserate-with-victims-families/",
+      "published": "2026-12-10T20:16:45+00:00",
+      "summary": "Vice President Kashim Shettima will visit Plateau State on Friday to assess recent attacks, commiserate with victims and families, and attend a graduation ceremony at the National Institute for Policy and Strategic Studies. The visit represents the Federal Government's commitment to addressing security challenges and restoring peace in affected communities.",
+      "why": "Reflects ongoing security concerns in Plateau State and federal government response to communal violence affecting citizens' safety.",
+      "category": "National"
+    },
+    {
+      "title": "Nigeria’s economic outlook for 2027 positive – CBN",
+      "sources": [
+        "Premium Times",
+        "Vanguard"
+      ],
+      "link": "https://www.vanguardngr.com/2026/12/nigerias-economic-outlook-for-2027-positive-cbn/",
+      "published": "2026-12-10T21:11:15+00:00",
+      "summary": "Central Bank of Nigeria Governor Olayemi Cardoso has expressed a positive economic outlook for 2027, citing improvements in inflation, external reserves, and diaspora remittances which have reached the $1 billion monthly target. The CBN plans to increase monthly remittances to $1.5 billion by mid-2027 and outlined six strategic priorities including price stability and financial system strengthening.",
+      "why": "Critical for Nigerian economic planning and investor confidence; directly affects business, employment and cost of living for citizens.",
+      "category": "Business"
+    },
+    {
+      "title": "Borno, Osun, Abuja startups win N10m at USPF innovation challenge",
+      "sources": [
+        "News Agency of Nigeria"
+      ],
+      "link": "https://nannews.ng/innovation-6/",
+      "published": "2026-12-11T02:03:01+00:00",
+      "summary": "Three technology startups won ₦10 million combined at the 5th USPF Changemaker Challenge: Afara AI from Borno (₦5m), Clisense from Osun (₦3m) and SabiLab from Abuja (₦2m). The competition selected 10 finalists from 2,937 applications to develop ICT solutions for digital inclusion.",
+      "why": "Supports innovation and digital inclusion across Nigeria's underserved communities, advancing national tech development.",
+      "category": "Technology"
+    },
+    {
+      "title": "2027: Amnesty Int’l raises alarm over electoral violence, threats",
+      "sources": [
+        "Punch",
+        "Vanguard"
+      ],
+      "link": "https://www.vanguardngr.com/2026/12/2027-amnesty-intl-raises-alarm-over-electoral-violence-threats/",
+      "published": "2026-12-10T20:27:33+00:00",
+      "summary": "Amnesty International has raised alarm over documented threats, violence and intimidation against political actors and voters ahead of Nigeria's 2027 elections, warning of visa bans and sanctions on sponsors of electoral violence if authorities fail to act. The organization cited specific incidents including threats from Sunday Igboho and concerns over armed individuals participating in political campaigns.",
+      "why": "Significant for Nigeria's democratic process and election integrity; highlights security risks that could affect the 2027 elections and national stability.",
+      "category": "Politics"
+    },
+    {
+      "title": "Why US warships operate in Nigerian waters – Navy",
+      "sources": [
+        "Daily Trust",
+        "Punch"
+      ],
+      "link": "https://dailytrust.com/why-us-warships-operate-in-nigerian-waters-navy/",
+      "published": "2026-12-10T19:07:28+00:00",
+      "summary": "The Nigerian Navy clarified that US warships operate in Nigerian waters with official approval to combat piracy and maritime crimes in the Gulf of Guinea, addressing public concerns about sovereignty violations. The Navy stated that foreign naval forces obtain permission before entering Nigerian territorial waters and collaborate through platforms like US Africa Command.",
+      "why": "Maritime security in the Gulf of Guinea affects Nigeria's trade, shipping industry, and regional stability, making foreign naval presence a matter of national interest.",
+      "category": "National"
+    },
+    {
+      "title": "Nigerian equities shed N6.1 trillion as cement stocks tumble",
+      "sources": [
+        "Nairametrics",
+        "ThisDay"
+      ],
+      "link": "https://nairametrics.com/2026/12/10/breaking-nigerian-equities-shed-n6-1-trillion-as-cement-stocks-tumble/",
+      "published": "2026-12-10T19:35:32+00:00",
+      "summary": "Nigeria's stock market fell sharply on December 10, 2026, losing N6.1 trillion in market capitalisation as the NGX All-Share Index dropped 2.70%, driven primarily by steep declines in Dangote Cement, BUA Cement, and Dangote Refinery. The industrial goods sector was hit hardest, falling 8.56%, while banking shares remained relatively stable.",
+      "why": "Major stock market movements directly affect investor confidence, pension funds, and the broader economy, signalling economic health or concerns.",
+      "category": "Business"
+    },
+    {
+      "title": "African startups raise $3.28 billion in 11 months",
+      "sources": [
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/10/african-startups-raise-3-28-billion-in-11-months/",
+      "published": "2026-12-10T07:22:45+00:00",
+      "summary": "African startups raised $3.28 billion across 539 deals in the first 11 months of 2026, with November contributing $255 million led by companies like Yoco and Ignite Energy Access. The funding included 128 M&A deals and over 80 market expansions across the continent.",
+      "why": "Demonstrates African startup ecosystem growth and investment momentum, relevant to Nigerian entrepreneurs and investors.",
+      "category": "Technology"
+    },
+    {
+      "title": "ADC vows to resist attempt to postpone 2027 presidential election",
+      "sources": [
+        "Daily Trust",
+        "Punch"
+      ],
+      "link": "https://dailytrust.com/adc-vows-to-resist-attempt-to-postpone-2027-presidential-election/",
+      "published": "2026-12-10T16:02:38+00:00",
+      "summary": "The African Democratic Congress (ADC) warned INEC against postponing the January 16, 2027 presidential election, citing repeated missed statutory deadlines in voter registration and election personnel recruitment as evidence of potential deliberate delay. The party demanded full disclosure of INEC's preparedness and strict compliance with the December 15 deadline for publishing the final voter register.",
+      "why": "Election integrity and timely conduct are fundamental to democratic governance; any postponement would affect Nigeria's political calendar and public confidence in electoral processes.",
+      "category": "Politics"
+    },
+    {
+      "title": "BLord, Tinubu and Dangote: Nigeria’s most-searched people of 2026",
+      "sources": [
+        "Nairametrics",
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/09/blord-tinubu-dangote-nigeria-2026/",
+      "published": "2026-12-09T11:17:35+00:00",
+      "summary": "BLord, President Tinubu and Aliko Dangote topped Google's 2026 trending people list in Nigeria, driven by a business dispute involving BLord, scrutiny of the president's economic policies ahead of 2027 elections, and Dangote's refinery public share offering. The rankings reflect rising search interest rather than total searches.",
+      "why": "Reflects major national storylines affecting the economy, politics and energy sector that engaged Nigerian public attention.",
+      "category": "National"
+    },
+    {
+      "title": "Nigeria’s CNG stations hit 128 as FG commissions four new facilities",
+      "sources": [
+        "BusinessDay",
+        "Nairametrics"
+      ],
+      "link": "https://nairametrics.com/2026/12/10/nigerias-cng-stations-hit-128-as-fg-commissions-four-new-facilities/",
+      "published": "2026-12-10T19:17:43+00:00",
+      "summary": "The Federal Government commissioned four new Compressed Natural Gas (CNG) stations, bringing the total to 128 facilities nationwide as part of efforts to expand gas infrastructure and promote CNG adoption for vehicles. The stations were developed through a partnership between AYM Shafa and the Midstream and Downstream Gas Infrastructure Fund.",
+      "why": "CNG infrastructure expansion reduces transport costs for Nigerians, supports the government's energy transition goals, and creates economic opportunities.",
+      "category": "Business"
+    }
+  ]
+}
