@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "fx": {
-    "usd": 1376.980312,
-    "gbp": 1786.2493312819927,
-    "eur": 1488.017679242775,
-    "updated": "Fri, 11 Dec 2026 00:02:31 +0000",
+    "usd": 1384.4373,
+    "gbp": 1788.886692251037,
+    "eur": 1494.2577751873978,
+    "updated": "Sat, 12 Dec 2026 00:02:32 +0000",
     "fuel": {
       "petrol": 1260.0,
       "diesel": null,
@@ -14,134 +14,153 @@
   },
   "items": [
     {
-      "title": "2027: Ex-SSG Emerges APC Senatorial Candidate For Lagos West",
+      "title": "APC, ADC Clash Over Miami Advert Trucks Targeting Tinubu at G20 Summit",
+      "sources": [
+        "Daily Trust",
+        "ThisDay"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/12/apc-adc-clash-over-miami-advert-trucks-targeting-tinubu-at-g20-summit/",
+      "published": "2026-12-12T01:14:21+00:00",
+      "summary": "The APC has accused former Vice President Atiku Abubakar of sponsoring advertising trucks in Miami to attack President Tinubu during the G20 Summit, calling it unpatriotic and damaging to Nigeria's global reputation. The ADC denied the allegations and countered with claims linking Tinubu to a drug case.",
+      "why": "Reflects ongoing political tensions ahead of the 2027 presidential election and disputes over campaign conduct.",
+      "category": "Politics"
+    },
+    {
+      "title": "Warri-Itakpe train derails four days after resuming operations",
+      "sources": [
+        "Channels TV",
+        "Nairametrics",
+        "Punch"
+      ],
+      "link": "https://nairametrics.com/2026/12/11/warri-itakpe-train-derails-four-days-after-resuming-operations/",
+      "published": "2026-12-11T18:19:27+00:00",
+      "summary": "The Warri-Itakpe passenger train derailed on December 11, 2026, just four days after the Nigerian Railway Corporation resumed operations on the corridor following a six-month suspension. All passengers were safe with no injuries reported, but the incident involved the rear locomotive, power car and a passenger coach, prompting the NRC to suspend services again while investigating.",
+      "why": "Recurring safety failures on critical national transport infrastructure undermine public confidence and disrupt holiday travel plans for thousands of Nigerians.",
+      "category": "National"
+    },
+    {
+      "title": "How much Joshua, Fury earned from £150m heavyweight showdown",
+      "sources": [
+        "Punch"
+      ],
+      "link": "https://punchng.com/how-much-joshua-fury-earned-from-150m-heavyweight-showdown/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-12T07:19:36+00:00",
+      "summary": "Anthony Joshua defeated Tyson Fury by majority decision in Cardiff to claim the WBA heavyweight title in what is described as the most lucrative bout in British boxing history, with each fighter earning approximately £75 million from a £150 million purse. The fight saw Joshua control much of the action across 12 rounds, with judges scoring it 116-112, 116-112 and 114-114 in his favour.",
+      "why": "Major international boxing event involving British-Nigerian fighter Joshua with record-breaking financial figures.",
+      "category": "Sports"
+    },
+    {
+      "title": "Shettima urges states to establish industrial parks, warns against dumping",
+      "sources": [
+        "Punch"
+      ],
+      "link": "https://punchng.com/shettima-urges-states-to-establish-industrial-parks-warns-against-dumping/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-12T07:24:14+00:00",
+      "summary": "Vice President Kashim Shettima urged state governments to establish functional industrial parks with essential infrastructure to boost local production and competitiveness under the African Continental Free Trade Area. He warned against Nigeria becoming a dumping ground for foreign goods due to lack of productive capacity.",
+      "why": "Addresses Nigeria's economic competitiveness strategy and industrial development needed for regional trade participation.",
+      "category": "Business"
+    },
+    {
+      "title": "Microsoft to retire SMS, voice authentication in Entra ID from February 2027",
+      "sources": [
+        "Nairametrics"
+      ],
+      "link": "https://nairametrics.com/2026/12/12/microsoft-to-retire-sms-voice-authentication-in-entra-id-from-february-2027/",
+      "published": "2026-12-12T06:22:44+00:00",
+      "summary": "Microsoft will retire SMS and voice authentication in its Entra ID platform from February 2027 to enhance security and reduce phishing and SIM-swap attack risks. This change will affect organizations and users relying on these authentication methods globally.",
+      "why": "Affects Nigerian businesses and IT professionals using Microsoft's enterprise identity services; requires security infrastructure updates.",
+      "category": "Technology"
+    },
+    {
+      "title": "Peruzzi wrote songs worth over $30m for me without demanding payment – Davido",
+      "sources": [
+        "Punch"
+      ],
+      "link": "https://punchng.com/peruzzi-wrote-songs-worth-over-30m-for-me-without-demanding-payment-davido/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-12T07:15:32+00:00",
+      "summary": "Afrobeats star Davido revealed that songwriter Peruzzi has written songs generating over $30 million for him without demanding payment, and also gifted him ₦20 million for his birthday. Peruzzi, who joined Davido's label in 2017, has been credited with writing hits including 'Risky' and 'Unavailable'.",
+      "why": "Highlights the collaborative relationships and financial dynamics within Nigeria's music industry.",
+      "category": "Entertainment"
+    },
+    {
+      "title": "2027: Obi, Atiku Are Working For Tinubu, Says APC’s Morka",
+      "sources": [
+        "Channels TV",
+        "Vanguard"
+      ],
+      "link": "https://www.channelstv.com/2026/12/11/2027-obi-atiku-are-working-for-tinubu-says-apcs-morka/",
+      "published": "2026-12-11T20:03:46+00:00",
+      "summary": "APC spokesperson Felix Morka claimed that opposition candidates Peter Obi and Atiku Abubakar are inadvertently helping President Tinubu by focusing their campaigns on attacking him rather than presenting their own plans. Morka expressed confidence in Tinubu's re-election victory in January 2027.",
+      "why": "Reflects APC's campaign strategy and confidence ahead of the 2027 presidential election.",
+      "category": "Politics"
+    },
+    {
+      "title": "FG Dismisses Fears Of Fresh Immigration Data Breach, Says Upgraded System Meets Global Standards",
       "sources": [
         "Channels TV",
         "Daily Trust",
         "Tribune"
       ],
-      "link": "https://www.channelstv.com/2026/12/10/2027-ex-ssg-emerges-apc-senatorial-candidate-for-lagos-west/",
-      "published": "2026-12-10T19:22:08+00:00",
-      "summary": "The Lagos State APC has announced Abimbola Salu-Hundeyin, a former Secretary to the Lagos State Government, as its senatorial candidate for Lagos West in the 2027 general elections. Salu-Hundeyin, a lawyer with over three decades of professional experience, secured 112,778 votes in an affirmation exercise and fills the vacancy left by Senator Idiat Adebule's death.",
-      "why": "Important for Lagos politics and the 2027 elections; shows APC's candidate selection process for a major senatorial seat.",
-      "category": "Politics"
-    },
-    {
-      "title": "Plateau killings: Shettima to visit state, commiserate with victims, families",
-      "sources": [
-        "Punch",
-        "Tribune"
-      ],
-      "link": "https://tribuneonlineng.com/plateau-killings-shettima-to-visit-state-commiserate-with-victims-families/",
-      "published": "2026-12-10T20:16:45+00:00",
-      "summary": "Vice President Kashim Shettima will visit Plateau State on Friday to assess recent attacks, commiserate with victims and families, and attend a graduation ceremony at the National Institute for Policy and Strategic Studies. The visit represents the Federal Government's commitment to addressing security challenges and restoring peace in affected communities.",
-      "why": "Reflects ongoing security concerns in Plateau State and federal government response to communal violence affecting citizens' safety.",
+      "link": "https://www.channelstv.com/2026/12/11/fg-dismisses-fears-of-fresh-immigration-data-breach-says-upgraded-system-meets-global-standards/",
+      "published": "2026-12-11T17:52:14+00:00",
+      "summary": "The Federal Government has dismissed concerns over a data breach at the Nigeria Immigration Service, stating the vulnerability was inherited from the previous administration and was detected and fixed in 2025. The Interior Ministry says it has since upgraded the NIS's digital infrastructure with a new Integrated Operations Centre that has successfully blocked over 72 million cyber attack attempts since January 2026.",
+      "why": "Immigration data security directly affects Nigerians' travel, visa processing and international movement, making cybersecurity assurances critical for public trust.",
       "category": "National"
     },
     {
-      "title": "Nigeria’s economic outlook for 2027 positive – CBN",
+      "title": "Top NMG executives bow out as over 90 staff take voluntary retirement offer",
       "sources": [
-        "Premium Times",
-        "Vanguard"
+        "TechCabal"
       ],
-      "link": "https://www.vanguardngr.com/2026/12/nigerias-economic-outlook-for-2027-positive-cbn/",
-      "published": "2026-12-10T21:11:15+00:00",
-      "summary": "Central Bank of Nigeria Governor Olayemi Cardoso has expressed a positive economic outlook for 2027, citing improvements in inflation, external reserves, and diaspora remittances which have reached the $1 billion monthly target. The CBN plans to increase monthly remittances to $1.5 billion by mid-2027 and outlined six strategic priorities including price stability and financial system strengthening.",
-      "why": "Critical for Nigerian economic planning and investor confidence; directly affects business, employment and cost of living for citizens.",
+      "link": "https://techcabal.com/2026/12/11/top-nmg-execs-90-staff-retire-offer/",
+      "published": "2026-12-11T18:38:48+00:00",
+      "summary": "Over 90 employees of East Africa's largest media company Nation Media Group accepted voluntary early retirement, including senior executives across Kenya, Tanzania, and Uganda operations. The departures are part of a broader digital transformation and restructuring initiative under a new operating model.",
+      "why": "Demonstrates media industry consolidation and digital shift in East Africa; relevant to understanding regional media landscape changes.",
       "category": "Business"
     },
     {
-      "title": "Borno, Osun, Abuja startups win N10m at USPF innovation challenge",
+      "title": "Nollywood actor Francis Duru buried in Imo",
       "sources": [
-        "News Agency of Nigeria"
+        "Punch"
       ],
-      "link": "https://nannews.ng/innovation-6/",
-      "published": "2026-12-11T02:03:01+00:00",
-      "summary": "Three technology startups won ₦10 million combined at the 5th USPF Changemaker Challenge: Afara AI from Borno (₦5m), Clisense from Osun (₦3m) and SabiLab from Abuja (₦2m). The competition selected 10 finalists from 2,937 applications to develop ICT solutions for digital inclusion.",
-      "why": "Supports innovation and digital inclusion across Nigeria's underserved communities, advancing national tech development.",
-      "category": "Technology"
+      "link": "https://punchng.com/nollywood-actor-francis-duru-buried-in-imo/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-12T06:52:05+00:00",
+      "summary": "Nollywood actor Francis Duru was buried on December 11 in his hometown of Isiala Mbano, Imo State, following his death in October after a brief illness. Family, colleagues and friends attended a service of songs in Abuja where tributes were paid to the veteran actor and his contributions to the film industry.",
+      "why": "Notable figure in Nigerian entertainment passes away, marking the end of a significant career in Nollywood.",
+      "category": "Entertainment"
     },
     {
-      "title": "2027: Amnesty Int’l raises alarm over electoral violence, threats",
+      "title": "Malami alleges intimidation of Kebbi ADC supporters, demands release of detainees",
       "sources": [
-        "Punch",
-        "Vanguard"
+        "Punch"
       ],
-      "link": "https://www.vanguardngr.com/2026/12/2027-amnesty-intl-raises-alarm-over-electoral-violence-threats/",
-      "published": "2026-12-10T20:27:33+00:00",
-      "summary": "Amnesty International has raised alarm over documented threats, violence and intimidation against political actors and voters ahead of Nigeria's 2027 elections, warning of visa bans and sanctions on sponsors of electoral violence if authorities fail to act. The organization cited specific incidents including threats from Sunday Igboho and concerns over armed individuals participating in political campaigns.",
-      "why": "Significant for Nigeria's democratic process and election integrity; highlights security risks that could affect the 2027 elections and national stability.",
+      "link": "https://punchng.com/malami-alleges-intimidation-of-kebbi-adc-supporters-demands-release-of-detainees/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-12T07:16:24+00:00",
+      "summary": "Kebbi State ADC governorship candidate Abubakar Malami has alleged that security agencies are intimidating opposition supporters and making arrests ahead of the 2027 governorship election, claiming a pattern of arrests following his campaign visits to communities. Malami called for the release of detainees and condemned what he describes as suppression of opposition activities.",
+      "why": "Raises concerns about electoral integrity and alleged use of security forces for political intimidation in upcoming state elections.",
       "category": "Politics"
     },
     {
-      "title": "Why US warships operate in Nigerian waters – Navy",
+      "title": "Oyo Govt Seeks Police Probe Of Sunday Igboho Over Alleged Threats Against Makinde",
       "sources": [
-        "Daily Trust",
-        "Punch"
-      ],
-      "link": "https://dailytrust.com/why-us-warships-operate-in-nigerian-waters-navy/",
-      "published": "2026-12-10T19:07:28+00:00",
-      "summary": "The Nigerian Navy clarified that US warships operate in Nigerian waters with official approval to combat piracy and maritime crimes in the Gulf of Guinea, addressing public concerns about sovereignty violations. The Navy stated that foreign naval forces obtain permission before entering Nigerian territorial waters and collaborate through platforms like US Africa Command.",
-      "why": "Maritime security in the Gulf of Guinea affects Nigeria's trade, shipping industry, and regional stability, making foreign naval presence a matter of national interest.",
-      "category": "National"
-    },
-    {
-      "title": "Nigerian equities shed N6.1 trillion as cement stocks tumble",
-      "sources": [
-        "Nairametrics",
+        "Channels TV",
         "ThisDay"
       ],
-      "link": "https://nairametrics.com/2026/12/10/breaking-nigerian-equities-shed-n6-1-trillion-as-cement-stocks-tumble/",
-      "published": "2026-12-10T19:35:32+00:00",
-      "summary": "Nigeria's stock market fell sharply on December 10, 2026, losing N6.1 trillion in market capitalisation as the NGX All-Share Index dropped 2.70%, driven primarily by steep declines in Dangote Cement, BUA Cement, and Dangote Refinery. The industrial goods sector was hit hardest, falling 8.56%, while banking shares remained relatively stable.",
-      "why": "Major stock market movements directly affect investor confidence, pension funds, and the broader economy, signalling economic health or concerns.",
-      "category": "Business"
-    },
-    {
-      "title": "African startups raise $3.28 billion in 11 months",
-      "sources": [
-        "TechCabal"
-      ],
-      "link": "https://techcabal.com/2026/12/10/african-startups-raise-3-28-billion-in-11-months/",
-      "published": "2026-12-10T07:22:45+00:00",
-      "summary": "African startups raised $3.28 billion across 539 deals in the first 11 months of 2026, with November contributing $255 million led by companies like Yoco and Ignite Energy Access. The funding included 128 M&A deals and over 80 market expansions across the continent.",
-      "why": "Demonstrates African startup ecosystem growth and investment momentum, relevant to Nigerian entrepreneurs and investors.",
-      "category": "Technology"
-    },
-    {
-      "title": "ADC vows to resist attempt to postpone 2027 presidential election",
-      "sources": [
-        "Daily Trust",
-        "Punch"
-      ],
-      "link": "https://dailytrust.com/adc-vows-to-resist-attempt-to-postpone-2027-presidential-election/",
-      "published": "2026-12-10T16:02:38+00:00",
-      "summary": "The African Democratic Congress (ADC) warned INEC against postponing the January 16, 2027 presidential election, citing repeated missed statutory deadlines in voter registration and election personnel recruitment as evidence of potential deliberate delay. The party demanded full disclosure of INEC's preparedness and strict compliance with the December 15 deadline for publishing the final voter register.",
-      "why": "Election integrity and timely conduct are fundamental to democratic governance; any postponement would affect Nigeria's political calendar and public confidence in electoral processes.",
-      "category": "Politics"
-    },
-    {
-      "title": "BLord, Tinubu and Dangote: Nigeria’s most-searched people of 2026",
-      "sources": [
-        "Nairametrics",
-        "TechCabal"
-      ],
-      "link": "https://techcabal.com/2026/12/09/blord-tinubu-dangote-nigeria-2026/",
-      "published": "2026-12-09T11:17:35+00:00",
-      "summary": "BLord, President Tinubu and Aliko Dangote topped Google's 2026 trending people list in Nigeria, driven by a business dispute involving BLord, scrutiny of the president's economic policies ahead of 2027 elections, and Dangote's refinery public share offering. The rankings reflect rising search interest rather than total searches.",
-      "why": "Reflects major national storylines affecting the economy, politics and energy sector that engaged Nigerian public attention.",
+      "link": "https://www.channelstv.com/2026/12/11/oyo-govt-seeks-police-probe-of-sunday-igboho-over-alleged-threats-against-makinde/",
+      "published": "2026-12-11T20:49:42+00:00",
+      "summary": "The Oyo State Government has petitioned police to investigate threats allegedly made by Yoruba nation activist Sunday Igboho against Governor Seyi Makinde in a circulated video. The government argues the matter is of public concern due to potential security risks and calls for investigation under relevant criminal and cybercrime laws.",
+      "why": "Raises concerns about security threats to state officials and the balance between free expression and public safety.",
       "category": "National"
     },
     {
-      "title": "Nigeria’s CNG stations hit 128 as FG commissions four new facilities",
+      "title": "Bamboo issues second security alert in two months after account breach",
       "sources": [
-        "BusinessDay",
-        "Nairametrics"
+        "TechCabal"
       ],
-      "link": "https://nairametrics.com/2026/12/10/nigerias-cng-stations-hit-128-as-fg-commissions-four-new-facilities/",
-      "published": "2026-12-10T19:17:43+00:00",
-      "summary": "The Federal Government commissioned four new Compressed Natural Gas (CNG) stations, bringing the total to 128 facilities nationwide as part of efforts to expand gas infrastructure and promote CNG adoption for vehicles. The stations were developed through a partnership between AYM Shafa and the Midstream and Downstream Gas Infrastructure Fund.",
-      "why": "CNG infrastructure expansion reduces transport costs for Nigerians, supports the government's energy transition goals, and creates economic opportunities.",
+      "link": "https://techcabal.com/2026/12/11/bamboo-fintech-data-breach/",
+      "published": "2026-12-11T18:36:11+00:00",
+      "summary": "Nigerian fintech Bamboo disclosed a second security breach in two months, with 87 customer accounts (0.002% of users) accessed without authorization in November, following an earlier October breach at its US partner DriveWealth. The company said no customer funds were lost and is implementing stronger security measures including passkeys and authenticator-based two-factor authentication.",
+      "why": "Directly affects Nigerian investors using Bamboo; raises concerns about fintech security standards and regulatory oversight in Nigeria's investment sector.",
       "category": "Business"
     }
   ]
