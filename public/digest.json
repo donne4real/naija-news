@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "fx": {
-    "usd": 1386.901274,
-    "gbp": 1792.3460908694983,
-    "eur": 1496.9931437798584,
-    "updated": "Sun, 13 Dec 2026 00:02:32 +0000",
+    "usd": 1377.432163,
+    "gbp": 1779.6970980787366,
+    "eur": 1486.0265232387155,
+    "updated": "Mon, 14 Dec 2026 00:02:31 +0000",
     "fuel": {
       "petrol": 1260.0,
       "diesel": null,
@@ -14,172 +14,123 @@
   },
   "items": [
     {
-      "title": "Atiku survived assassination attempt in Rivers, says ADC campaign",
+      "title": "2027: Coalition parties give INEC, others 12 requests, 4 deadlines",
+      "sources": [
+        "Daily Trust",
+        "ThisDay",
+        "Tribune"
+      ],
+      "link": "https://tribuneonlineng.com/2027-coalition-parties-give-inec-others-12-requests-4-deadlines/",
+      "published": "2026-12-14T00:35:00+00:00",
+      "summary": "A coalition of seven opposition parties has submitted a 27-page report to INEC identifying eight critical concerns about preparations for the 2027 general elections, including unresolved court cases, voter register irregularities, and electoral logistics weaknesses, with specific deadlines for action.",
+      "why": "Election readiness directly affects the credibility and integrity of Nigeria's 2027 presidential and National Assembly elections.",
+      "category": "Politics"
+    },
+    {
+      "title": "Inflow of Arab Refugees from Niger sparks fear in Yobe",
+      "sources": [
+        "Channels TV",
+        "Daily Trust"
+      ],
+      "link": "https://dailytrust.com/inflow-of-arab-refugees-from-niger-sparks-fear-in-yobe/",
+      "published": "2026-12-13T18:27:20+00:00",
+      "summary": "Yobe State has received 4,784 Mahamid Arab refugees from Niger, displaced after the Nigerien military ordered them to leave by December 31, 2026, amid unverified terrorism allegations. The refugees, mostly housed in open spaces and unfinished buildings in Geidam and Yunusari, face severe humanitarian challenges including lack of food, shelter, and water, while local residents express security concerns given the region's history of insurgency.",
+      "why": "Refugee influx raises immediate humanitarian and security concerns in an already vulnerable border region.",
+      "category": "National"
+    },
+    {
+      "title": "NWFL:Edo Queens Sign Flamingos Star Adegbuyi",
+      "sources": [
+        "Complete Sports",
+        "Punch"
+      ],
+      "link": "https://www.completesports.com/nwfledo-queens-sign-flamingos-star-adegbuyi/",
+      "published": "2026-12-13T15:08:40+00:00",
+      "summary": "Flamingos forward Oluwakemi Adegbuyi, 16, has signed with Edo Queens after winning NWFL Premiership Player of the Season and scoring twice in Nigeria's historic 2026 FIFA U-17 Women's World Cup victory. Edo Queens also strengthened their squad with signings of experienced players Taiwo Afolabi, Dooshima Tarnum, and Glory Edet.",
+      "why": "Highlights Nigeria's emerging women's football talent and domestic league developments.",
+      "category": "Sports"
+    },
+    {
+      "title": "Cardoso inaugurates Nigeria Virtual Asset Office to strengthen digital ecosystem",
+      "sources": [
+        "Punch",
+        "ThisDay"
+      ],
+      "link": "https://punchng.com/cardoso-inaugurates-nigeria-virtual-asset-office-to-strengthen-digital-ecosystem/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-14T01:03:52+00:00",
+      "summary": "CBN Governor Olayemi Cardoso has inaugurated the Nigeria Virtual Asset Office in Abuja to strengthen regulatory coordination of digital financial assets and combat financial crimes through a harmonized framework among regulatory institutions.",
+      "why": "Establishing coordinated oversight of virtual assets helps protect Nigeria's financial system and combat crypto-related financial crimes.",
+      "category": "Business"
+    },
+    {
+      "title": "Veteran broadcaster Ladi Akeredolu-Ale passes away",
       "sources": [
         "Channels TV",
         "Daily Trust",
-        "Premium Times",
-        "ThisDay"
-      ],
-      "link": "https://dailytrust.com/breaking-atiku-survived-assassination-attempt-in-rivers-says-adc-campaign/",
-      "published": "2026-12-12T16:31:27+00:00",
-      "summary": "The African Democratic Congress campaign alleged that its presidential candidate Atiku Abubakar survived an assassination attempt in Rivers State when armed men blocked his convoy route and opened fire, with the campaign claiming two supporters were also killed. The ADC accused the APC and government officials of orchestrating the attack and demanded an investigation into security personnel's conduct.",
-      "why": "Political violence and security threats against candidates directly threaten Nigeria's democratic process and electoral integrity.",
-      "category": "Politics"
-    },
-    {
-      "title": "Suspected herders kill 67-year-old farmer in Ondo",
-      "sources": [
-        "Channels TV",
-        "Vanguard"
-      ],
-      "link": "https://www.vanguardngr.com/2026/12/suspected-herders-kill-67-year-old-farmer-in-ondo/",
-      "published": "2026-12-12T20:38:25+00:00",
-      "summary": "A 67-year-old farmer, Olayiwola Samson, was allegedly killed by suspected herders while working on his farm in Ondo State; police have launched a manhunt for the perpetrators. The incident reflects ongoing security concerns in farming communities, with the victim's family calling for stronger protection measures.",
-      "why": "Highlights persistent farmer-herder violence and security challenges affecting agricultural livelihoods in Nigeria.",
-      "category": "National"
-    },
-    {
-      "title": "Tinubu congratulates Joshua after historic victory over Fury",
-      "sources": [
-        "Complete Sports",
-        "Premium Times",
-        "Punch"
-      ],
-      "link": "https://www.premiumtimesng.com/sports/nigeria-sports-news/931975-tinubu-congratulates-joshua-after-historic-victory-over-fury.html",
-      "published": "2026-12-12T15:09:50+00:00",
-      "summary": "President Tinubu congratulated Nigerian-born boxer Anthony Joshua on his majority decision victory over Tyson Fury in Cardiff, Wales, to claim the WBA super heavyweight title and become a three-time world heavyweight champion. Tinubu praised Joshua's achievement as an inspiration to young Nigerians and a projection of Nigerian excellence globally.",
-      "why": "Joshua's boxing success represents Nigerian achievement on the global stage and inspires youth participation in international sports.",
-      "category": "Sports"
-    },
-    {
-      "title": "Nigerian firms raise N1.76 trillion from commercial papers amid high borrowing costs",
-      "sources": [
-        "Nairametrics",
-        "ThisDay"
-      ],
-      "link": "https://nairametrics.com/2026/12/12/nigerian-firms-raise-n1-76-trillion-from-commercial-papers-amid-high-borrowing-costs/",
-      "published": "2026-12-12T18:19:47+00:00",
-      "summary": "Nigerian companies raised N1.76 trillion through commercial paper issuances in 2026, turning to capital markets to finance operations and expansion amid elevated borrowing costs. This reflects businesses seeking alternative funding sources as traditional lending remains expensive.",
-      "why": "Signals how high interest rates are reshaping corporate financing strategies and capital market activity in Nigeria's economy.",
-      "category": "Business"
-    },
-    {
-      "title": "Ryanair Confirms Customer Information Leak Affecting 500,000 Passengers",
-      "sources": [
-        "Leadership"
-      ],
-      "link": "https://leadership.ng/ryanair-confirms-customer-information-leak-affecting-500000-passengers/",
-      "published": "2026-12-13T04:42:32+00:00",
-      "summary": "Ryanair confirmed that approximately 500,000 passengers had their personal information exposed in a data breach affecting its third-party payment provider APEXX, compromising names, contact details and booking references but not payment data. The airline has suspended APEXX payment processing, notified data protection authorities, and is implementing protective measures for affected bookings.",
-      "why": "Data breaches affecting hundreds of thousands of people have direct security and privacy implications for Nigerian travelers and diaspora using Ryanair services.",
-      "category": "Technology"
-    },
-    {
-      "title": "Funke Akindele’s The Four earns $167,663 in US, Canada as UK opening hits £88,658",
-      "sources": [
-        "Leadership",
         "Nairametrics"
       ],
-      "link": "https://nairametrics.com/2026/12/12/funke-akindeles-the-four-earns-167663-in-us-canada-as-uk-opening-hits-88658/",
-      "published": "2026-12-12T09:53:11+00:00",
-      "summary": "Funke Akindele's film 'The Four: No One Fights Alone' earned £88,658 in its opening week across the UK and Ireland—the biggest Nollywood opening ever in those markets—while grossing $167,663 in the US and Canada. The film also generated N32.4 million from preview screenings in Nigeria before its December 11 nationwide release.",
-      "why": "Demonstrates growing international market for Nigerian films and diaspora engagement with Nollywood content.",
+      "link": "https://dailytrust.com/veteran-broadcaster-ladi-akeredolu-ale-passes-away/",
+      "published": "2026-12-13T18:44:12+00:00",
+      "summary": "Dr Ladi Akeredolu-Ale, a veteran broadcaster and managing director of Enugu State Broadcasting Service, has died at age 72; he previously served as Controller of Current Affairs at Channels Television and Director-General of Ondo State Radiovision Corporation.",
+      "why": "Notable figure in Nigeria's media industry whose career spanned major broadcasting institutions.",
       "category": "Entertainment"
     },
     {
-      "title": "APC Condemns Alleged Attack On Atiku, Calls For Arrest Of Perpetrators",
+      "title": "Tinubu pushes ECOWAS to activate anti-terror force",
       "sources": [
-        "Channels TV",
-        "Premium Times",
-        "Vanguard"
+        "Punch",
+        "ThisDay"
       ],
-      "link": "https://www.channelstv.com/2026/12/12/apc-condemns-alleged-attack-on-atiku-calls-for-arrest-of-perpetrators/",
-      "published": "2026-12-12T21:54:37+00:00",
-      "summary": "The APC campaign condemned the alleged attack on Atiku Abubakar in Rivers State and called on security agencies to arrest those responsible, while emphasizing that political contests should focus on ideas rather than violence. The statement appealed for safe campaigning conditions for all candidates across Nigeria.",
-      "why": "Political violence and security during election campaigns are critical threats to democratic participation and national stability.",
+      "link": "https://punchng.com/tinubu-pushes-ecowas-to-activate-anti-terror-force/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-14T01:30:15+00:00",
+      "summary": "President Tinubu, represented by Vice President Shettima at the 70th ECOWAS summit, urged West African leaders to operationalize the regional counterterrorism force and fulfill financial commitments, emphasizing that terrorism, arms trafficking, and maritime insecurity require coordinated regional responses.",
+      "why": "Regional security cooperation directly impacts Nigeria's ability to combat terrorism and transnational threats affecting national security.",
       "category": "Politics"
     },
     {
-      "title": "Police Arrest Two, Recover 21 Live Cartridges, 25kg Gunpowder In Akwa Ibom",
-      "sources": [
-        "Channels TV",
-        "Vanguard"
-      ],
-      "link": "https://www.channelstv.com/2026/12/12/police-arrest-two-recover-21-live-cartridges-25kg-gunpowder-in-akwa-ibom/",
-      "published": "2026-12-12T20:35:35+00:00",
-      "summary": "Akwa Ibom police arrested two men suspected of illegal arms servicing and ammunition supply, recovering 21 live cartridges and 25kg of gunpowder. Investigations indicate the suspects were supplying ammunition to criminals for illegal activities.",
-      "why": "Demonstrates law enforcement efforts to disrupt illegal weapons networks fuelling criminal activity.",
-      "category": "National"
-    },
-    {
-      "title": "Beyond The 600%: Is Nigeria Finally Getting Value From Sports Investment?",
+      "title": "Day Of Judgement For Killer Cop, Kidnappers",
       "sources": [
         "Leadership"
       ],
-      "link": "https://leadership.ng/beyond-the-600-is-nigeria-finally-getting-value-from-sports-investment/",
-      "published": "2026-12-13T04:48:03+00:00",
-      "summary": "Nigeria's sports sector has received a 600% budget increase since the National Sports Commission's restoration in October 2024, with allocations rising from N29.08 billion in 2024 to N210.03 billion in 2026. The article examines whether this substantial funding increase is translating into improved infrastructure, grassroots development, athlete welfare and international sporting performance.",
-      "why": "Significant policy development affecting national sports infrastructure and athlete development with potential long-term impact on Nigeria's international sporting competitiveness.",
-      "category": "Sports"
-    },
-    {
-      "title": "IFC pushes for private capital to close Nigeria’s $100 billion MSME gap",
-      "sources": [
-        "Nairametrics",
-        "ThisDay"
-      ],
-      "link": "https://nairametrics.com/2026/12/12/ifc-pushes-for-private-capital-to-close-nigerias-100-billion-msme-gap/",
-      "published": "2026-12-12T13:44:26+00:00",
-      "summary": "The International Finance Corporation called for increased private-sector investment in Nigeria's infrastructure, energy, agriculture and manufacturing to address a $100 billion financing gap for MSMEs. The IFC warned that limited finance and poor infrastructure are hindering job creation and growth.",
-      "why": "Highlights critical funding constraints limiting small business expansion and employment generation in Nigeria's economy.",
-      "category": "Business"
-    },
-    {
-      "title": "Class54 is building an offline-first edtech app for African students",
-      "sources": [
-        "TechCabal"
-      ],
-      "link": "https://techcabal.com/2026/12/12/day-1-1000-of-class54-offline-edtech/",
-      "published": "2026-12-12T11:19:47+00:00",
-      "summary": "Class54, a Nigerian edtech startup founded by Imole Oluyemi, Segun Ige and Abayomi Akanji, is launching an offline-first mobile app to help African students prepare for exams like UTME and WASSCE through past questions, practice tests and study notes. The founders delayed launch while balancing full-time jobs but are now releasing the product with core features rather than waiting for all planned functionality.",
-      "why": "Educational technology platforms addressing exam preparation for millions of African students represent significant potential impact on educational access and outcomes across the region.",
-      "category": "Technology"
-    },
-    {
-      "title": "APC advert trucks in Miami spark Obi, Atiku backlash",
-      "sources": [
-        "Leadership",
-        "Punch"
-      ],
-      "link": "https://punchng.com/apc-advert-trucks-in-miami-spark-obi-atiku-backlash/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-12-13T00:02:14+00:00",
-      "summary": "The camps of Atiku Abubakar and Peter Obi criticized the APC for deploying advertising trucks in Miami carrying allegations against the two opposition candidates, claiming the move was an attempt to distract from President Tinubu's alleged links to a heroin trafficking investigation in the United States. The trucks listed various controversies attributed to both opposition figures.",
-      "why": "This reflects ongoing political tensions and international dimensions of Nigeria's 2027 election campaign, with potential implications for Nigeria's international reputation.",
-      "category": "Politics"
-    },
-    {
-      "title": "NELFUND denies political influence in student loan approvals, requests evidence",
-      "sources": [
-        "Nairametrics",
-        "ThisDay"
-      ],
-      "link": "https://nairametrics.com/2026/12/12/nelfund-denies-political-influence-in-student-loan-approvals-requests-evidence/",
-      "published": "2026-12-12T10:17:32+00:00",
-      "summary": "NELFUND denied allegations that political connections influence student loan approvals, stating that its automated, technology-driven system processes all applications objectively. The fund requested evidence from those making such claims.",
-      "why": "Addresses public concerns about equity and transparency in access to government student financing.",
+      "link": "https://leadership.ng/day-of-judgement-for-killer-cop-kidnappers/",
+      "published": "2026-12-14T04:08:14+00:00",
+      "summary": "A Delta State High Court sentenced former ASP Nuhu to death for the extrajudicial killing of Oghenemine Ogidi in April 2026, while an Imo State court sentenced three men to death for kidnapping 20 NYSC prospective members in October 2026. Both verdicts represent significant judicial action against serious crimes and police brutality.",
+      "why": "Demonstrates judicial accountability for extrajudicial killings and kidnapping, addressing longstanding concerns about police impunity.",
       "category": "National"
     },
     {
-      "title": "Getting found on Google is no longer enough for businesses",
+      "title": "Rivers firm spreads in Abuja after memorial land takeover",
       "sources": [
-        "TechCabal"
+        "Daily Trust"
       ],
-      "link": "https://techcabal.com/2026/12/11/found-on-google-is-not-enough-for/",
-      "published": "2026-12-11T10:19:50+00:00",
-      "summary": "As Nigerian consumers increasingly use AI tools like Google's AI Mode to discover and evaluate businesses, companies face a new challenge beyond traditional search engine optimization: ensuring they appear in AI-generated recommendations. A Visa study found 88% of Nigerian consumers have used AI for shopping, with majority using it to compare prices, find gifts and check reviews.",
-      "why": "This trend directly affects Nigerian businesses' online visibility and competitiveness as consumer behavior shifts toward AI-assisted shopping and discovery.",
-      "category": "Technology"
+      "link": "https://dailytrust.com/rivers-firm-spreads-in-abuja-after-memorial-land-takeover/",
+      "published": "2026-12-14T03:35:10+00:00",
+      "summary": "Hyper City Retail Limited, a Rivers State-based hypermarket chain, is rapidly expanding across Abuja under the Carrefour brand following a 2026 franchise agreement with the French retail giant. The expansion has raised concerns as the company's first Abuja location was built on land originally designated as a memorial for workers killed in a 2008 building collapse, with the reallocation occurring under current FCT Minister Nyesom Wike, who was governor when HyperCity grew in Port Harcourt.",
+      "why": "Raises questions about land governance, potential conflicts of interest involving government officials, and corporate accountability in Nigeria's retail sector.",
+      "category": "Business"
+    },
+    {
+      "title": "2027: Don’t sabotage Nigeria’s democracy, Olanipekun warns politicians",
+      "sources": [
+        "Punch",
+        "ThisDay"
+      ],
+      "link": "https://punchng.com/2027-dont-sabotage-nigerias-democracy-olanipekun-warns-politicians/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-14T01:25:13+00:00",
+      "summary": "Senior Advocate Wole Olanipekun has warned Nigerian politicians against sabotaging democracy through inciting comments and actions ahead of the 2027 elections, cautioning against the mentality that 'if you cannot win, nobody else should govern.'",
+      "why": "Pre-election political rhetoric and conduct directly affect the stability and credibility of Nigeria's democratic process.",
+      "category": "Politics"
+    },
+    {
+      "title": "Road accidents: The damning data on commercial vehicles",
+      "sources": [
+        "Tribune"
+      ],
+      "link": "https://tribuneonlineng.com/road-accidents-the-damning-data-on-commercial-vehicles/",
+      "published": "2026-12-14T04:05:00+00:00",
+      "summary": "National Bureau of Statistics data reveals that commercial vehicles were involved in nearly 70 percent of Nigeria's road crashes between 2021 and 2025, with their share rising from 66.1 percent to 71.5 percent, resulting in 28,452 deaths and 173,430 injuries over the period. The analysis highlights systemic dysfunction in the commercial transport sector, including unprofessional practices and weak enforcement, disproportionately affecting lower-income Nigerians.",
+      "why": "Exposes critical public safety crisis in transport sector affecting millions of daily commuters and the working poor.",
+      "category": "National"
     }
   ]
 }
