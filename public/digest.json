@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "fx": {
-    "usd": 1377.432163,
-    "gbp": 1779.6970980787366,
-    "eur": 1486.0265232387155,
-    "updated": "Mon, 14 Dec 2026 00:02:31 +0000",
+    "usd": 1387.192826,
+    "gbp": 1783.8794512021832,
+    "eur": 1491.768802599855,
+    "updated": "Tue, 15 Dec 2026 00:02:31 +0000",
     "fuel": {
       "petrol": 1260.0,
       "diesel": null,
@@ -14,123 +14,157 @@
   },
   "items": [
     {
-      "title": "2027: Coalition parties give INEC, others 12 requests, 4 deadlines",
+      "title": "Shettima in Adamawa, campaigns for Tinubu in Fulfulde",
       "sources": [
         "Daily Trust",
-        "ThisDay",
-        "Tribune"
+        "Premium Times"
       ],
-      "link": "https://tribuneonlineng.com/2027-coalition-parties-give-inec-others-12-requests-4-deadlines/",
-      "published": "2026-12-14T00:35:00+00:00",
-      "summary": "A coalition of seven opposition parties has submitted a 27-page report to INEC identifying eight critical concerns about preparations for the 2027 general elections, including unresolved court cases, voter register irregularities, and electoral logistics weaknesses, with specific deadlines for action.",
-      "why": "Election readiness directly affects the credibility and integrity of Nigeria's 2027 presidential and National Assembly elections.",
+      "link": "https://dailytrust.com/shettima-in-adamawa-campaigns-for-tinubu-in-fulfulde/",
+      "published": "2026-12-15T05:19:44+00:00",
+      "summary": "Vice-President Kashim Shettima campaigned for President Tinubu's re-election at an APC rally in Adamawa State, addressing supporters in Fulfulde and highlighting key Adamawa indigenes in senior government positions. Governor Fintiri endorsed Tinubu's candidacy, citing the administration's security improvements and infrastructure projects in the state.",
+      "why": "Reflects ongoing 2027 presidential campaign activities and regional political positioning ahead of elections.",
       "category": "Politics"
     },
     {
-      "title": "Inflow of Arab Refugees from Niger sparks fear in Yobe",
+      "title": "If your father is poor, you may not get CBN, NNPC jobs – Peterside",
       "sources": [
-        "Channels TV",
-        "Daily Trust"
+        "Punch",
+        "Vanguard"
       ],
-      "link": "https://dailytrust.com/inflow-of-arab-refugees-from-niger-sparks-fear-in-yobe/",
-      "published": "2026-12-13T18:27:20+00:00",
-      "summary": "Yobe State has received 4,784 Mahamid Arab refugees from Niger, displaced after the Nigerien military ordered them to leave by December 31, 2026, amid unverified terrorism allegations. The refugees, mostly housed in open spaces and unfinished buildings in Geidam and Yunusari, face severe humanitarian challenges including lack of food, shelter, and water, while local residents express security concerns given the region's history of insurgency.",
-      "why": "Refugee influx raises immediate humanitarian and security concerns in an already vulnerable border region.",
+      "link": "https://punchng.com/if-your-father-is-poor-you-may-not-get-cbn-nnpc-jobs-peterside/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-15T06:36:28+00:00",
+      "summary": "Economist Atedo Peterside alleged that Nigeria's elite are manipulating recruitment at major institutions like the Central Bank of Nigeria and NNPC to favour their children over qualified applicants from poor families. He argued this practice entrenches poverty and denies talented young Nigerians opportunities for social mobility.",
+      "why": "Raises critical concerns about meritocracy, inequality and access to opportunity in Nigeria's public institutions, affecting national development and social cohesion.",
       "category": "National"
     },
     {
-      "title": "NWFL:Edo Queens Sign Flamingos Star Adegbuyi",
+      "title": "Troost-Ekong Cautions Bassey Against Man United Move",
       "sources": [
         "Complete Sports",
-        "Punch"
+        "Leadership"
       ],
-      "link": "https://www.completesports.com/nwfledo-queens-sign-flamingos-star-adegbuyi/",
-      "published": "2026-12-13T15:08:40+00:00",
-      "summary": "Flamingos forward Oluwakemi Adegbuyi, 16, has signed with Edo Queens after winning NWFL Premiership Player of the Season and scoring twice in Nigeria's historic 2026 FIFA U-17 Women's World Cup victory. Edo Queens also strengthened their squad with signings of experienced players Taiwo Afolabi, Dooshima Tarnum, and Glory Edet.",
-      "why": "Highlights Nigeria's emerging women's football talent and domestic league developments.",
+      "link": "https://www.completesports.com/troost-ekong-cautions-bassey-against-man-united-move/",
+      "published": "2026-12-15T06:45:39+00:00",
+      "summary": "Former Super Eagles captain William Troost-Ekong cautioned Nigerian defender Calvin Bassey against joining Manchester United, warning that the struggling club's current situation and high pressure could make it a difficult move despite United's prestige. Troost-Ekong noted that players with Premier League experience would be better suited to help United avoid relegation.",
+      "why": "Concerns a prominent Nigerian footballer's potential career move and reflects on the challenges facing top European clubs.",
       "category": "Sports"
     },
     {
-      "title": "Cardoso inaugurates Nigeria Virtual Asset Office to strengthen digital ecosystem",
+      "title": "NEITI uncovers $3.67bn oil sector revenue discrepancies",
       "sources": [
-        "Punch",
-        "ThisDay"
+        "Punch"
       ],
-      "link": "https://punchng.com/cardoso-inaugurates-nigeria-virtual-asset-office-to-strengthen-digital-ecosystem/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-12-14T01:03:52+00:00",
-      "summary": "CBN Governor Olayemi Cardoso has inaugurated the Nigeria Virtual Asset Office in Abuja to strengthen regulatory coordination of digital financial assets and combat financial crimes through a harmonized framework among regulatory institutions.",
-      "why": "Establishing coordinated oversight of virtual assets helps protect Nigeria's financial system and combat crypto-related financial crimes.",
+      "link": "https://punchng.com/neiti-uncovers-3-67bn-oil-sector-revenue-discrepancies/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-15T11:24:15+00:00",
+      "summary": "Nigeria's Extractive Industries Transparency Initiative uncovered $3.67 billion in unresolved financial discrepancies between oil and gas company payments and government receipts in its 2024 audit report. The report also revealed that NNPC Limited received only N243.5 billion (5.6%) of N4.33 trillion in declared dividends.",
+      "why": "Major revenue accountability gaps in Nigeria's oil sector directly affect national budget and economic resources available for public services.",
       "category": "Business"
     },
     {
-      "title": "Veteran broadcaster Ladi Akeredolu-Ale passes away",
+      "title": "FG, Google announce 100,000 AI, tech scholarships under 3MTT from January 2027",
+      "sources": [
+        "Nairametrics",
+        "Premium Times"
+      ],
+      "link": "https://nairametrics.com/2026/12/14/fg-google-announce-100000-ai-tech-scholarships-under-3mtt-from-january-2027/",
+      "published": "2026-12-14T16:14:18+00:00",
+      "summary": "The Federal Government and Google have announced 100,000 fully funded Google Career Certificate scholarships for Nigerians under the 3 Million Technical Talent (3MTT) programme, beginning January 2027. The initiative aims to equip young Nigerians with digital economy skills.",
+      "why": "This directly impacts Nigerian youth employment prospects and digital skills development, representing significant government investment in tech talent.",
+      "category": "Technology"
+    },
+    {
+      "title": "Alleged coup: Sylva to appear in UK court today",
       "sources": [
         "Channels TV",
-        "Daily Trust",
-        "Nairametrics"
-      ],
-      "link": "https://dailytrust.com/veteran-broadcaster-ladi-akeredolu-ale-passes-away/",
-      "published": "2026-12-13T18:44:12+00:00",
-      "summary": "Dr Ladi Akeredolu-Ale, a veteran broadcaster and managing director of Enugu State Broadcasting Service, has died at age 72; he previously served as Controller of Current Affairs at Channels Television and Director-General of Ondo State Radiovision Corporation.",
-      "why": "Notable figure in Nigeria's media industry whose career spanned major broadcasting institutions.",
-      "category": "Entertainment"
-    },
-    {
-      "title": "Tinubu pushes ECOWAS to activate anti-terror force",
-      "sources": [
-        "Punch",
-        "ThisDay"
-      ],
-      "link": "https://punchng.com/tinubu-pushes-ecowas-to-activate-anti-terror-force/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-12-14T01:30:15+00:00",
-      "summary": "President Tinubu, represented by Vice President Shettima at the 70th ECOWAS summit, urged West African leaders to operationalize the regional counterterrorism force and fulfill financial commitments, emphasizing that terrorism, arms trafficking, and maritime insecurity require coordinated regional responses.",
-      "why": "Regional security cooperation directly impacts Nigeria's ability to combat terrorism and transnational threats affecting national security.",
-      "category": "Politics"
-    },
-    {
-      "title": "Day Of Judgement For Killer Cop, Kidnappers",
-      "sources": [
-        "Leadership"
-      ],
-      "link": "https://leadership.ng/day-of-judgement-for-killer-cop-kidnappers/",
-      "published": "2026-12-14T04:08:14+00:00",
-      "summary": "A Delta State High Court sentenced former ASP Nuhu to death for the extrajudicial killing of Oghenemine Ogidi in April 2026, while an Imo State court sentenced three men to death for kidnapping 20 NYSC prospective members in October 2026. Both verdicts represent significant judicial action against serious crimes and police brutality.",
-      "why": "Demonstrates judicial accountability for extrajudicial killings and kidnapping, addressing longstanding concerns about police impunity.",
-      "category": "National"
-    },
-    {
-      "title": "Rivers firm spreads in Abuja after memorial land takeover",
-      "sources": [
         "Daily Trust"
       ],
-      "link": "https://dailytrust.com/rivers-firm-spreads-in-abuja-after-memorial-land-takeover/",
-      "published": "2026-12-14T03:35:10+00:00",
-      "summary": "Hyper City Retail Limited, a Rivers State-based hypermarket chain, is rapidly expanding across Abuja under the Carrefour brand following a 2026 franchise agreement with the French retail giant. The expansion has raised concerns as the company's first Abuja location was built on land originally designated as a memorial for workers killed in a 2008 building collapse, with the reallocation occurring under current FCT Minister Nyesom Wike, who was governor when HyperCity grew in Port Harcourt.",
-      "why": "Raises questions about land governance, potential conflicts of interest involving government officials, and corporate accountability in Nigeria's retail sector.",
-      "category": "Business"
-    },
-    {
-      "title": "2027: Don’t sabotage Nigeria’s democracy, Olanipekun warns politicians",
-      "sources": [
-        "Punch",
-        "ThisDay"
-      ],
-      "link": "https://punchng.com/2027-dont-sabotage-nigerias-democracy-olanipekun-warns-politicians/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-12-14T01:25:13+00:00",
-      "summary": "Senior Advocate Wole Olanipekun has warned Nigerian politicians against sabotaging democracy through inciting comments and actions ahead of the 2027 elections, cautioning against the mentality that 'if you cannot win, nobody else should govern.'",
-      "why": "Pre-election political rhetoric and conduct directly affect the stability and credibility of Nigeria's democratic process.",
+      "link": "https://dailytrust.com/alleged-coup-sylva-to-appear-in-uk-court-today/",
+      "published": "2026-12-15T05:17:19+00:00",
+      "summary": "Former Petroleum Minister Timipre Sylva appeared in a UK court following his arrest on allegations of financing alleged coup plotters against President Tinubu's government; he is also facing separate EFCC charges involving alleged $14.8 million fraud related to NCDMB funds. Sylva is being tried in absentia in Nigeria on a 13-count charge alongside six others.",
+      "why": "Major political and security development involving high-profile former official and alleged threats to national stability.",
       "category": "Politics"
     },
     {
-      "title": "Road accidents: The damning data on commercial vehicles",
+      "title": "Nigeria, EU empower 35,000 graduates through €44m NJFP initiative",
       "sources": [
-        "Tribune"
+        "News Agency of Nigeria",
+        "Premium Times"
       ],
-      "link": "https://tribuneonlineng.com/road-accidents-the-damning-data-on-commercial-vehicles/",
-      "published": "2026-12-14T04:05:00+00:00",
-      "summary": "National Bureau of Statistics data reveals that commercial vehicles were involved in nearly 70 percent of Nigeria's road crashes between 2021 and 2025, with their share rising from 66.1 percent to 71.5 percent, resulting in 28,452 deaths and 173,430 injuries over the period. The analysis highlights systemic dysfunction in the commercial transport sector, including unprofessional practices and weak enforcement, disproportionately affecting lower-income Nigerians.",
-      "why": "Exposes critical public safety crisis in transport sector affecting millions of daily commuters and the working poor.",
+      "link": "https://www.premiumtimesng.com/news/top-news/932559-nigeria-eu-empower-35000-graduates-through-e44m-njfp-initiative.html",
+      "published": "2026-12-15T04:47:31+00:00",
+      "summary": "The Nigeria Jubilee Fellows Programme, funded by a €44 million EU investment, has empowered 35,000 graduates through 12-month paid workplace placements in public and private sectors. The initiative addresses the employment gap by providing practical experience and skills training to young graduates aged 30 and below who have completed NYSC.",
+      "why": "Significant employment and skills development programme benefiting tens of thousands of Nigerian youth.",
       "category": "National"
+    },
+    {
+      "title": "Euromatch NPFL: Rivers United Beat Inter Lagos In Five-Goal Thriller",
+      "sources": [
+        "Complete Sports",
+        "Premium Times"
+      ],
+      "link": "https://www.completesports.com/euromatch-npfl-rivers-united-beat-inter-lagos-in-five-goal-thriller/",
+      "published": "2026-12-14T17:52:08+00:00",
+      "summary": "Rivers United defeated Inter Lagos 3-2 in a thrilling NPFL Matchday 17 encounter at the Mobolaji Johnson Arena, moving to second place on the league table and closing the gap to leaders Rangers to three points. In another match, Shooting Stars edged Niger Tornadoes 1-0 at the Dan Anyiam Stadium in Owerri.",
+      "why": "Updates on Nigeria's premier football league standings and competitive developments affecting top-tier domestic football.",
+      "category": "Sports"
+    },
+    {
+      "title": "South Africa’s AI policy ambitions face a funding question",
+      "sources": [
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/15/sa-ai-policy-march-2027-cabinet-deadline/",
+      "published": "2026-12-15T08:20:21+00:00",
+      "summary": "South Africa's government is revising its National AI Policy to support local businesses and startups in building AI products, but has not yet detailed implementation costs or funding mechanisms, which will be presented to Cabinet in March 2027. The framework prioritizes skills development, compute infrastructure, and local innovation amid high unemployment.",
+      "why": "Regional technology policy development that could influence AI adoption across Southern Africa, including potential implications for Nigerian tech sectors.",
+      "category": "Technology"
+    },
+    {
+      "title": "NDC Dares Tinubu to Debate Obi, Says APC Candidate Hiding Behind Surrogates",
+      "sources": [
+        "Daily Trust",
+        "ThisDay"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/15/ndc-dares-tinubu-to-debate-obi-says-apc-candidate-hiding-behind-surrogates/",
+      "published": "2026-12-15T03:27:25+00:00",
+      "summary": "The Nigeria Democratic Congress challenged President Tinubu to a live, unscripted one-on-one debate with NDC candidate Peter Obi before the January 16, 2027 presidential election, accusing the APC candidate of avoiding direct public engagement. The NDC argued voters deserve direct candidate engagement on policy implementation rather than curated messaging.",
+      "why": "Reflects campaign dynamics and opposition pressure on the ruling party ahead of imminent presidential election.",
+      "category": "Politics"
+    },
+    {
+      "title": "Federal High Court has 219,826 pending cases, says chief judge",
+      "sources": [
+        "Nairametrics",
+        "Premium Times"
+      ],
+      "link": "https://www.premiumtimesng.com/news/top-news/932558-federal-high-court-has-219826-pending-cases-says-chief-judge.html",
+      "published": "2026-12-15T04:44:03+00:00",
+      "summary": "The Federal High Court's Chief Judge John Tsoho disclosed that 219,826 cases remain pending across the court's divisions as of the 2026/2027 legal year, comprising civil, criminal, motions and fundamental rights cases. The court disposed of 17,391 cases while receiving 19,547 new filings during the period.",
+      "why": "Highlights significant judicial backlog affecting access to justice and case resolution timelines in Nigeria's federal courts.",
+      "category": "National"
+    },
+    {
+      "title": "Boxing Promoter Hearn Hints At Joshua vs Usyk Trilogy",
+      "sources": [
+        "Complete Sports",
+        "Leadership"
+      ],
+      "link": "https://www.completesports.com/boxing-promoter-hearn-hints-at-joshua-vs-usyk-trilogy/",
+      "published": "2026-12-14T16:47:13+00:00",
+      "summary": "Anthony Joshua's promoter Eddie Hearn suggests the heavyweight champion could pursue a trilogy fight with Oleksandr Usyk after Joshua's recent victory over Tyson Fury in Cardiff. Hearn indicated Joshua is considering several high-profile matchups this summer, including potential unification bouts and rematches against previous opponents.",
+      "why": "Heavyweight boxing developments involving British champion Joshua are of interest to Nigerian sports fans, though this is speculative commentary rather than confirmed news.",
+      "category": "Sports"
+    },
+    {
+      "title": "Southern Africa’s digital expansion collides with high mobile data costs",
+      "sources": [
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/15/zimbabwe-data-price-africa-internet-gap/",
+      "published": "2026-12-15T08:16:46+00:00",
+      "summary": "Zimbabwe's government is investigating why mobile data costs $5.10 per GB compared to Africa's average of $0.99, citing high taxes and infrastructure charges, while Southern African countries invest billions in 5G and fibre networks that remain unaffordable for many users. Vodafone secured €433 million in European funding to expand infrastructure across five African markets including South Africa, Egypt, and Tanzania.",
+      "why": "Connectivity affordability directly affects Nigerian digital economy participation and competitiveness; regional infrastructure investments influence cross-border digital services.",
+      "category": "Technology"
     }
   ]
 }
