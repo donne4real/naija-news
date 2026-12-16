@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "fx": {
-    "usd": 1387.192826,
-    "gbp": 1783.8794512021832,
-    "eur": 1491.768802599855,
-    "updated": "Tue, 15 Dec 2026 00:02:31 +0000",
+    "usd": 1386.723494,
+    "gbp": 1780.4551196044472,
+    "eur": 1491.5207230424057,
+    "updated": "Wed, 16 Dec 2026 00:02:31 +0000",
     "fuel": {
       "petrol": 1260.0,
       "diesel": null,
@@ -14,157 +14,138 @@
   },
   "items": [
     {
-      "title": "Shettima in Adamawa, campaigns for Tinubu in Fulfulde",
+      "title": "Tinubu expands Virtual Assets Council to include EFCC, Police, NIA",
       "sources": [
-        "Daily Trust",
-        "Premium Times"
-      ],
-      "link": "https://dailytrust.com/shettima-in-adamawa-campaigns-for-tinubu-in-fulfulde/",
-      "published": "2026-12-15T05:19:44+00:00",
-      "summary": "Vice-President Kashim Shettima campaigned for President Tinubu's re-election at an APC rally in Adamawa State, addressing supporters in Fulfulde and highlighting key Adamawa indigenes in senior government positions. Governor Fintiri endorsed Tinubu's candidacy, citing the administration's security improvements and infrastructure projects in the state.",
-      "why": "Reflects ongoing 2027 presidential campaign activities and regional political positioning ahead of elections.",
-      "category": "Politics"
-    },
-    {
-      "title": "If your father is poor, you may not get CBN, NNPC jobs – Peterside",
-      "sources": [
-        "Punch",
-        "Vanguard"
-      ],
-      "link": "https://punchng.com/if-your-father-is-poor-you-may-not-get-cbn-nnpc-jobs-peterside/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-12-15T06:36:28+00:00",
-      "summary": "Economist Atedo Peterside alleged that Nigeria's elite are manipulating recruitment at major institutions like the Central Bank of Nigeria and NNPC to favour their children over qualified applicants from poor families. He argued this practice entrenches poverty and denies talented young Nigerians opportunities for social mobility.",
-      "why": "Raises critical concerns about meritocracy, inequality and access to opportunity in Nigeria's public institutions, affecting national development and social cohesion.",
-      "category": "National"
-    },
-    {
-      "title": "Troost-Ekong Cautions Bassey Against Man United Move",
-      "sources": [
-        "Complete Sports",
-        "Leadership"
-      ],
-      "link": "https://www.completesports.com/troost-ekong-cautions-bassey-against-man-united-move/",
-      "published": "2026-12-15T06:45:39+00:00",
-      "summary": "Former Super Eagles captain William Troost-Ekong cautioned Nigerian defender Calvin Bassey against joining Manchester United, warning that the struggling club's current situation and high pressure could make it a difficult move despite United's prestige. Troost-Ekong noted that players with Premier League experience would be better suited to help United avoid relegation.",
-      "why": "Concerns a prominent Nigerian footballer's potential career move and reflects on the challenges facing top European clubs.",
-      "category": "Sports"
-    },
-    {
-      "title": "NEITI uncovers $3.67bn oil sector revenue discrepancies",
-      "sources": [
-        "Punch"
-      ],
-      "link": "https://punchng.com/neiti-uncovers-3-67bn-oil-sector-revenue-discrepancies/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-12-15T11:24:15+00:00",
-      "summary": "Nigeria's Extractive Industries Transparency Initiative uncovered $3.67 billion in unresolved financial discrepancies between oil and gas company payments and government receipts in its 2024 audit report. The report also revealed that NNPC Limited received only N243.5 billion (5.6%) of N4.33 trillion in declared dividends.",
-      "why": "Major revenue accountability gaps in Nigeria's oil sector directly affect national budget and economic resources available for public services.",
-      "category": "Business"
-    },
-    {
-      "title": "FG, Google announce 100,000 AI, tech scholarships under 3MTT from January 2027",
-      "sources": [
+        "Channels TV",
         "Nairametrics",
         "Premium Times"
       ],
-      "link": "https://nairametrics.com/2026/12/14/fg-google-announce-100000-ai-tech-scholarships-under-3mtt-from-january-2027/",
-      "published": "2026-12-14T16:14:18+00:00",
-      "summary": "The Federal Government and Google have announced 100,000 fully funded Google Career Certificate scholarships for Nigerians under the 3 Million Technical Talent (3MTT) programme, beginning January 2027. The initiative aims to equip young Nigerians with digital economy skills.",
-      "why": "This directly impacts Nigerian youth employment prospects and digital skills development, representing significant government investment in tech talent.",
-      "category": "Technology"
-    },
-    {
-      "title": "Alleged coup: Sylva to appear in UK court today",
-      "sources": [
-        "Channels TV",
-        "Daily Trust"
-      ],
-      "link": "https://dailytrust.com/alleged-coup-sylva-to-appear-in-uk-court-today/",
-      "published": "2026-12-15T05:17:19+00:00",
-      "summary": "Former Petroleum Minister Timipre Sylva appeared in a UK court following his arrest on allegations of financing alleged coup plotters against President Tinubu's government; he is also facing separate EFCC charges involving alleged $14.8 million fraud related to NCDMB funds. Sylva is being tried in absentia in Nigeria on a 13-count charge alongside six others.",
-      "why": "Major political and security development involving high-profile former official and alleged threats to national stability.",
+      "link": "https://nairametrics.com/2026/12/15/tinubu-expands-virtual-assets-council-to-include-efcc-police-nia/",
+      "published": "2026-12-15T17:52:46+00:00",
+      "summary": "President Tinubu has expanded Nigeria's Virtual Assets Council to include the EFCC, Police, and NIA alongside existing members like the CBN, NRS, and SEC. The expansion aims to improve coordination among regulatory and law enforcement agencies, reduce overlapping licensing requirements, and strengthen oversight of virtual asset service providers.",
+      "why": "Strengthens Nigeria's regulatory framework for cryptocurrency and digital assets, affecting businesses and consumers in the growing virtual assets sector.",
       "category": "Politics"
     },
     {
-      "title": "Nigeria, EU empower 35,000 graduates through €44m NJFP initiative",
+      "title": "Former Presidential Economic Adviser Philip Asiodu Dies At 92",
       "sources": [
-        "News Agency of Nigeria",
-        "Premium Times"
+        "Channels TV",
+        "Premium Times",
+        "ThisDay"
       ],
-      "link": "https://www.premiumtimesng.com/news/top-news/932559-nigeria-eu-empower-35000-graduates-through-e44m-njfp-initiative.html",
-      "published": "2026-12-15T04:47:31+00:00",
-      "summary": "The Nigeria Jubilee Fellows Programme, funded by a €44 million EU investment, has empowered 35,000 graduates through 12-month paid workplace placements in public and private sectors. The initiative addresses the employment gap by providing practical experience and skills training to young graduates aged 30 and below who have completed NYSC.",
-      "why": "Significant employment and skills development programme benefiting tens of thousands of Nigerian youth.",
+      "link": "https://www.channelstv.com/2026/12/15/former-presidential-economic-adviser-philip-asiodu-dies-at-92/",
+      "published": "2026-12-15T16:58:28+00:00",
+      "summary": "Chief Philip Asiodu, a former Federal Permanent Secretary and economic adviser to Presidents Shehu Shagari and Olusegun Obasanjo, has died at age 92. Asiodu was a distinguished technocrat who contributed significantly to Nigeria's public service, economic policy, and environmental conservation.",
+      "why": "Marks the passing of a prominent elder statesman whose economic and institutional contributions shaped Nigeria's development over decades.",
       "category": "National"
     },
     {
-      "title": "Euromatch NPFL: Rivers United Beat Inter Lagos In Five-Goal Thriller",
+      "title": "Rewane warns against tax policies that could cripple manufacturers",
       "sources": [
-        "Complete Sports",
-        "Premium Times"
+        "Tribune",
+        "Vanguard"
       ],
-      "link": "https://www.completesports.com/euromatch-npfl-rivers-united-beat-inter-lagos-in-five-goal-thriller/",
-      "published": "2026-12-14T17:52:08+00:00",
-      "summary": "Rivers United defeated Inter Lagos 3-2 in a thrilling NPFL Matchday 17 encounter at the Mobolaji Johnson Arena, moving to second place on the league table and closing the gap to leaders Rangers to three points. In another match, Shooting Stars edged Niger Tornadoes 1-0 at the Dan Anyiam Stadium in Owerri.",
-      "why": "Updates on Nigeria's premier football league standings and competitive developments affecting top-tier domestic football.",
-      "category": "Sports"
+      "link": "https://tribuneonlineng.com/rewane-warns-against-tax-policies-that-could-cripple-manufacturers/",
+      "published": "2026-12-16T04:45:00+00:00",
+      "summary": "Economist Bismarck Rewane has warned the Federal Government against tax policies that could harm manufacturers, urging harmonization of excise duties and technology-driven tax collection. He cited opposition to the NCS Tax Stamp Regulations, 2026, which stakeholders argue could increase production costs and consumer prices.",
+      "why": "Highlights tensions between government revenue objectives and manufacturing competitiveness, with direct implications for inflation and economic growth.",
+      "category": "Business"
     },
     {
-      "title": "South Africa’s AI policy ambitions face a funding question",
+      "title": "Grey’s Paycheck hits $1 million one month after launch as it courts foreign salary earners",
       "sources": [
         "TechCabal"
       ],
-      "link": "https://techcabal.com/2026/12/15/sa-ai-policy-march-2027-cabinet-deadline/",
-      "published": "2026-12-15T08:20:21+00:00",
-      "summary": "South Africa's government is revising its National AI Policy to support local businesses and startups in building AI products, but has not yet detailed implementation costs or funding mechanisms, which will be presented to Cabinet in March 2027. The framework prioritizes skills development, compute infrastructure, and local innovation amid high unemployment.",
-      "why": "Regional technology policy development that could influence AI adoption across Southern Africa, including potential implications for Nigerian tech sectors.",
+      "link": "https://techcabal.com/2026/12/15/greys-paycheck-hits-1-million/",
+      "published": "2026-12-15T17:37:22+00:00",
+      "summary": "Grey, a US-based fintech, processed $1 million in payments within a month of launching Paycheck, a salary account feature for African professionals earning foreign currencies, competing with Nigerian fintechs Raenest and Cleva. The expansion into financial services aims to increase revenue per customer by offering savings features and integration with Apple Pay and Google Pay.",
+      "why": "This affects Nigerian diaspora workers' ability to manage foreign earnings and influences the competitive landscape for remittance services.",
       "category": "Technology"
     },
     {
-      "title": "NDC Dares Tinubu to Debate Obi, Says APC Candidate Hiding Behind Surrogates",
+      "title": "Timipre Sylva Released On Bail After London Court Appearance",
+      "sources": [
+        "Channels TV",
+        "ThisDay",
+        "Vanguard"
+      ],
+      "link": "https://www.channelstv.com/2026/12/15/timipre-sylva-released-on-bail-after-london-court-appearance/",
+      "published": "2026-12-15T16:24:55+00:00",
+      "summary": "Former Petroleum Minister and Bayelsa Governor Timipre Sylva has been granted conditional bail by Westminster Magistrates' Court in London following allegations of financial misconduct, abuse of office, and bribery. The court imposed conditions including a £30,000 security, electronic monitoring, and a curfew, with the case returning to court on January 7, 2027.",
+      "why": "High-profile case involving a senior Nigerian official facing international legal proceedings for alleged financial crimes, with implications for governance and accountability.",
+      "category": "Politics"
+    },
+    {
+      "title": "How ICPC tracked N22.64trn projects, recovered N20bn from pension fraud",
+      "sources": [
+        "Daily Trust",
+        "Vanguard"
+      ],
+      "link": "https://www.vanguardngr.com/2026/12/how-icpc-tracked-n22-64trn-projects-recovered-n20bn-from-pension-fraud/",
+      "published": "2026-12-16T04:22:59+00:00",
+      "summary": "The Independent Corrupt Practices and Other Related Offences Commission (ICPC) tracked public projects valued at N22.64 trillion across Nigeria between November 2023 and November 2026, with interventions returning N2.474 trillion worth of projects to active implementation. The commission also recovered over N20 billion from fraudulent ghost-worker pension schemes in public institutions.",
+      "why": "Demonstrates significant anti-corruption efforts and recovery of public funds, directly impacting government accountability and resource management.",
+      "category": "National"
+    },
+    {
+      "title": "Sunbeth Global Concepts Redeems N41.54bn Series 2 Commercial Paper At Maturity",
       "sources": [
         "Daily Trust",
         "ThisDay"
       ],
-      "link": "https://www.thisdaylive.com/2026/12/15/ndc-dares-tinubu-to-debate-obi-says-apc-candidate-hiding-behind-surrogates/",
-      "published": "2026-12-15T03:27:25+00:00",
-      "summary": "The Nigeria Democratic Congress challenged President Tinubu to a live, unscripted one-on-one debate with NDC candidate Peter Obi before the January 16, 2027 presidential election, accusing the APC candidate of avoiding direct public engagement. The NDC argued voters deserve direct candidate engagement on policy implementation rather than curated messaging.",
-      "why": "Reflects campaign dynamics and opposition pressure on the ruling party ahead of imminent presidential election.",
+      "link": "https://www.thisdaylive.com/2026/12/16/sunbeth-global-concepts-redeems-n41-54bn-series-2-commercial-paper-at-maturity/",
+      "published": "2026-12-16T04:00:34+00:00",
+      "summary": "Sunbeth Global Concepts Limited successfully redeemed its N41.54 billion Series 2 commercial paper at maturity on December 4, 2026, following an earlier N25.1 billion Series 1 redemption, totalling N66.64 billion in repayments. The agricultural trading and export company continues to strengthen its participation in Nigeria's debt capital market.",
+      "why": "Shows a private company's successful capital market engagement and financial discipline, relevant to business and investment confidence.",
+      "category": "Business"
+    },
+    {
+      "title": "Flutterwave expands into Hong Kong to connect Chinese businesses to Africa",
+      "sources": [
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/15/flutterwave-expands-into-hong-kong/",
+      "published": "2026-12-15T13:22:21+00:00",
+      "summary": "Flutterwave has launched in Hong Kong through a partnership with Nuvion to help Chinese businesses collect payments from African customers and pay commercial partners across Africa's 34-country payment network. The expansion targets $10 billion in monthly payment volume across the China-Africa corridor by mid-2027, capitalizing on growing bilateral trade.",
+      "why": "This facilitates Nigeria-China trade flows and strengthens payment infrastructure for Nigerian merchants engaged in cross-border commerce.",
+      "category": "Technology"
+    },
+    {
+      "title": "Appeal Court reinstates Uzodimma as Imo West Senatorial Candidate, dismisses Okorocha’s suit",
+      "sources": [
+        "Channels TV",
+        "Nairametrics",
+        "Punch"
+      ],
+      "link": "https://nairametrics.com/2026/12/15/appeal-court-reinstates-uzodimma-as-imo-west-senatorial-candidate-dismisses-okorochas-suit/",
+      "published": "2026-12-15T15:02:52+00:00",
+      "summary": "The Court of Appeal has reinstated Imo State Governor Hope Uzodimma as the APC's senatorial candidate for Imo West, overturning a Federal High Court ruling that favored former Governor Rochas Okorocha. The appellate court ruled that Okorocha's suit was filed outside the constitutionally prescribed 14-day period for pre-election disputes.",
+      "why": "Clarifies electoral rules and candidate eligibility ahead of the 2027 general elections, affecting political competition in Imo State.",
       "category": "Politics"
     },
     {
-      "title": "Federal High Court has 219,826 pending cases, says chief judge",
+      "title": "NAPTIP, Netherlands Push Anti-Trafficking Education to 250 Schools, Target Nationwide Expansion",
+      "sources": [
+        "News Agency of Nigeria",
+        "ThisDay"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/16/naptip-netherlands-push-anti-trafficking-education-to-250-schools-target-nationwide-expansion/",
+      "published": "2026-12-16T03:51:29+00:00",
+      "summary": "The National Agency for the Prohibition of Trafficking in Persons (NAPTIP), working with the Netherlands and international partners, has established student anti-trafficking vanguards in 176 of 250 targeted schools across five states, with plans to expand nationwide. The initiative aims to institutionalise anti-human trafficking education and prevention in Nigeria's school system.",
+      "why": "Addresses child protection and human trafficking prevention through education, a critical social issue affecting vulnerable populations.",
+      "category": "National"
+    },
+    {
+      "title": "Air Peace secures UK approval for direct Lagos-Manchester flights",
       "sources": [
         "Nairametrics",
         "Premium Times"
       ],
-      "link": "https://www.premiumtimesng.com/news/top-news/932558-federal-high-court-has-219826-pending-cases-says-chief-judge.html",
-      "published": "2026-12-15T04:44:03+00:00",
-      "summary": "The Federal High Court's Chief Judge John Tsoho disclosed that 219,826 cases remain pending across the court's divisions as of the 2026/2027 legal year, comprising civil, criminal, motions and fundamental rights cases. The court disposed of 17,391 cases while receiving 19,547 new filings during the period.",
-      "why": "Highlights significant judicial backlog affecting access to justice and case resolution timelines in Nigeria's federal courts.",
-      "category": "National"
-    },
-    {
-      "title": "Boxing Promoter Hearn Hints At Joshua vs Usyk Trilogy",
-      "sources": [
-        "Complete Sports",
-        "Leadership"
-      ],
-      "link": "https://www.completesports.com/boxing-promoter-hearn-hints-at-joshua-vs-usyk-trilogy/",
-      "published": "2026-12-14T16:47:13+00:00",
-      "summary": "Anthony Joshua's promoter Eddie Hearn suggests the heavyweight champion could pursue a trilogy fight with Oleksandr Usyk after Joshua's recent victory over Tyson Fury in Cardiff. Hearn indicated Joshua is considering several high-profile matchups this summer, including potential unification bouts and rematches against previous opponents.",
-      "why": "Heavyweight boxing developments involving British champion Joshua are of interest to Nigerian sports fans, though this is speculative commentary rather than confirmed news.",
-      "category": "Sports"
-    },
-    {
-      "title": "Southern Africa’s digital expansion collides with high mobile data costs",
-      "sources": [
-        "TechCabal"
-      ],
-      "link": "https://techcabal.com/2026/12/15/zimbabwe-data-price-africa-internet-gap/",
-      "published": "2026-12-15T08:16:46+00:00",
-      "summary": "Zimbabwe's government is investigating why mobile data costs $5.10 per GB compared to Africa's average of $0.99, citing high taxes and infrastructure charges, while Southern African countries invest billions in 5G and fibre networks that remain unaffordable for many users. Vodafone secured €433 million in European funding to expand infrastructure across five African markets including South Africa, Egypt, and Tanzania.",
-      "why": "Connectivity affordability directly affects Nigerian digital economy participation and competitiveness; regional infrastructure investments influence cross-border digital services.",
-      "category": "Technology"
+      "link": "https://nairametrics.com/2026/12/15/air-peace-secures-uk-approval-for-direct-lagos-manchester-flights/",
+      "published": "2026-12-15T17:56:43+00:00",
+      "summary": "Air Peace has secured UK regulatory approval to launch direct flights between Lagos and Manchester starting March 30, 2027, operating from Manchester Airport's Terminal 2. The route will expand the airline's UK operations beyond its existing services.",
+      "why": "New international air routes improve connectivity for Nigerian travelers and boost the aviation sector.",
+      "category": "Business"
     }
   ]
 }
