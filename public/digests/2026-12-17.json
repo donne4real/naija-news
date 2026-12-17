@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-17",
+  "fx": {
+    "usd": 1384.669597,
+    "gbp": 1767.5399635940303,
+    "eur": 1480.5072743933017,
+    "updated": "Thu, 17 Dec 2026 00:02:32 +0000",
+    "fuel": {
+      "petrol": 1260.0,
+      "diesel": null,
+      "updated": "2026-12-11",
+      "source": "fueltracker.ng"
+    }
+  },
+  "items": [
+    {
+      "title": "State police now law, no excuse for governors",
+      "sources": [
+        "Punch",
+        "Tribune"
+      ],
+      "link": "https://punchng.com/state-police-now-law-no-excuse-for-governors/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-17T00:48:28+00:00",
+      "summary": "A columnist argues that state police legislation is now law but governors lack the political will to implement it effectively, citing the South-East's failed Ebube Agu security initiative as evidence that regional cooperation fails due to governors' unwillingness to share funding, control and credit. The piece calls for governors to prioritize collective security over individual political ambitions.",
+      "why": "Addresses critical governance and security challenges affecting public safety across Nigeria's regions.",
+      "category": "Politics"
+    },
+    {
+      "title": "Diri Signs N1.24trn 2027 Bayelsa Appropriation Bill into Law",
+      "sources": [
+        "Daily Trust",
+        "ThisDay"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/17/diri-signs-n1-24trn-2027-bayelsa-appropriation-bill-into-law/",
+      "published": "2026-12-17T03:23:11+00:00",
+      "summary": "Bayelsa State Governor Douye Diri signed the 2027 Appropriation Bill valued at N1.243 trillion into law, with 68% allocated to capital projects in infrastructure, education, healthcare and economic development. The budget represents the state's first full fiscal framework following its 30th anniversary celebration.",
+      "why": "Outlines Bayelsa State's development priorities and resource allocation for the coming year.",
+      "category": "National"
+    },
+    {
+      "title": "Six 2030 World Cup Hosts To Qualify Automatically, Says FIFA",
+      "sources": [
+        "Channels TV",
+        "Complete Sports"
+      ],
+      "link": "https://www.channelstv.com/2026/12/16/six-2030-world-cup-hosts-to-qualify-automatically-says-fifa/",
+      "published": "2026-12-16T18:18:26+00:00",
+      "summary": "FIFA confirmed that all six host nations for the 2030 World Cup—Spain, Portugal, Morocco, Argentina, Paraguay and Uruguay—will automatically qualify for the tournament. The decision means seven South American nations will compete for three automatic spots and two intercontinental playoff places, with UEFA receiving an additional playoff slot for the first time since 2002.",
+      "why": "World Cup qualification rules affect Nigeria's path to the 2030 tournament and represent significant changes to international football competition structure.",
+      "category": "Sports"
+    },
+    {
+      "title": "Enugu Air resumes London flights under direct UK route assignment",
+      "sources": [
+        "Nairametrics",
+        "Premium Times",
+        "ThisDay"
+      ],
+      "link": "https://nairametrics.com/2026/12/16/enugu-air-resumes-london-flights-under-direct-uk-route-assignment/",
+      "published": "2026-12-16T19:22:11+00:00",
+      "summary": "Enugu Air has resumed direct flights from Lagos to London Gatwick following UK route assignment approval, replacing its previous codeshare arrangement with Omni-Blu Aviation after Federal Government intervention. This marks a significant development for Nigeria's aviation sector and international connectivity.",
+      "why": "Improves Nigeria's air transport infrastructure and international travel options for passengers.",
+      "category": "Business"
+    },
+    {
+      "title": "[VIDEO] Tinubu Departs Miami After G20 Summit",
+      "sources": [
+        "Channels TV",
+        "ThisDay"
+      ],
+      "link": "https://www.channelstv.com/2026/12/16/video-tinubu-departs-miami-after-g20-summit/",
+      "published": "2026-12-16T19:39:34+00:00",
+      "summary": "President Tinubu departed Miami after attending the G20 Summit hosted by President Trump, where he advocated for reforms to the international financial system to reduce capital costs for developing nations and called for investment decisions based on economic performance rather than geography. He emphasized that Nigeria's domestic reforms require accompanying changes to global financial architecture.",
+      "why": "Documents Nigeria's diplomatic engagement on global economic issues affecting developing countries' access to capital.",
+      "category": "Politics"
+    },
+    {
+      "title": "Kwara Road Accident Claims Nine Lives",
+      "sources": [
+        "Channels TV",
+        "Tribune"
+      ],
+      "link": "https://www.channelstv.com/2026/12/16/kwara-road-accident-claims-nine-lives/",
+      "published": "2026-12-16T22:03:22+00:00",
+      "summary": "A head-on collision between two commercial buses on the Offa-Ajase-Ipo Road in Kwara State killed nine people and injured ten others when the vehicles caught fire after drivers allegedly obstructed the highway. The Kwara Fire Service attributed the accident to reckless parking and unsafe driving practices.",
+      "why": "Highlights ongoing road safety crisis and preventable loss of life on Nigerian highways.",
+      "category": "National"
+    },
+    {
+      "title": "FG, States, LGs Share N2.32trn from FAAC",
+      "sources": [
+        "Nairametrics",
+        "Vanguard"
+      ],
+      "link": "https://www.vanguardngr.com/2026/12/fg-states-lgs-share-n2-32trn-from-faac/",
+      "published": "2026-12-17T05:37:00+00:00",
+      "summary": "Nigeria's three tiers of government shared N2.321 trillion in November 2026 revenue allocation from FAAC, with the Federal Government receiving N806.489 billion, states N740.855 billion, and local governments N521.974 billion, plus N251.824 billion to oil-producing states. VAT revenue declined by N94.952 billion compared to October, while statutory revenue also decreased.",
+      "why": "Critical for understanding government funding available for public services and development across Nigeria.",
+      "category": "Business"
+    },
+    {
+      "title": "FG unveils five-year plan to reform Federal Civil Service",
+      "sources": [
+        "Nairametrics",
+        "News Agency of Nigeria"
+      ],
+      "link": "https://nairametrics.com/2026/12/16/fg-unveils-five-year-plan-to-reform-federal-civil-service/",
+      "published": "2026-12-16T16:09:09+00:00",
+      "summary": "The Federal Government is developing a five-year reform strategy for the Federal Civil Service aimed at improving efficiency, productivity, digital transformation and service delivery across government institutions.",
+      "why": "Civil service reforms directly affect government service delivery and institutional effectiveness for all Nigerians.",
+      "category": "Politics"
+    },
+    {
+      "title": "Fintiri Approves Recruitment Of Healthcare Workers In Adamawa",
+      "sources": [
+        "Leadership"
+      ],
+      "link": "https://leadership.ng/fintiri-approves-recruitment-of-healthcare-workers-in-adamawa/",
+      "published": "2026-12-17T06:54:21+00:00",
+      "summary": "Adamawa State Governor Ahmadu Umaru Fintiri approved recruitment of healthcare workers across 13 cadres to strengthen primary healthcare delivery in the state's 21 local government areas. The online recruitment exercise runs from December 14-18, 2026, targeting qualified state indigenes below 35 years old.",
+      "why": "State-level healthcare workforce expansion addressing service delivery gaps in Adamawa; relevant to residents seeking employment and improved health services.",
+      "category": "National"
+    },
+    {
+      "title": "Customs, NITDA, NCDMB: top government agencies providing quality services – PEBEC",
+      "sources": [
+        "Leadership",
+        "Premium Times"
+      ],
+      "link": "https://www.premiumtimesng.com/news/more-news/933049-customs-nitda-ncdmb-top-government-agencies-providing-quality-services-pebec.html",
+      "published": "2026-12-17T04:23:39+00:00",
+      "summary": "The Presidential Enabling Business Environment Council released its 2026 performance report ranking Nigeria Customs Service (98.6%), NITDA (98.1%), and NCDMB (93.5%) as top-performing government agencies in service delivery. The assessment evaluated 55 MDAs using mystery shopping, compliance metrics, and complaint resolution data.",
+      "why": "Indicates which government agencies are effectively supporting business operations and service delivery in Nigeria.",
+      "category": "Business"
+    }
+  ]
+}
