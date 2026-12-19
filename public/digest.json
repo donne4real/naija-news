@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "fx": {
-    "usd": 1386.327847,
-    "gbp": 1771.674036672392,
-    "eur": 1485.292913849813,
-    "updated": "Fri, 18 Dec 2026 00:02:31 +0000",
+    "usd": 1390.370563,
+    "gbp": 1776.6520223517368,
+    "eur": 1486.6012340847756,
+    "updated": "Sat, 19 Dec 2026 00:02:31 +0000",
     "fuel": {
       "petrol": 1260.0,
       "diesel": null,
@@ -14,135 +14,141 @@
   },
   "items": [
     {
-      "title": "US visit: Sanwo-Olu tackles Tinubu’s critics",
+      "title": "Okorocha Heads to Supreme Court, Challenges Uzodinma’s Imo West Candidacy",
       "sources": [
-        "Punch",
-        "ThisDay",
-        "Vanguard"
-      ],
-      "link": "https://punchng.com/us-visit-sanwo-olu-tackles-tinubus-critics/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-12-18T03:10:09+00:00",
-      "summary": "Lagos Governor Babajide Sanwo-Olu has defended President Tinubu's recent US visit and G20 summit participation, warning opposition politicians against partisan attacks on diplomatic engagements. Sanwo-Olu argued that such criticism could undermine Nigeria's international relations, investment prospects and security cooperation with the United States.",
-      "why": "Reflects ongoing political tensions over the presidency and how government officials frame international diplomacy domestically.",
-      "category": "Politics"
-    },
-    {
-      "title": "Profiling Ongoing For 12,998 Mahamid Arab Migrants – Yobe Govt",
-      "sources": [
-        "Channels TV",
         "Leadership",
-        "Tribune"
-      ],
-      "link": "https://www.channelstv.com/2026/12/17/profiling-ongoing-for-12998-mahamid-arab-migrants-yobe-govt/",
-      "published": "2026-12-17T14:56:14+00:00",
-      "summary": "Yobe State Government confirms that nearly 13,000 Mahamid Arab migrants from Niger Republic are undergoing security profiling and digital registration by Nigerian Immigration Service officials. The migrants, who arrived with families and livestock, are being confined to designated locations with humanitarian assistance while authorities monitor their movements.",
-      "why": "Addresses a significant security and migration management issue affecting a northern Nigerian state with potential implications for border security and resource allocation.",
-      "category": "National"
-    },
-    {
-      "title": "Fubara Pledges Support for Renaissance’s 500,000bpd Target",
-      "sources": [
-        "BusinessDay",
         "ThisDay"
       ],
-      "link": "https://www.thisdaylive.com/2026/12/18/fubara-pledges-support-for-renaissances-500000bpd-target/",
-      "published": "2026-12-18T03:17:54+00:00",
-      "summary": "Rivers State Governor Siminalayi Fubara pledged government support for Renaissance Africa Energy Company to achieve its target of producing 500,000 barrels of crude oil per day by 2030, with the company securing $4.5 billion in financing from 15 banks to fund expansion. The company aims to also deliver three billion standard cubic feet of gas daily by 2030 as part of its vision to become a leading African energy company.",
-      "why": "Major investment in Nigeria's oil and gas sector with significant implications for state revenue, employment and national energy security.",
-      "category": "Business"
-    },
-    {
-      "title": "EU Fines TikTok 1.9bn Euros Over ‘Harmful’ Design",
-      "sources": [
-        "Channels TV",
-        "Nairametrics"
-      ],
-      "link": "https://www.channelstv.com/2026/12/17/eu-fines-tiktok-1-9bn-euros-over-harmful-design/",
-      "published": "2026-12-17T13:32:53+00:00",
-      "summary": "The European Union fined TikTok 1.91 billion euros for failing to protect users, particularly children, from harmful addictive design features like endless scrolling, and ordered the platform to disable such features or face further penalties. TikTok said it would appeal the record fine imposed under the EU's Digital Services Act.",
-      "why": "While a foreign regulatory action, this affects Nigerian TikTok users and signals global pressure on social media platforms regarding child safety and design ethics.",
-      "category": "Technology"
-    },
-    {
-      "title": "2027: Olawepo-Hashim unveils manifesto, eyes $4tn economy",
-      "sources": [
-        "Punch",
-        "ThisDay",
-        "Tribune"
-      ],
-      "link": "https://punchng.com/2027-olawepo-hashim-unveils-manifesto-eyes-4tn-economy/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-12-18T01:20:02+00:00",
-      "summary": "Accord Party presidential candidate Gbenga Olawepo-Hashim has unveiled an 18-point manifesto for the 2027 election, pledging to grow Nigeria's economy to $4 trillion within eight years through investments in manufacturing, agriculture, energy and technology. The manifesto targets increasing crude oil production to 4 million barrels per day within 24 months and attracting $200 billion annually in foreign direct investment.",
-      "why": "Outlines a major opposition candidate's economic vision ahead of the 2027 presidential election, relevant to voters evaluating policy alternatives.",
+      "link": "https://www.thisdaylive.com/2026/12/19/okorocha-heads-to-supreme-court-challenges-uzodinmas-imo-west-candidacy/",
+      "published": "2026-12-19T03:03:06+00:00",
+      "summary": "Former Imo State Governor Rochas Okorocha has filed an appeal at the Supreme Court challenging the Court of Appeal's December 2026 decision that removed him as the APC's candidate for Imo West Senatorial District in the 2027 elections, seeking to overturn Governor Hope Uzodinma's nomination. Okorocha argues the appellate court erred in ruling his case statute-barred and wants the apex court to restore him as the lawful APC candidate.",
+      "why": "Determines who will represent Imo West in the Senate and reflects ongoing internal APC disputes ahead of 2027 elections.",
       "category": "Politics"
     },
     {
-      "title": "Outages as grid collapses twice in 24 hours",
-      "sources": [
-        "Daily Trust",
-        "Vanguard"
-      ],
-      "link": "https://dailytrust.com/outages-as-grid-collapses-twice-in-24-hours/",
-      "published": "2026-12-18T05:00:32+00:00",
-      "summary": "Nigeria's national electricity grid collapsed twice within 24 hours, with power generation dropping to 254.8 megawatts and most distribution companies receiving zero allocation. The repeated outages contradict the Power Minister's earlier promise to stabilize the grid within six months and continue to disrupt businesses and households nationwide.",
-      "why": "Reflects the critical failure of Nigeria's power infrastructure with direct economic consequences for businesses, manufacturers and households across the country.",
-      "category": "National"
-    },
-    {
-      "title": "Sterling Bank drives bankable energy solutions to power Nigeria’s economy",
-      "sources": [
-        "Vanguard"
-      ],
-      "link": "https://www.vanguardngr.com/2026/12/sterling-bank-drives-bankable-energy-solutions-to-power-nigerias-economy/",
-      "published": "2026-12-18T06:16:24+00:00",
-      "summary": "Sterling Bank is hosting a renewable energy colloquium to address financing barriers in Nigeria's power sector, bringing together government officials, financiers and investors to develop bankable frameworks for energy transition projects. The Minister of Power emphasized that revenue certainty, currency alignment and grid clarity are critical factors for attracting investment into renewable energy.",
-      "why": "Directly addresses Nigeria's critical energy infrastructure challenges and economic development priorities.",
-      "category": "Business"
-    },
-    {
-      "title": "The year in African tech told through 12 defining moments",
-      "sources": [
-        "TechCabal"
-      ],
-      "link": "https://techcabal.com/2026/12/17/african-tech-12-defining-moments/",
-      "published": "2026-12-17T21:28:38+00:00",
-      "summary": "The article examines 12 defining moments in African technology during 2026, beginning with Koko Networks' collapse in Kenya due to carbon credit disputes and exploring how African startups face political and economic challenges in converting investment into profit. It discusses how African governments' internet shutdowns during elections create operational risks for tech entrepreneurs.",
-      "why": "African tech industry developments, including regulatory challenges and business model viability, affect Nigeria's tech ecosystem and investment climate.",
-      "category": "Technology"
-    },
-    {
-      "title": "NGE, SERAP to challenge Cybercrimes Act over threats to journalists, free speech",
-      "sources": [
-        "ThisDay",
-        "Tribune"
-      ],
-      "link": "https://tribuneonlineng.com/nge-serap-to-challenge-cybercrimes-act-over-threats-to-journalists-free-speech/",
-      "published": "2026-12-18T02:29:00+00:00",
-      "summary": "The Nigerian Guild of Editors and SERAP announced a joint legal challenge to the Cybercrimes Act 2015 (as amended in 2024), arguing that its provisions threaten freedom of expression, media freedom and access to information, with human rights lawyer Femi Falana leading the case. The organisations contend the law is being used to harass journalists, activists and government critics rather than combat actual cybercrime.",
-      "why": "Fundamental challenge to media freedom and press independence in Nigeria with potential to reshape how journalists can report on government and public institutions.",
-      "category": "Politics"
-    },
-    {
-      "title": "EFCC arrests Jide Omokore to serve his seven-year jail term for $1.6bn oil fraud",
+      "title": "A Bridge across the Delta: remembering Dr Emmanuel Eweta Uduaghan, CON, ROI",
       "sources": [
         "Nairametrics",
-        "Premium Times"
+        "ThisDay"
       ],
-      "link": "https://www.premiumtimesng.com/news/headlines/933259-efcc-arrests-jide-omokore-to-serve-his-seven-year-jail-term-for-1-6bn-oil-fraud.html",
-      "published": "2026-12-17T20:42:21+00:00",
-      "summary": "The EFCC arrested oil tycoon Jide Omokore in Lagos on December 15 after he went into hiding to avoid serving a seven-year prison sentence imposed by the Court of Appeal for oil fraud involving $1.6 billion in crude oil theft from NPDC oil fields. Omokore and four others were convicted of obtaining money under false pretence, conspiracy, money laundering and procurement fraud related to the Brass Assets.",
-      "why": "High-profile conviction and arrest in major oil sector corruption case demonstrates enforcement of anti-corruption efforts and accountability for large-scale fraud.",
+      "link": "https://nairametrics.com/2026/12/18/a-bridge-across-the-delta-remembering-dr-emmanuel-eweta-uduaghan-con-roi/",
+      "published": "2026-12-18T19:51:38+00:00",
+      "summary": "A tribute to Dr Emmanuel Eweta Uduaghan, former Delta State Governor (2007-2015) and holder of the national honour CON, who passed away on 19 October 2026 at age 71, highlighting his role in bridging communities and promoting peace and development across Delta State's diverse ethnic groups. The piece chronicles his medical career, entry into public service in 1999, and contributions to state governance.",
+      "why": "Commemorates the death of a significant political figure who shaped Delta State's development and inter-community relations.",
       "category": "National"
     },
     {
-      "title": "At Moonshot, MTN CEO says home fibre could become 30% of revenue",
+      "title": "Ikoyi Club Hosts Memorial Swim Meet In Honour Of Debola Ayodele",
+      "sources": [
+        "Leadership"
+      ],
+      "link": "https://leadership.ng/ikoyi-club-hosts-memorial-swim-meet-in-honour-of-debola-ayodele/",
+      "published": "2026-12-19T05:56:47+00:00",
+      "summary": "Ikoyi Club 1938 will host the inaugural Swim for Debola charity event on December 19 to honour late Nigerian swimmer Adebola Ayodele and raise funds for cancer research, prevention and patient care. The event will support uterine sarcoma awareness and HPV vaccination for 1,000 girls in Lagos as part of the Ayodele Foundation's cancer prevention campaign.",
+      "why": "Highlights community efforts to address cancer prevention and early detection while celebrating an accomplished athlete's legacy.",
+      "category": "Sports"
+    },
+    {
+      "title": "LASERC issues eight licences for electricity generation, distribution in Lagos",
+      "sources": [
+        "Nairametrics",
+        "Punch"
+      ],
+      "link": "https://nairametrics.com/2026/12/18/laserc-issues-eight-licences-for-electricity-generation-distribution-in-lagos/",
+      "published": "2026-12-18T17:43:20+00:00",
+      "summary": "Lagos State Electricity Regulatory Commission (LASERC) has issued eight licences for electricity generation and distribution to private companies, covering embedded generation, independent distribution networks, and captive power generation. The move aims to decentralise the electricity market, attract investment, and address operational challenges raised by operators including licensing procedures, infrastructure access, and financing.",
+      "why": "Expanding private sector participation in Lagos electricity infrastructure directly affects power supply reliability and cost for millions of residents and businesses.",
+      "category": "Business"
+    },
+    {
+      "title": "Africa’s climate-tech boom in 2026 was built on a handful of big deals",
       "sources": [
         "TechCabal"
       ],
-      "link": "https://techcabal.com/2026/12/17/moonshot-future-of-commerce-stage/",
-      "published": "2026-12-17T14:46:01+00:00",
-      "summary": "MTN Nigeria's CEO Karl Toriola stated that home fibre could eventually generate 30% of the company's revenue, potentially reaching 12-30 million subscriptions within 10-20 years, as the company diversifies beyond slowing mobile growth into fibre, payments, and data centre services. He also discussed MTN's past challenges including the 2015 regulatory fine and currency pressures from the 2024 naira devaluation.",
-      "why": "MTN's strategic pivot and infrastructure investments significantly impact Nigeria's broadband expansion and digital economy development.",
+      "link": "https://techcabal.com/2026/12/18/a-handful-of-deals-drove-climatetech-boom/",
+      "published": "2026-12-18T10:15:35+00:00",
+      "summary": "African climate-tech startups raised $688 million in the first half of 2026, overtaking fintech as the continent's largest venture funding category, though the number of deals fell to 39—the lowest since 2020. Battery-swapping company Spiro, operating across nine African countries with over 150,000 riders, attracted a significant share of this funding, suggesting the boom is concentrated among a few major companies.",
+      "why": "Shows shifting investment trends in African tech and the emergence of climate solutions as a funding priority, with implications for the continent's green economy.",
+      "category": "Technology"
+    },
+    {
+      "title": "Kebbi NDC chair, others dump party for APC",
+      "sources": [
+        "Leadership",
+        "Punch"
+      ],
+      "link": "https://punchng.com/kebbi-ndc-chair-others-dump-party-for-apc/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-19T00:54:32+00:00",
+      "summary": "The Kebbi State Chairman of the Nigerian Democratic Congress, Mustapha Argungu, along with state executive committee members, candidates and supporters, has defected to the APC and pledged support for Governor Nasir Idris's re-election in 2027. The defection reflects a broader pattern of opposition politicians switching to the ruling party ahead of next year's elections.",
+      "why": "Shows shifting political alignments in Kebbi State and weakening of opposition parties before 2027 general elections.",
+      "category": "Politics"
+    },
+    {
+      "title": "Mbah approves 13th month salary for Enugu workers",
+      "sources": [
+        "Premium Times",
+        "Punch"
+      ],
+      "link": "https://www.premiumtimesng.com/promoted/933445-mbah-approves-13th-month-salary-for-enugu-workers.html",
+      "published": "2026-12-18T18:32:26+00:00",
+      "summary": "Enugu State Governor Peter Mbah has approved a 13th-month salary as a Christmas bonus for state workers, part of broader welfare initiatives including an N80,000 minimum wage, free health insurance, and infrastructure projects aimed at improving workers' disposable income. Labour union leaders praised the governor's commitment to worker welfare.",
+      "why": "Reflects state-level economic policy and worker welfare measures that affect public sector employees in Enugu.",
+      "category": "National"
+    },
+    {
+      "title": "Araujo Reflects On Mental Health Battle",
+      "sources": [
+        "Complete Sports"
+      ],
+      "link": "https://www.completesports.com/araujo-reflects-on-mental-health-battle/",
+      "published": "2026-12-19T05:56:37+00:00",
+      "summary": "Uruguayan footballer Ronald Araujo has revealed his struggle with anxiety and depression during his final months at Barcelona, crediting a mid-season break and spiritual retreat to Bethlehem and Jerusalem with saving his career. Now thriving on loan at Liverpool, Araujo disclosed he had relied on sleeping pills for over a year and that his mental health crisis nearly derailed his professional life.",
+      "why": "Raises awareness of mental health challenges among elite athletes and demonstrates the importance of prioritizing psychological well-being in professional sports.",
+      "category": "Sports"
+    },
+    {
+      "title": "Allen Onyema dissects factors killing Nigerian airlines",
+      "sources": [
+        "Vanguard"
+      ],
+      "link": "https://www.vanguardngr.com/2026/12/allen-onyema-dissects-factors-killing-nigerian-airlines/",
+      "published": "2026-12-19T05:51:16+00:00",
+      "summary": "Allen Onyema, CEO of Air Peace and chairman of the Airline Operators of Nigeria, identified three major challenges threatening Nigerian airlines: high jet fuel costs (N12 million per hour of flight), excessive taxes and charges, and lack of domestic maintenance and repair facilities. He noted that foreign competitors borrow at 3-4% over 15-20 years while Nigerian operators borrow at 30% for 4-5 years.",
+      "why": "Aviation industry viability affects Nigeria's connectivity, commerce, and economic competitiveness regionally and globally.",
+      "category": "Business"
+    },
+    {
+      "title": "Ondo Governor Aiyedatiwa heads to Supreme Court over eligibility to seek reelection in 2028",
+      "sources": [
+        "Premium Times",
+        "ThisDay"
+      ],
+      "link": "https://www.premiumtimesng.com/news/top-news/933492-ondo-governor-aiyedatiwa-heads-to-supreme-court-over-eligibility-to-seek-reelection-in-2028.html",
+      "published": "2026-12-18T21:58:02+00:00",
+      "summary": "Ondo State Governor Lucky Aiyedatiwa is heading to the Supreme Court to challenge a court decision regarding his eligibility to seek reelection in 2028, with the governor maintaining that the legal process remains ongoing at the apex court.",
+      "why": "Determines whether the governor can contest the 2028 gubernatorial election and reflects ongoing legal battles over electoral eligibility.",
+      "category": "Politics"
+    },
+    {
+      "title": "Newborn nearly dies after parents reject vitamin K injection over influencer’s claims",
+      "sources": [
+        "Punch"
+      ],
+      "link": "https://punchng.com/newborn-nearly-dies-after-parents-reject-vitamin-k-injection-over-influencers-claims/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-19T06:18:38+00:00",
+      "summary": "A newborn in the United States nearly died from brain bleeding after his parents rejected a routine vitamin K injection based on a social media post by a health influencer questioning its necessity. The case highlights the dangers of medical misinformation on social platforms.",
+      "why": "While a foreign story, it illustrates risks of health misinformation that could influence Nigerian parents' medical decisions for newborns.",
+      "category": "National"
+    },
+    {
+      "title": "Ajaokuta: The Revival That Never Ends",
+      "sources": [
+        "Leadership"
+      ],
+      "link": "https://leadership.ng/ajaokuta-the-revival-that-never-ends/",
+      "published": "2026-12-19T05:49:07+00:00",
+      "summary": "The Minister of Steel Development announced President Tinubu approved a $1.5-2 billion revival plan for Ajaokuta Steel Company, involving Chinese dredging of the Niger River, rail line completion, and power station construction by March 2027. The article notes the plant has claimed to be \"98 per cent complete\" for 32 years without producing commercial steel since 1979.",
+      "why": "Ajaokuta's revival is critical to Nigeria's industrial development and self-sufficiency in steel production, though past promises warrant skepticism.",
       "category": "Business"
     }
   ]
