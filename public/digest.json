@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "fx": {
-    "usd": 1390.370563,
-    "gbp": 1776.6520223517368,
-    "eur": 1486.6012340847756,
-    "updated": "Sat, 19 Dec 2026 00:02:31 +0000",
+    "usd": 1390.524198,
+    "gbp": 1776.6508293448292,
+    "eur": 1486.2299773943064,
+    "updated": "Sun, 20 Dec 2026 00:02:31 +0000",
     "fuel": {
       "petrol": 1260.0,
       "diesel": null,
@@ -14,142 +14,123 @@
   },
   "items": [
     {
-      "title": "Okorocha Heads to Supreme Court, Challenges Uzodinma’s Imo West Candidacy",
+      "title": "2027: Over 1,000 Muslim scholars endorse Tinubu for second term",
       "sources": [
         "Leadership",
-        "ThisDay"
+        "ThisDay",
+        "Tribune"
       ],
-      "link": "https://www.thisdaylive.com/2026/12/19/okorocha-heads-to-supreme-court-challenges-uzodinmas-imo-west-candidacy/",
-      "published": "2026-12-19T03:03:06+00:00",
-      "summary": "Former Imo State Governor Rochas Okorocha has filed an appeal at the Supreme Court challenging the Court of Appeal's December 2026 decision that removed him as the APC's candidate for Imo West Senatorial District in the 2027 elections, seeking to overturn Governor Hope Uzodinma's nomination. Okorocha argues the appellate court erred in ruling his case statute-barred and wants the apex court to restore him as the lawful APC candidate.",
-      "why": "Determines who will represent Imo West in the Senate and reflects ongoing internal APC disputes ahead of 2027 elections.",
+      "link": "https://tribuneonlineng.com/2027-over-1000-muslim-scholars-endorse-tinubu-for-second-term/",
+      "published": "2026-12-19T21:04:14+00:00",
+      "summary": "Over 1,000 Muslim scholars from northern Nigeria's Young Islamic Ulamas have endorsed President Tinubu for a second term in the 2027 elections, citing his administration's performance and infrastructure development. The endorsement comes as part of the broader Tinubu Again Movement (TAM), which has also received backing from 706 local government chairmen.",
+      "why": "Reflects ongoing political mobilization and coalition-building ahead of Nigeria's 2027 presidential election.",
       "category": "Politics"
     },
     {
-      "title": "A Bridge across the Delta: remembering Dr Emmanuel Eweta Uduaghan, CON, ROI",
+      "title": "Viral Video: Police Recover Taser Gun From Burna Boy, Go After Alleged Attacker",
       "sources": [
-        "Nairametrics",
-        "ThisDay"
+        "Daily Trust",
+        "Leadership",
+        "Punch"
       ],
-      "link": "https://nairametrics.com/2026/12/18/a-bridge-across-the-delta-remembering-dr-emmanuel-eweta-uduaghan-con-roi/",
-      "published": "2026-12-18T19:51:38+00:00",
-      "summary": "A tribute to Dr Emmanuel Eweta Uduaghan, former Delta State Governor (2007-2015) and holder of the national honour CON, who passed away on 19 October 2026 at age 71, highlighting his role in bridging communities and promoting peace and development across Delta State's diverse ethnic groups. The piece chronicles his medical career, entry into public service in 1999, and contributions to state governance.",
-      "why": "Commemorates the death of a significant political figure who shaped Delta State's development and inter-community relations.",
+      "link": "https://dailytrust.com/lagos-police-launch-manhunt-for-burna-boys-alleged-attacker/",
+      "published": "2026-12-19T19:18:29+00:00",
+      "summary": "Lagos police recovered a taser gun from musician Burna Boy following his appearance for questioning about a viral video showing an alleged altercation, and have launched a manhunt for the identified leader of the group accused of attacking the singer. Preliminary investigations confirmed the object was a taser gun taken from an aide during the incident.",
+      "why": "Involves a high-profile celebrity in a security incident with potential legal implications.",
       "category": "National"
     },
     {
-      "title": "Ikoyi Club Hosts Memorial Swim Meet In Honour Of Debola Ayodele",
+      "title": "FULL LIST: Okocha, Kanu make list of 10 greatest African players in Premier League history",
       "sources": [
-        "Leadership"
+        "Punch"
       ],
-      "link": "https://leadership.ng/ikoyi-club-hosts-memorial-swim-meet-in-honour-of-debola-ayodele/",
-      "published": "2026-12-19T05:56:47+00:00",
-      "summary": "Ikoyi Club 1938 will host the inaugural Swim for Debola charity event on December 19 to honour late Nigerian swimmer Adebola Ayodele and raise funds for cancer research, prevention and patient care. The event will support uterine sarcoma awareness and HPV vaccination for 1,000 girls in Lagos as part of the Ayodele Foundation's cancer prevention campaign.",
-      "why": "Highlights community efforts to address cancer prevention and early detection while celebrating an accomplished athlete's legacy.",
+      "link": "https://punchng.com/full-list-okocha-kanu-make-list-of-10-greatest-african-players-in-premier-league-history/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-20T06:48:43+00:00",
+      "summary": "Nigerian football legends Nwankwo Kanu and Austin Jay-Jay Okocha were ranked among the 10 greatest African players in English Premier League history, with Kanu placed seventh and Okocha tenth, behind Egyptian Mohamed Salah who topped the list. The ranking highlighted African players' significant contributions to Premier League history since 1992.",
+      "why": "Celebrates Nigerian sporting achievements and international recognition of homegrown football talent.",
       "category": "Sports"
     },
     {
-      "title": "LASERC issues eight licences for electricity generation, distribution in Lagos",
-      "sources": [
-        "Nairametrics",
-        "Punch"
-      ],
-      "link": "https://nairametrics.com/2026/12/18/laserc-issues-eight-licences-for-electricity-generation-distribution-in-lagos/",
-      "published": "2026-12-18T17:43:20+00:00",
-      "summary": "Lagos State Electricity Regulatory Commission (LASERC) has issued eight licences for electricity generation and distribution to private companies, covering embedded generation, independent distribution networks, and captive power generation. The move aims to decentralise the electricity market, attract investment, and address operational challenges raised by operators including licensing procedures, infrastructure access, and financing.",
-      "why": "Expanding private sector participation in Lagos electricity infrastructure directly affects power supply reliability and cost for millions of residents and businesses.",
-      "category": "Business"
-    },
-    {
-      "title": "Africa’s climate-tech boom in 2026 was built on a handful of big deals",
+      "title": "Why Kenya’s Uber drivers are chasing cash over card payments",
       "sources": [
         "TechCabal"
       ],
-      "link": "https://techcabal.com/2026/12/18/a-handful-of-deals-drove-climatetech-boom/",
-      "published": "2026-12-18T10:15:35+00:00",
-      "summary": "African climate-tech startups raised $688 million in the first half of 2026, overtaking fintech as the continent's largest venture funding category, though the number of deals fell to 39—the lowest since 2020. Battery-swapping company Spiro, operating across nine African countries with over 150,000 riders, attracted a significant share of this funding, suggesting the boom is concentrated among a few major companies.",
-      "why": "Shows shifting investment trends in African tech and the emergence of climate solutions as a funding priority, with implications for the continent's green economy.",
-      "category": "Technology"
-    },
-    {
-      "title": "Kebbi NDC chair, others dump party for APC",
-      "sources": [
-        "Leadership",
-        "Punch"
-      ],
-      "link": "https://punchng.com/kebbi-ndc-chair-others-dump-party-for-apc/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-12-19T00:54:32+00:00",
-      "summary": "The Kebbi State Chairman of the Nigerian Democratic Congress, Mustapha Argungu, along with state executive committee members, candidates and supporters, has defected to the APC and pledged support for Governor Nasir Idris's re-election in 2027. The defection reflects a broader pattern of opposition politicians switching to the ruling party ahead of next year's elections.",
-      "why": "Shows shifting political alignments in Kebbi State and weakening of opposition parties before 2027 general elections.",
-      "category": "Politics"
-    },
-    {
-      "title": "Mbah approves 13th month salary for Enugu workers",
-      "sources": [
-        "Premium Times",
-        "Punch"
-      ],
-      "link": "https://www.premiumtimesng.com/promoted/933445-mbah-approves-13th-month-salary-for-enugu-workers.html",
-      "published": "2026-12-18T18:32:26+00:00",
-      "summary": "Enugu State Governor Peter Mbah has approved a 13th-month salary as a Christmas bonus for state workers, part of broader welfare initiatives including an N80,000 minimum wage, free health insurance, and infrastructure projects aimed at improving workers' disposable income. Labour union leaders praised the governor's commitment to worker welfare.",
-      "why": "Reflects state-level economic policy and worker welfare measures that affect public sector employees in Enugu.",
-      "category": "National"
-    },
-    {
-      "title": "Araujo Reflects On Mental Health Battle",
-      "sources": [
-        "Complete Sports"
-      ],
-      "link": "https://www.completesports.com/araujo-reflects-on-mental-health-battle/",
-      "published": "2026-12-19T05:56:37+00:00",
-      "summary": "Uruguayan footballer Ronald Araujo has revealed his struggle with anxiety and depression during his final months at Barcelona, crediting a mid-season break and spiritual retreat to Bethlehem and Jerusalem with saving his career. Now thriving on loan at Liverpool, Araujo disclosed he had relied on sleeping pills for over a year and that his mental health crisis nearly derailed his professional life.",
-      "why": "Raises awareness of mental health challenges among elite athletes and demonstrates the importance of prioritizing psychological well-being in professional sports.",
-      "category": "Sports"
-    },
-    {
-      "title": "Allen Onyema dissects factors killing Nigerian airlines",
-      "sources": [
-        "Vanguard"
-      ],
-      "link": "https://www.vanguardngr.com/2026/12/allen-onyema-dissects-factors-killing-nigerian-airlines/",
-      "published": "2026-12-19T05:51:16+00:00",
-      "summary": "Allen Onyema, CEO of Air Peace and chairman of the Airline Operators of Nigeria, identified three major challenges threatening Nigerian airlines: high jet fuel costs (N12 million per hour of flight), excessive taxes and charges, and lack of domestic maintenance and repair facilities. He noted that foreign competitors borrow at 3-4% over 15-20 years while Nigerian operators borrow at 30% for 4-5 years.",
-      "why": "Aviation industry viability affects Nigeria's connectivity, commerce, and economic competitiveness regionally and globally.",
+      "link": "https://techcabal.com/2026/12/18/uber-cash-and-card-ride-kenya/",
+      "published": "2026-12-18T14:27:41+00:00",
+      "summary": "Kenyan Uber drivers prefer cash and M-PESA payments over card payments because Uber's commission deductions on card transactions can leave drivers with negative balances, preventing immediate access to funds needed for fuel and vehicle operations. The payment structure creates cash flow problems for drivers operating on tight margins, particularly on weekends.",
+      "why": "Illustrates gig economy challenges in East Africa with potential relevance to similar ride-hailing dynamics in Nigeria.",
       "category": "Business"
     },
     {
-      "title": "Ondo Governor Aiyedatiwa heads to Supreme Court over eligibility to seek reelection in 2028",
-      "sources": [
-        "Premium Times",
-        "ThisDay"
-      ],
-      "link": "https://www.premiumtimesng.com/news/top-news/933492-ondo-governor-aiyedatiwa-heads-to-supreme-court-over-eligibility-to-seek-reelection-in-2028.html",
-      "published": "2026-12-18T21:58:02+00:00",
-      "summary": "Ondo State Governor Lucky Aiyedatiwa is heading to the Supreme Court to challenge a court decision regarding his eligibility to seek reelection in 2028, with the governor maintaining that the legal process remains ongoing at the apex court.",
-      "why": "Determines whether the governor can contest the 2028 gubernatorial election and reflects ongoing legal battles over electoral eligibility.",
-      "category": "Politics"
-    },
-    {
-      "title": "Newborn nearly dies after parents reject vitamin K injection over influencer’s claims",
-      "sources": [
-        "Punch"
-      ],
-      "link": "https://punchng.com/newborn-nearly-dies-after-parents-reject-vitamin-k-injection-over-influencers-claims/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-12-19T06:18:38+00:00",
-      "summary": "A newborn in the United States nearly died from brain bleeding after his parents rejected a routine vitamin K injection based on a social media post by a health influencer questioning its necessity. The case highlights the dangers of medical misinformation on social platforms.",
-      "why": "While a foreign story, it illustrates risks of health misinformation that could influence Nigerian parents' medical decisions for newborns.",
-      "category": "National"
-    },
-    {
-      "title": "Ajaokuta: The Revival That Never Ends",
+      "title": "Alaafin Allocates 250 Acres For Oyo Varsity Expansion",
       "sources": [
         "Leadership"
       ],
-      "link": "https://leadership.ng/ajaokuta-the-revival-that-never-ends/",
-      "published": "2026-12-19T05:49:07+00:00",
-      "summary": "The Minister of Steel Development announced President Tinubu approved a $1.5-2 billion revival plan for Ajaokuta Steel Company, involving Chinese dredging of the Niger River, rail line completion, and power station construction by March 2027. The article notes the plant has claimed to be \"98 per cent complete\" for 32 years without producing commercial steel since 1979.",
-      "why": "Ajaokuta's revival is critical to Nigeria's industrial development and self-sufficiency in steel production, though past promises warrant skepticism.",
-      "category": "Business"
+      "link": "https://leadership.ng/alaafin-allocates-250-acres-for-oyo-varsity-expansion/",
+      "published": "2026-12-20T05:56:39+00:00",
+      "summary": "The Alaafin of Oyo has allocated 250 acres for the expansion of Emmanuel Alayande University of Education, including a Technology Innovation Hub and Incubation Centre designed to commercialize academic research and support startups. The NBTI director-general linked the initiative to President Tinubu's Renewed Hope Agenda for economic transformation.",
+      "why": "Demonstrates investment in higher education infrastructure and technology entrepreneurship aligned with national economic development priorities.",
+      "category": "Technology"
+    },
+    {
+      "title": "Kano Rally: ADC dismisses harmattan excuse, accuses Tinubu of dodging hostile reception",
+      "sources": [
+        "BusinessDay",
+        "Channels TV",
+        "Daily Trust"
+      ],
+      "link": "https://dailytrust.com/kano-rally-adc-dismisses-harmattan-excuse-accuses-tinubu-of-dodging-hostile-reception/",
+      "published": "2026-12-19T16:52:03+00:00",
+      "summary": "The African Democratic Congress (ADC) has accused President Tinubu of using harmattan weather as an excuse to avoid a hostile reception during a cancelled Kano campaign visit, arguing the real issue is his reluctance to face angry citizens over economic hardship. The opposition party questioned why alternative travel arrangements were not considered, noting Vice President Shettima had arrived in Kano the previous night.",
+      "why": "Reflects opposition criticism of the administration's handling of campaign activities and public engagement ahead of 2027 elections.",
+      "category": "Politics"
+    },
+    {
+      "title": "42 Cars, Tanker Damaged In Lagos Gas Station Explosion – LASEMA",
+      "sources": [
+        "Channels TV",
+        "Punch",
+        "ThisDay"
+      ],
+      "link": "https://www.channelstv.com/2026/12/19/42-cars-tanker-damagaed-in-gas-station-explosion-lasema/",
+      "published": "2026-12-19T15:43:35+00:00",
+      "summary": "A gas station explosion at NIPCO in Festac, Lagos, on Saturday damaged 42 cars, three tricycles, a gas tanker and a stationed tank, with three firefighters injured but no public deaths reported. Emergency responders successfully contained the fire and prevented it from spreading to nearby buildings and homes.",
+      "why": "Documents a significant industrial safety incident with property damage and potential infrastructure concerns in Lagos.",
+      "category": "National"
+    },
+    {
+      "title": "Golden Boot not my goal — Orban",
+      "sources": [
+        "Punch"
+      ],
+      "link": "https://punchng.com/golden-boot-not-my-goal-orban/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-20T06:15:37+00:00",
+      "summary": "Nigerian striker Gift Orban leads the Turkish Süper Lig scoring chart with 16 goals in 16 league appearances for Amed, two ahead of second-placed Dušan Vlahović, but says winning the Golden Boot is not his focus. Orban has scored four goals in his last two matches and has 20 goal contributions overall, helping keep Amed in the title race in third place.",
+      "why": "Tracks the performance of a Nigerian athlete competing at elite European level and his potential impact on domestic and international football recognition.",
+      "category": "Sports"
+    },
+    {
+      "title": "INEC chairman defends eEC8A, says it verifies, authenticates results",
+      "sources": [
+        "News Agency of Nigeria",
+        "Premium Times"
+      ],
+      "link": "https://nannews.ng/inec-chairman-defends-eec8a-says-it-verifies-authenticates-results/",
+      "published": "2026-12-19T16:50:28+00:00",
+      "summary": "INEC Chairman Prof. Joash Amupitan defended the eEC8A electronic result transmission system at an electoral accountability meeting, clarifying it is a verification mechanism rather than a separate result form and citing statutory authority under the Electoral Act and Constitution. He emphasized that polling units remain foundational to elections and that final result declarations in Nigeria remain manual rather than purely electronic.",
+      "why": "Clarifies INEC's technical procedures for the 2027 elections and addresses public concerns about result transmission transparency.",
+      "category": "Politics"
+    },
+    {
+      "title": "Grand-Plus College introduces AI into curriculum, produces over 2,500 graduates",
+      "sources": [
+        "Punch"
+      ],
+      "link": "https://punchng.com/grand-plus-college-introduces-ai-into-curriculum-produces-over-2500-graduates/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-20T06:28:43+00:00",
+      "summary": "Grand-Plus College of Education in Ilorin, Kwara State, has integrated artificial intelligence into its teacher training curriculum and held its maiden combined convocation ceremony for graduates from 2022-2026, having produced over 2,500 graduates. The college aims to equip prospective teachers with digital skills for emerging technological demands in education.",
+      "why": "Highlights innovation in Nigerian teacher education and institutional milestone in preparing educators for digital-age classrooms.",
+      "category": "National"
     }
   ]
 }
