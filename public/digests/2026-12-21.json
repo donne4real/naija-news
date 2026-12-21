@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-21",
+  "fx": {
+    "usd": 1384.25881,
+    "gbp": 1769.412036143454,
+    "eur": 1478.8189287618168,
+    "updated": "Mon, 21 Dec 2026 00:02:31 +0000",
+    "fuel": {
+      "petrol": 1260.0,
+      "diesel": null,
+      "updated": "2026-12-11",
+      "source": "fueltracker.ng"
+    }
+  },
+  "items": [
+    {
+      "title": "Obi, Kwankwaso, Duke Meet Obasanjo in Ogun",
+      "sources": [
+        "Daily Trust",
+        "Leadership",
+        "Punch",
+        "Vanguard"
+      ],
+      "link": "https://dailytrust.com/obi-kwankwaso-duke-meet-obasanjo-in-ogun/",
+      "published": "2026-12-20T18:02:44+00:00",
+      "summary": "Presidential candidates Peter Obi (NDC), Rabiu Kwankwaso, and Donald Duke met separately with former President Obasanjo in Abeokuta, Ogun State on Sunday, following Obasanjo's recent endorsement of the Obi-Kwankwaso ticket for the 2027 election. Obasanjo has called for a new generation of leaders to address Nigeria's economic challenges, insecurity, and unemployment, arguing the election should prioritize competence and national rebuilding over regional and ethnic considerations.",
+      "why": "Major political development showing opposition coalition-building ahead of 2027 presidential election with endorsement from influential former president.",
+      "category": "Politics"
+    },
+    {
+      "title": "EFCC Goes to Supreme Court over Order Directing Unfreezing of Aisha Achimugu’s Bank Accounts",
+      "sources": [
+        "BusinessDay",
+        "Punch",
+        "ThisDay"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/21/efcc-goes-to-supreme-court-over-order-directing-unfreezing-of-aisha-achimugus-bank-accounts/",
+      "published": "2026-12-21T02:00:06+00:00",
+      "summary": "The EFCC has filed an appeal at the Supreme Court challenging a Court of Appeal order to unfreeze bank accounts belonging to Aisha Achimugu, and has also requested a stay of execution of the appellate court's decision. The Court of Appeal had threatened imprisonment for the EFCC chairman and eight bank managing directors if they failed to comply with the unfreezing order.",
+      "why": "Significant legal and institutional conflict between anti-corruption agency and judiciary with implications for asset recovery procedures and rule of law.",
+      "category": "National"
+    },
+    {
+      "title": "Euromatch NPFL: Rivers United Go Top, Pillars Conquer Rangers",
+      "sources": [
+        "Complete Sports",
+        "Premium Times"
+      ],
+      "link": "https://www.completesports.com/euromatch-npfl-rivers-united-go-top-pillars-conquer-rangers/",
+      "published": "2026-12-20T18:16:11+00:00",
+      "summary": "Rivers United moved to the top of the Nigeria Premier Football League after a 1-0 victory over Enyimba, while Rangers dropped to second after losing to Kano Pillars; other results included draws between Bendel Insurance and Plateau United, and Niger Tornadoes and Doma United. Rivers United now lead on 35 points with a superior goal difference.",
+      "why": "Domestic football league standings directly relevant to Nigerian sports fans and the national game.",
+      "category": "Sports"
+    },
+    {
+      "title": "NMDPRA Targets $30bn Investment in Gas Distribution, Set for 2027 GDL Bid Round",
+      "sources": [
+        "BusinessDay",
+        "ThisDay"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/21/nmdpra-targets-30bn-investment-in-gas-distribution-set-for-2027-gdl-bid-round/",
+      "published": "2026-12-21T03:47:04+00:00",
+      "summary": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) is targeting $30 billion in private investment for gas distribution infrastructure by 2030, with a new Gas Distribution Licence bidding round planned for Q1 2027. Priority cities including Lagos, Abuja, Port Harcourt and Kano will see last-mile distribution networks developed to expand domestic gas access to households, industries and transport sectors.",
+      "why": "Major infrastructure investment opportunity affecting Nigeria's energy security, industrial development and domestic gas consumption expansion.",
+      "category": "Business"
+    },
+    {
+      "title": "The Next Wave: African tech ran out of excuses in 2026",
+      "sources": [
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/20/african-tech-ran-out-of-excuses-2026/",
+      "published": "2026-12-20T14:07:40+00:00",
+      "summary": "African tech startups raised $3.28 billion across 539 deals in 2026, with a shift from growth-focused pitches to profitability and cash flow; consolidation accelerated with 128 acquisitions and regional players driving expansion. Fewer startups captured majority funding while the number raising $100,000+ fell 19% to the lowest since 2021.",
+      "why": "Reflects maturation of Africa's tech ecosystem and changing investor priorities affecting startup viability across the continent.",
+      "category": "Technology"
+    },
+    {
+      "title": "Detty December: Davido, Zlatan, Mavo to headline UBA Locale finale in Lagos",
+      "sources": [
+        "Punch"
+      ],
+      "link": "https://punchng.com/detty-december-davido-zlatan-mavo-to-headline-uba-locale-finale-in-lagos/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-21T07:49:38+00:00",
+      "summary": "Afrobeats stars Davido, Zlatan and Mavo will headline the finale of UBA Locale festival in Lagos on Monday, a three-day event featuring over 200 vendors selling locally-made products, music performances and shopping. The festival celebrates African culture and provides a platform for local businesses.",
+      "why": "Entertainment and cultural event of interest to Lagos residents and music fans during festive season.",
+      "category": "Entertainment"
+    },
+    {
+      "title": "NDC Knocks Tinubu over Miami Holiday Amid Jos Killings and Nationwide Blackouts",
+      "sources": [
+        "ThisDay",
+        "Vanguard"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/21/ndc-knocks-tinubu-over-miami-holiday-amid-jos-killings-and-nationwide-blackouts/",
+      "published": "2026-12-21T03:49:32+00:00",
+      "summary": "The opposition NDC has criticized President Tinubu for taking a five-day holiday in Miami while Nigeria faces worsening insecurity in Plateau State and repeated nationwide electricity grid collapses. The party challenged Tinubu to account for his 2023 campaign promise to deliver 24-hour electricity, citing rising tariffs and persistent blackouts as evidence of broken commitments.",
+      "why": "Opposition political attack on government performance regarding critical infrastructure and security, relevant to ongoing policy debates.",
+      "category": "Politics"
+    },
+    {
+      "title": "Harmattan: Airlines face losses, brand damage over flight disruptions",
+      "sources": [
+        "Tribune",
+        "Vanguard"
+      ],
+      "link": "https://www.vanguardngr.com/2026/12/harmattan-airlines-face-losses-brand-damage-over-flight-disruptions/",
+      "published": "2026-12-21T03:11:45+00:00",
+      "summary": "Nigerian domestic airlines are reporting significant financial losses and brand damage due to harmattan haze disruptions between December and January, with some carriers losing up to 60% of revenue. The poor visibility has affected multiple airports including Kano and Anambra, forcing flight cancellations and delays that impact passengers and even presidential activities.",
+      "why": "Affects travel reliability, airline operations and economic activity during peak season, with broader implications for business and tourism.",
+      "category": "National"
+    },
+    {
+      "title": "Omosehin: NAICOM Stands Firm on Revocation of NICON, Nigeria Re Licences",
+      "sources": [
+        "ThisDay",
+        "Vanguard"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/21/omosehin-naicom-stands-firm-on-revocation-of-nicon-nigeria-re-licences/",
+      "published": "2026-12-21T01:53:34+00:00",
+      "summary": "The National Insurance Commission (NAICOM) has reaffirmed its decision to revoke the operating licences of NICON Insurance and Nigeria Reinsurance for failing to lodge fresh capital in CBN escrow accounts and meet anti-money laundering requirements during the industry recapitalisation exercise. Provisional liquidators have been appointed to manage the companies' assets and settle liabilities.",
+      "why": "Significant regulatory action affecting insurance sector stability, policyholder protection and industry confidence.",
+      "category": "Business"
+    },
+    {
+      "title": "2027: Olawepo-Hashim Raises 26 Grounds of Appeal Before Supreme Court",
+      "sources": [
+        "Leadership",
+        "ThisDay"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/21/2027-olawepo-hashim-raises-26-grounds-of-appeal-before-supreme-court/",
+      "published": "2026-12-21T02:02:13+00:00",
+      "summary": "Accord Party's 2027 presidential candidate Dr. Gbenga Olawepo-Hashim has filed a 26-ground appeal at the Supreme Court challenging a Court of Appeal decision that overturned his candidacy, disputing jurisdictional issues and the validity of a party primary cancellation letter. The case centres on whether the lower court properly verified his candidacy and the legal status of communications from INEC.",
+      "why": "Affects the 2027 presidential election process and clarifies legal procedures for party candidate validation.",
+      "category": "Politics"
+    },
+    {
+      "title": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community",
+      "sources": [
+        "Daily Trust",
+        "Vanguard"
+      ],
+      "link": "https://dailytrust.com/bandits-kill-cleric-in-law-abduct-nursing-mother-in-kaduna-community/",
+      "published": "2026-12-20T17:31:53+00:00",
+      "summary": "Bandits attacked Jama'ar Iya community in Kaduna State, killing a prominent cleric and his in-law while abducting over 20 residents including the cleric's family members and a nursing mother. The community has reportedly suffered bandit attacks for nearly four years.",
+      "why": "Ongoing security crisis affecting civilian lives in a major Nigerian state.",
+      "category": "National"
+    }
+  ]
+}
