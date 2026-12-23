@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "fx": {
-    "usd": 1387.057971,
-    "gbp": 1772.5618019312064,
-    "eur": 1484.0685649539068,
-    "updated": "Tue, 22 Dec 2026 00:02:31 +0000",
+    "usd": 1398.160694,
+    "gbp": 1788.2860186942662,
+    "eur": 1496.3704814377204,
+    "updated": "Wed, 23 Dec 2026 00:02:31 +0000",
     "fuel": {
       "petrol": 1260.0,
       "diesel": null,
@@ -14,148 +14,149 @@
   },
   "items": [
     {
-      "title": "Tinubu orders immediate closure of selected Nigeria-Niger borders",
+      "title": "2027: Oyo APC Launches 20,000-volunteer Campaign, Sets 2m Vote Target for Tinubu",
       "sources": [
-        "Daily Trust",
-        "Nairametrics",
-        "Vanguard"
+        "Leadership",
+        "ThisDay",
+        "Tribune"
       ],
-      "link": "https://nairametrics.com/2026/12/21/tinubu-orders-immediate-closure-of-selected-nigeria-niger-borders/",
-      "published": "2026-12-21T19:01:48+00:00",
-      "summary": "President Tinubu has ordered the closure of selected Nigeria-Niger borders in response to security concerns, particularly following reports that approximately 20,000 Mahamid Arabs have entered Yobe State. The measure is intended to protect national sovereignty and address emerging security threats.",
-      "why": "Major security policy affecting border control and national defence amid regional instability.",
+      "link": "https://www.thisdaylive.com/2026/12/23/2027-oyo-apc-launches-20000-volunteer-campaign-sets-2m-vote-target-for-tinubu/",
+      "published": "2026-12-23T03:01:24+00:00",
+      "summary": "Oyo State APC stakeholders are launching a 20,000-volunteer grassroots campaign targeting two million votes for President Tinubu's 2027 re-election bid, with door-to-door canvassing across all 33 local government areas. The campaign, tagged 'Oyo Parapo Leyin Tinubu,' will be officially launched in Ibadan.",
+      "why": "Signals major political mobilization efforts for the 2027 presidential election in a key southwestern state.",
       "category": "Politics"
     },
     {
-      "title": "FCCPC threatens penalties for delayed concerts after Asake’s late show appearance",
+      "title": "Johannesburg moves to disconnect Nigerian Consulate over R8.1 million municipal debt",
       "sources": [
-        "Channels TV",
         "Nairametrics",
         "Premium Times",
         "ThisDay"
       ],
-      "link": "https://nairametrics.com/2026/12/21/fccpc-threatens-penalties-for-delayed-concerts-after-asakes-late-show-appearance/",
-      "published": "2026-12-21T15:27:39+00:00",
-      "summary": "The Federal Competition and Consumer Protection Commission (FCCPC) has threatened penalties against concert organisers who fail to start performances at advertised times, following complaints about delayed shows such as Asake's late appearance. The action aims to protect consumer rights and enforce compliance with scheduled event timings.",
-      "why": "Protects consumers from exploitation and establishes accountability in the entertainment industry.",
+      "link": "https://nairametrics.com/2026/12/22/johannesburg-moves-to-disconnect-nigerian-consulate-over-r8-1-million-municipal-debt/",
+      "published": "2026-12-22T15:16:28+00:00",
+      "summary": "The City of Johannesburg has moved to disconnect municipal services to Nigeria's Consulate over an alleged R8.1 million debt for unpaid bills, with Mayor Herman Mashaba stating the city is removing infrastructure to prevent illegal reconnections. This follows a similar disconnection in September 2026 over R7 million in arrears.",
+      "why": "Reflects ongoing financial challenges at Nigerian diplomatic missions abroad and potential strain on Nigeria-South Africa relations.",
       "category": "National"
     },
     {
-      "title": "Monza coach fears Akinsanmiro injury blow",
+      "title": "UTM FLNG, NNPC Take FID on $2.5 Billion First Floating LNG Project",
       "sources": [
-        "Complete Sports",
-        "Punch"
+        "Nairametrics",
+        "ThisDay",
+        "Tribune"
       ],
-      "link": "https://punchng.com/monza-coach-fears-akinsanmiro-injury-blow/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-12-22T01:47:59+00:00",
-      "summary": "Monza coach Ivan Jurić expressed concern about losing Nigerian midfielder Ebenezer Akinsanmiro to injury after he was substituted in the 53rd minute of their 2-1 Serie A win over Venezia, where he had scored his first league goal. Akinsanmiro is awaiting medical assessment with Monza hoping he recovers after the festive break.",
-      "why": "Relevant to Nigerian football fans following Super Eagles players' careers in European leagues.",
-      "category": "Sports"
+      "link": "https://www.thisdaylive.com/2026/12/23/utm-flng-nnpc-take-fid-on-2-5-billion-first-floating-lng-project/",
+      "published": "2026-12-23T03:12:14+00:00",
+      "summary": "UTM FLNG Limited, in partnership with NNPC and Delta State Government, has reached Final Investment Decision on Nigeria's first indigenous Floating LNG project valued at $2.5 billion, with production capacity of 1.8 million tonnes per annum from the Yoho Field. Afreximbank is leading a consortium of 11 banks to finance the project.",
+      "why": "Major energy infrastructure investment that will boost Nigeria's LNG portfolio, export revenue and energy security.",
+      "category": "Business"
     },
     {
-      "title": "Sanwo-Olu Bags CIS Fellowship, Highlights Lagos’ Use of Capital Market for Infrastructure",
+      "title": "Cyberattacks hit 49 countries, 68 industries in December — Report",
+      "sources": [
+        "Punch"
+      ],
+      "link": "https://punchng.com/cyberattacks-hit-49-countries-68-industries-in-december-report/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-23T07:33:12+00:00",
+      "summary": "A global cyberattack database recorded 622 incidents across 49 countries and 68 industries in December 2026, affecting government institutions, healthcare, banks, and telecommunications companies. African incidents included attacks on a Kenyan bank and Libya's state telecommunications provider, which temporarily disrupted government websites.",
+      "why": "Cyberattacks on critical infrastructure and financial institutions pose direct risks to Nigerian businesses, banks, and government systems.",
+      "category": "Technology"
+    },
+    {
+      "title": "Hollywood Giant Clint Eastwood Dead At 96",
+      "sources": [
+        "Channels TV",
+        "Punch",
+        "Vanguard"
+      ],
+      "link": "https://www.channelstv.com/2026/12/23/hollywood-giant-clint-eastwood-dead-at-96/",
+      "published": "2026-12-23T05:57:36+00:00",
+      "summary": "American actor and director Clint Eastwood, a Hollywood legend known for iconic roles in westerns and crime films and directing award-winning movies like 'Unforgiven' and 'Million Dollar Baby,' died at age 96 at his California ranch. Eastwood's seven-decade career spanned over 100 films and earned him two Best Director Oscars.",
+      "why": "Death of a globally influential entertainment figure with cultural significance.",
+      "category": "Entertainment"
+    },
+    {
+      "title": "Tinubu To Present 2027 Budget To National Assembly December 29",
+      "sources": [
+        "Channels TV",
+        "Premium Times",
+        "Vanguard"
+      ],
+      "link": "https://www.channelstv.com/2026/12/22/tinubu-to-present-2027-budget-to-national-assembly-december-29/",
+      "published": "2026-12-22T21:05:26+00:00",
+      "summary": "President Tinubu is scheduled to present the 2027 Appropriation Bill to a joint session of the National Assembly on December 29, 2026 at 1pm in the House of Representatives chamber. The House will resume plenary at 10am the same day before the joint session.",
+      "why": "Important fiscal governance event outlining federal government spending plans for the coming year.",
+      "category": "Politics"
+    },
+    {
+      "title": "First Lady Commends Uba Sani For Sustaining Christmas Carol",
+      "sources": [
+        "Leadership",
+        "Premium Times"
+      ],
+      "link": "https://www.premiumtimesng.com/promoted/934293-first-lady-commends-uba-sani-for-sustaining-christmas-carol.html",
+      "published": "2026-12-22T22:59:13+00:00",
+      "summary": "First Lady Oluremi Tinubu commended Kaduna State Governor Uba Sani for sustaining Christmas carol traditions and praised his appointment of a Christian deputy, while distributing food items to Christian groups ahead of Christmas celebrations. She emphasized the importance of religious inclusion and peaceful coexistence in Nigeria.",
+      "why": "Highlights government's approach to religious harmony and social welfare during festive periods, relevant to national cohesion.",
+      "category": "National"
+    },
+    {
+      "title": "Nigerian stocks gain N231.83 billion as market cap reclaims N220 trillion",
+      "sources": [
+        "Nairametrics",
+        "Tribune"
+      ],
+      "link": "https://nairametrics.com/2026/12/22/nigerian-stocks-gain-n231-83-billion-as-market-cap-reclaims-n220-trillion/",
+      "published": "2026-12-22T18:54:01+00:00",
+      "summary": "The Nigerian stock market gained N231.83 billion on December 22, 2026, with market capitalization reclaiming N220 trillion as gains in hospitality, industrial goods and banking stocks drove the rally.",
+      "why": "Stock market performance is a key indicator of economic health and investor confidence in Nigeria's economy.",
+      "category": "Business"
+    },
+    {
+      "title": "Why local AI tools must earn the trust of newsrooms",
+      "sources": [
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/22/nigerian-newsrooms-need-reliable-ai-tools/",
+      "published": "2026-12-22T10:00:00+00:00",
+      "summary": "Researchers tested four Nigerian-developed AI tools for journalists (ChatJourno, Dubawa Chatbot, ChatVE, and MyAIFactChecker) with 15 trained journalists and found uneven performance, with some tools hampered by outdated information and system failures. The study concludes that newsrooms will adopt these tools only if they consistently improve journalistic quality and support local African languages.",
+      "why": "Local AI tools for media could improve Nigerian journalism quality and efficiency, but only if developers prioritize reliability and local language support.",
+      "category": "Technology"
+    },
+    {
+      "title": "NDC to Nigerians: Help is on the Way, Decries Hunger, Insecurity, Others at Xmas",
       "sources": [
         "ThisDay",
         "Vanguard"
       ],
-      "link": "https://www.thisdaylive.com/2026/12/22/sanwo-olu-bags-cis-fellowship-highlights-lagos-use-of-capital-market-for-infrastructure/",
-      "published": "2026-12-22T03:20:56+00:00",
-      "summary": "Lagos Governor Babajide Sanwo-Olu has been awarded Fellowship of the Chartered Institute of Stockbrokers (CIS) in recognition of his contributions to economic development and use of capital markets for infrastructure financing. Sanwo-Olu highlighted Lagos State's experience leveraging bond markets to fund critical projects.",
-      "why": "Recognises state-level financial management and capital market development in Lagos.",
-      "category": "Business"
+      "link": "https://www.thisdaylive.com/2026/12/23/ndc-to-nigerians-help-is-on-the-way-decries-hunger-insecurity-others-at-xmas/",
+      "published": "2026-12-23T03:12:58+00:00",
+      "summary": "The National Democratic Congress (NDC) campaign council released a Christmas message promising Nigerians that \"help is on the way\" and urging voters to use their ballots to address poverty, insecurity, and hardship. A Federal High Court in Kano barred NDC from presenting a governorship candidate for 2027 due to failure to submit membership registers to INEC within the required timeframe.",
+      "why": "Opposition party's campaign messaging and legal setback ahead of 2027 elections directly affect Nigeria's political landscape and electoral process.",
+      "category": "Politics"
     },
     {
-      "title": "12 controversies that put African tech under scrutiny in 2026",
+      "title": "Troops kill three suspected bandits in Kogi operation",
+      "sources": [
+        "Premium Times",
+        "Vanguard"
+      ],
+      "link": "https://www.premiumtimesng.com/news/top-news/934279-troops-kill-three-suspected-bandits-in-kogi-operation.html",
+      "published": "2026-12-22T20:36:45+00:00",
+      "summary": "Nigerian Army troops killed three suspected bandits during an offensive operation against a criminal camp in Kogi State linked to bandit leader Kachallah Babagida, recovering weapons and contraband materials. One soldier sustained minor injuries during the encounter.",
+      "why": "Ongoing security operations against armed criminal groups are critical to addressing Nigeria's persistent banditry and kidnapping crisis.",
+      "category": "National"
+    },
+    {
+      "title": "Nigeria’s fintechs are ignoring the fraudster inside their existing databases",
       "sources": [
         "TechCabal"
       ],
-      "link": "https://techcabal.com/2026/12/21/african-tech-controversies-2026/",
-      "published": "2026-12-21T16:01:49+00:00",
-      "summary": "A TechCabal article reviews 12 controversies affecting Africa's tech sector in 2026, including South Africa's AI policy withdrawal due to fabricated citations, Zambia's cancellation of Zedmobile's operating licences for regulatory failures, and a Kenyan payment firm's alleged failure to remit millions to a supermarket chain. The cases highlight accountability and governance gaps across the continent's tech ecosystem.",
-      "why": "While primarily focused on other African countries, the article reflects broader regulatory and trust issues affecting the tech sector that Nigerian companies and regulators should monitor.",
-      "category": "Technology"
-    },
-    {
-      "title": "Tinubu accuses Atiku of selling Nigeria’s public assets below value",
-      "sources": [
-        "BusinessDay",
-        "Punch"
-      ],
-      "link": "https://businessday.ng/politics/article/tinubu-accuses-atiku-of-selling-nigerias-public-assets-below-value/",
-      "published": "2026-12-22T06:47:12+00:00",
-      "summary": "President Tinubu accused former Vice-President Atiku Abubakar of selling Nigeria's public assets below market value during his tenure, making the allegations at an APC campaign rally in Abuja. Tinubu also criticised opposition parties for focusing on complaints rather than presenting alternative economic policies.",
-      "why": "Reflects ongoing political tensions and campaign rhetoric ahead of 2027 elections.",
-      "category": "Politics"
-    },
-    {
-      "title": "PenCom: 14,883 Police Retirees Get N2.8bn Enhanced Pensions",
-      "sources": [
-        "Nairametrics",
-        "ThisDay"
-      ],
-      "link": "https://www.thisdaylive.com/2026/12/22/pencom-14883-police-retirees-get-n2-8bn-enhanced-pensions/",
-      "published": "2026-12-22T03:19:18+00:00",
-      "summary": "The National Pension Commission has disbursed N2.8 billion in enhanced pensions to 14,883 retired police officers, nearly tripling their average monthly pension from N65,000 to N188,000 following President Tinubu's approval. The early December payment was facilitated by coordinated efforts between PenCom and Pension Fund Operators, with more payments expected as remaining eligible retirees complete verification.",
-      "why": "Significant welfare improvement for retired security personnel addresses a decade-long grievance and demonstrates government commitment to pension reform.",
-      "category": "National"
-    },
-    {
-      "title": "Man City appeal hearing ends, verdict expected in January",
-      "sources": [
-        "Punch"
-      ],
-      "link": "https://punchng.com/man-city-appeal-hearing-ends-verdict-expected-in-january/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-12-22T07:29:18+00:00",
-      "summary": "Manchester City's appeal against Premier League charges for alleged financial breaches concluded after a six-day hearing, with a verdict expected by end of January 2027. The club faces 115 charges related to financial rule violations and has denied all wrongdoing, claiming it has 'irrefutable evidence' of innocence.",
-      "why": "Outcome could reshape English football's competitive balance and set precedent for financial regulation enforcement.",
-      "category": "Sports"
-    },
-    {
-      "title": "Nigeria’s electricity generation recovers to nearly 5,000MW after grid disturbance – Minister",
-      "sources": [
-        "Nairametrics",
-        "ThisDay"
-      ],
-      "link": "https://nairametrics.com/2026/12/21/nigerias-electricity-generation-recovers-to-nearly-5000mw-after-grid-disturbance-minister/",
-      "published": "2026-12-21T20:01:27+00:00",
-      "summary": "Nigeria's electricity generation recovered to nearly 5,000MW following a grid disturbance caused by a tripped transmission line at the Benin Complex, with the Power Minister crediting coordinated interventions by NISO and generation companies. The government is working with stakeholders to sustain capacity ahead of the festive period while urging distribution companies to improve their offtake capacity.",
-      "why": "Reflects ongoing structural challenges in Nigeria's power sector affecting national electricity supply and economic productivity.",
-      "category": "Business"
-    },
-    {
-      "title": "I Dare You to Live TV Debate on Wealth, Financial Records, Obi Challenges Tinubu",
-      "sources": [
-        "Daily Trust",
-        "ThisDay"
-      ],
-      "link": "https://www.thisdaylive.com/2026/12/22/i-dare-you-to-live-tv-debate-on-wealth-financial-records-obi-challenges-tinubu/",
-      "published": "2026-12-22T03:15:35+00:00",
-      "summary": "Peter Obi's NDC campaign has challenged President Tinubu to a live televised debate on their personal finances and wealth sources, dismissing a Premium Times report on Obi's finances as politically motivated. The NDC demands Tinubu address nine major allegations including a $460,000 US forfeiture settlement and various business dealings.",
-      "why": "Reflects intensifying pre-election political tensions and raises questions about financial transparency of major presidential candidates.",
-      "category": "Politics"
-    },
-    {
-      "title": "Ndume Urges Tinubu To Rescue Victims Of Borno Abductions As Christmas Gift For Humanity",
-      "sources": [
-        "Channels TV",
-        "Vanguard"
-      ],
-      "link": "https://www.channelstv.com/2026/12/21/ndume-urges-tinubu-to-rescue-victims-of-borno-abductions-as-christmas-gift-for-humanity/",
-      "published": "2026-12-21T20:59:11+00:00",
-      "summary": "Senator Ali Ndume has appealed to President Tinubu and the Federal Government to intensify rescue efforts for students abducted from Mussa and Lassa communities in Borno State, who have been in captivity for over seven months. A new proof-of-life video showing the victims pleading for release has renewed hope among families, with Ndume urging the government to make their rescue a Christmas gift.",
-      "why": "Ongoing security crisis affecting schoolchildren in Nigeria's northeast; reflects persistent abduction challenges despite government security operations.",
-      "category": "National"
-    },
-    {
-      "title": "SEC vows tougher sanctions for capital market violators in 2027",
-      "sources": [
-        "Nairametrics",
-        "Vanguard"
-      ],
-      "link": "https://nairametrics.com/2026/12/21/sec-vows-tougher-sanctions-for-capital-market-violators-in-2027/",
-      "published": "2026-12-21T18:12:38+00:00",
-      "summary": "The Securities and Exchange Commission has announced plans to impose tougher sanctions against companies, capital market operators, and investment fraudsters that violate Nigerian capital market regulations starting in 2027.",
-      "why": "Signals regulatory enforcement changes affecting investors and market participants in Nigeria's capital markets.",
+      "link": "https://techcabal.com/2026/12/22/nigeria-fintech-fraud-risks/",
+      "published": "2026-12-22T12:46:21+00:00",
+      "summary": "Nigerian fintechs are failing to detect fraud within their existing customer databases, with the EFCC revealing that one individual operated 960 fraudulent accounts at a single bank, exposing systemic gaps in identity verification and portfolio monitoring. The article argues that while onboarding verification has improved, financial institutions neglect comprehensive analysis of legacy customer records.",
+      "why": "This reveals critical vulnerabilities in Nigeria's financial system that directly threaten depositors, investors, and the integrity of the fintech sector.",
       "category": "Business"
     }
   ]

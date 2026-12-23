@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-23",
+  "fx": {
+    "usd": 1398.160694,
+    "gbp": 1788.2860186942662,
+    "eur": 1496.3704814377204,
+    "updated": "Wed, 23 Dec 2026 00:02:31 +0000",
+    "fuel": {
+      "petrol": 1260.0,
+      "diesel": null,
+      "updated": "2026-12-11",
+      "source": "fueltracker.ng"
+    }
+  },
+  "items": [
+    {
+      "title": "2027: Oyo APC Launches 20,000-volunteer Campaign, Sets 2m Vote Target for Tinubu",
+      "sources": [
+        "Leadership",
+        "ThisDay",
+        "Tribune"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/23/2027-oyo-apc-launches-20000-volunteer-campaign-sets-2m-vote-target-for-tinubu/",
+      "published": "2026-12-23T03:01:24+00:00",
+      "summary": "Oyo State APC stakeholders are launching a 20,000-volunteer grassroots campaign targeting two million votes for President Tinubu's 2027 re-election bid, with door-to-door canvassing across all 33 local government areas. The campaign, tagged 'Oyo Parapo Leyin Tinubu,' will be officially launched in Ibadan.",
+      "why": "Signals major political mobilization efforts for the 2027 presidential election in a key southwestern state.",
+      "category": "Politics"
+    },
+    {
+      "title": "Johannesburg moves to disconnect Nigerian Consulate over R8.1 million municipal debt",
+      "sources": [
+        "Nairametrics",
+        "Premium Times",
+        "ThisDay"
+      ],
+      "link": "https://nairametrics.com/2026/12/22/johannesburg-moves-to-disconnect-nigerian-consulate-over-r8-1-million-municipal-debt/",
+      "published": "2026-12-22T15:16:28+00:00",
+      "summary": "The City of Johannesburg has moved to disconnect municipal services to Nigeria's Consulate over an alleged R8.1 million debt for unpaid bills, with Mayor Herman Mashaba stating the city is removing infrastructure to prevent illegal reconnections. This follows a similar disconnection in September 2026 over R7 million in arrears.",
+      "why": "Reflects ongoing financial challenges at Nigerian diplomatic missions abroad and potential strain on Nigeria-South Africa relations.",
+      "category": "National"
+    },
+    {
+      "title": "UTM FLNG, NNPC Take FID on $2.5 Billion First Floating LNG Project",
+      "sources": [
+        "Nairametrics",
+        "ThisDay",
+        "Tribune"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/23/utm-flng-nnpc-take-fid-on-2-5-billion-first-floating-lng-project/",
+      "published": "2026-12-23T03:12:14+00:00",
+      "summary": "UTM FLNG Limited, in partnership with NNPC and Delta State Government, has reached Final Investment Decision on Nigeria's first indigenous Floating LNG project valued at $2.5 billion, with production capacity of 1.8 million tonnes per annum from the Yoho Field. Afreximbank is leading a consortium of 11 banks to finance the project.",
+      "why": "Major energy infrastructure investment that will boost Nigeria's LNG portfolio, export revenue and energy security.",
+      "category": "Business"
+    },
+    {
+      "title": "Cyberattacks hit 49 countries, 68 industries in December — Report",
+      "sources": [
+        "Punch"
+      ],
+      "link": "https://punchng.com/cyberattacks-hit-49-countries-68-industries-in-december-report/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-23T07:33:12+00:00",
+      "summary": "A global cyberattack database recorded 622 incidents across 49 countries and 68 industries in December 2026, affecting government institutions, healthcare, banks, and telecommunications companies. African incidents included attacks on a Kenyan bank and Libya's state telecommunications provider, which temporarily disrupted government websites.",
+      "why": "Cyberattacks on critical infrastructure and financial institutions pose direct risks to Nigerian businesses, banks, and government systems.",
+      "category": "Technology"
+    },
+    {
+      "title": "Hollywood Giant Clint Eastwood Dead At 96",
+      "sources": [
+        "Channels TV",
+        "Punch",
+        "Vanguard"
+      ],
+      "link": "https://www.channelstv.com/2026/12/23/hollywood-giant-clint-eastwood-dead-at-96/",
+      "published": "2026-12-23T05:57:36+00:00",
+      "summary": "American actor and director Clint Eastwood, a Hollywood legend known for iconic roles in westerns and crime films and directing award-winning movies like 'Unforgiven' and 'Million Dollar Baby,' died at age 96 at his California ranch. Eastwood's seven-decade career spanned over 100 films and earned him two Best Director Oscars.",
+      "why": "Death of a globally influential entertainment figure with cultural significance.",
+      "category": "Entertainment"
+    },
+    {
+      "title": "Tinubu To Present 2027 Budget To National Assembly December 29",
+      "sources": [
+        "Channels TV",
+        "Premium Times",
+        "Vanguard"
+      ],
+      "link": "https://www.channelstv.com/2026/12/22/tinubu-to-present-2027-budget-to-national-assembly-december-29/",
+      "published": "2026-12-22T21:05:26+00:00",
+      "summary": "President Tinubu is scheduled to present the 2027 Appropriation Bill to a joint session of the National Assembly on December 29, 2026 at 1pm in the House of Representatives chamber. The House will resume plenary at 10am the same day before the joint session.",
+      "why": "Important fiscal governance event outlining federal government spending plans for the coming year.",
+      "category": "Politics"
+    },
+    {
+      "title": "First Lady Commends Uba Sani For Sustaining Christmas Carol",
+      "sources": [
+        "Leadership",
+        "Premium Times"
+      ],
+      "link": "https://www.premiumtimesng.com/promoted/934293-first-lady-commends-uba-sani-for-sustaining-christmas-carol.html",
+      "published": "2026-12-22T22:59:13+00:00",
+      "summary": "First Lady Oluremi Tinubu commended Kaduna State Governor Uba Sani for sustaining Christmas carol traditions and praised his appointment of a Christian deputy, while distributing food items to Christian groups ahead of Christmas celebrations. She emphasized the importance of religious inclusion and peaceful coexistence in Nigeria.",
+      "why": "Highlights government's approach to religious harmony and social welfare during festive periods, relevant to national cohesion.",
+      "category": "National"
+    },
+    {
+      "title": "Nigerian stocks gain N231.83 billion as market cap reclaims N220 trillion",
+      "sources": [
+        "Nairametrics",
+        "Tribune"
+      ],
+      "link": "https://nairametrics.com/2026/12/22/nigerian-stocks-gain-n231-83-billion-as-market-cap-reclaims-n220-trillion/",
+      "published": "2026-12-22T18:54:01+00:00",
+      "summary": "The Nigerian stock market gained N231.83 billion on December 22, 2026, with market capitalization reclaiming N220 trillion as gains in hospitality, industrial goods and banking stocks drove the rally.",
+      "why": "Stock market performance is a key indicator of economic health and investor confidence in Nigeria's economy.",
+      "category": "Business"
+    },
+    {
+      "title": "Why local AI tools must earn the trust of newsrooms",
+      "sources": [
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/22/nigerian-newsrooms-need-reliable-ai-tools/",
+      "published": "2026-12-22T10:00:00+00:00",
+      "summary": "Researchers tested four Nigerian-developed AI tools for journalists (ChatJourno, Dubawa Chatbot, ChatVE, and MyAIFactChecker) with 15 trained journalists and found uneven performance, with some tools hampered by outdated information and system failures. The study concludes that newsrooms will adopt these tools only if they consistently improve journalistic quality and support local African languages.",
+      "why": "Local AI tools for media could improve Nigerian journalism quality and efficiency, but only if developers prioritize reliability and local language support.",
+      "category": "Technology"
+    },
+    {
+      "title": "NDC to Nigerians: Help is on the Way, Decries Hunger, Insecurity, Others at Xmas",
+      "sources": [
+        "ThisDay",
+        "Vanguard"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/23/ndc-to-nigerians-help-is-on-the-way-decries-hunger-insecurity-others-at-xmas/",
+      "published": "2026-12-23T03:12:58+00:00",
+      "summary": "The National Democratic Congress (NDC) campaign council released a Christmas message promising Nigerians that \"help is on the way\" and urging voters to use their ballots to address poverty, insecurity, and hardship. A Federal High Court in Kano barred NDC from presenting a governorship candidate for 2027 due to failure to submit membership registers to INEC within the required timeframe.",
+      "why": "Opposition party's campaign messaging and legal setback ahead of 2027 elections directly affect Nigeria's political landscape and electoral process.",
+      "category": "Politics"
+    },
+    {
+      "title": "Troops kill three suspected bandits in Kogi operation",
+      "sources": [
+        "Premium Times",
+        "Vanguard"
+      ],
+      "link": "https://www.premiumtimesng.com/news/top-news/934279-troops-kill-three-suspected-bandits-in-kogi-operation.html",
+      "published": "2026-12-22T20:36:45+00:00",
+      "summary": "Nigerian Army troops killed three suspected bandits during an offensive operation against a criminal camp in Kogi State linked to bandit leader Kachallah Babagida, recovering weapons and contraband materials. One soldier sustained minor injuries during the encounter.",
+      "why": "Ongoing security operations against armed criminal groups are critical to addressing Nigeria's persistent banditry and kidnapping crisis.",
+      "category": "National"
+    },
+    {
+      "title": "Nigeria’s fintechs are ignoring the fraudster inside their existing databases",
+      "sources": [
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/22/nigeria-fintech-fraud-risks/",
+      "published": "2026-12-22T12:46:21+00:00",
+      "summary": "Nigerian fintechs are failing to detect fraud within their existing customer databases, with the EFCC revealing that one individual operated 960 fraudulent accounts at a single bank, exposing systemic gaps in identity verification and portfolio monitoring. The article argues that while onboarding verification has improved, financial institutions neglect comprehensive analysis of legacy customer records.",
+      "why": "This reveals critical vulnerabilities in Nigeria's financial system that directly threaten depositors, investors, and the integrity of the fintech sector.",
+      "category": "Business"
+    }
+  ]
+}
