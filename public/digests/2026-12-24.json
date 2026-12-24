@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-24",
+  "fx": {
+    "usd": 1398.91711,
+    "gbp": 1783.9871734051565,
+    "eur": 1493.777987305872,
+    "updated": "Thu, 24 Dec 2026 00:02:31 +0000",
+    "fuel": {
+      "petrol": 1260.0,
+      "diesel": null,
+      "updated": "2026-12-11",
+      "source": "fueltracker.ng"
+    }
+  },
+  "items": [
+    {
+      "title": "ADC Crisis: APC Campaign Council Blames Atiku, Mark For Party’s Predicament",
+      "sources": [
+        "Channels TV",
+        "Premium Times",
+        "Vanguard"
+      ],
+      "link": "https://www.channelstv.com/2026/12/23/adc-crisis-apc-campaign-council-blames-atiku-mark-for-partys-predicament/",
+      "published": "2026-12-23T22:07:03+00:00",
+      "summary": "The APC Presidential Campaign Council blamed former Vice-President Atiku Abubakar and former Senate President David Mark for the African Democratic Congress (ADC) leadership crisis, accusing them of joining the party without resolving internal disputes. The council denied Tinubu and the APC were involved in the legal setbacks facing the ADC ahead of the 2027 elections.",
+      "why": "Reflects ongoing political tensions between major opposition and ruling parties as 2027 elections approach.",
+      "category": "Politics"
+    },
+    {
+      "title": "Harvestfield Healthcare FZE Completes Delivery of 1.2m Insecticide-Treated Nets Across 31 States Under World Bank-Funded Impact Project",
+      "sources": [
+        "BusinessDay",
+        "ThisDay"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/24/harvestfield-healthcare-fze-completes-delivery-of-1-2m-insecticide-treated-nets-across-31-states-under-world-bank-funded-impact-project/",
+      "published": "2026-12-24T03:21:33+00:00",
+      "summary": "Harvestfield Healthcare FZE, a Nigerian-owned manufacturer, completed delivery of 1.2 million insecticide-treated mosquito nets across 31 states under a World Bank-funded malaria prevention programme. The achievement demonstrates local manufacturing capacity for large-scale health commodity supply.",
+      "why": "Local production of essential health commodities strengthens Nigeria's healthcare supply chain and supports malaria elimination efforts.",
+      "category": "National"
+    },
+    {
+      "title": "Tinubu confers national honours on Flamingos, approves immediate rewards",
+      "sources": [
+        "Complete Sports",
+        "Daily Trust",
+        "Punch"
+      ],
+      "link": "https://punchng.com/tinubu-confers-national-honours-on-flamingos-approves-immediate-rewards/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-24T02:00:59+00:00",
+      "summary": "President Tinubu conferred Member of the Order of the Niger (MON) national honours on all players of Nigeria's U-17 women's football team (Flamingos) following their FIFA World Cup victory, and approved immediate delivery of previously announced N100 million five-year savings bonds per player. The honours were an additional reward beyond the initial package announced for the team.",
+      "why": "Recognizes national achievement in youth sports and demonstrates government commitment to rewarding athletic excellence.",
+      "category": "Sports"
+    },
+    {
+      "title": "FirstBank extends CEO Olusegun Alebiosu’s tenure by three years",
+      "sources": [
+        "Nairametrics",
+        "Premium Times",
+        "Tribune"
+      ],
+      "link": "https://nairametrics.com/2026/12/23/firstbank-extends-ceo-olusegun-alebiosus-tenure-by-three-years/",
+      "published": "2026-12-23T15:22:19+00:00",
+      "summary": "FirstBank's Board of Directors has approved a three-year tenure extension for Managing Director and CEO Olusegun Alebiosu. The renewal decision reflects the bank's confidence in his leadership of Nigeria's oldest banking institution.",
+      "why": "Leadership continuity at a major financial institution affects banking sector stability and investor confidence.",
+      "category": "Business"
+    },
+    {
+      "title": "Telephone fraud: Truecaller blocks 48.9 billion spam calls in Nigeria in 2026",
+      "sources": [
+        "Nairametrics",
+        "Tribune",
+        "Vanguard"
+      ],
+      "link": "https://tribuneonlineng.com/truecaller-blocks-48-9-billion-spam-calls-in-nigeria/",
+      "published": "2026-12-24T03:50:00+00:00",
+      "summary": "Truecaller reported blocking 48.9 billion spam calls in Nigeria during 2026, with its detection technology improving from 65% to 74% blocking rate over the year. Nigerian users became more cautious about answering suspicious calls, with the answer rate dropping from 4.6% to 2.3%, while the platform displayed 630 million fraud warnings to users.",
+      "why": "Demonstrates scale of telephone fraud affecting Nigerian mobile users and effectiveness of technological solutions in combating it.",
+      "category": "Technology"
+    },
+    {
+      "title": "Whiz Kid, Rhema Others Storm Benikrukru for Christmas Carnival",
+      "sources": [
+        "ThisDay"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/24/whiz-kid-rhema-others-storm-benikrukru-for-christmas-carnival/",
+      "published": "2026-12-24T07:03:00+00:00",
+      "summary": "Music stars Wizkid and Rema are expected to perform at the Benikrukru Christmas Carnival in Delta State on December 25, an annual event organized by the Esther Matthew Tonlagha Foundation that has grown over 19 years to attract thousands of visitors. The free-admission carnival features entertainment, cultural performances, pageants, and community engagement activities.",
+      "why": "Entertainment event featuring major Nigerian artists; local cultural celebration with regional appeal.",
+      "category": "Entertainment"
+    },
+    {
+      "title": "Obi: CCB physically inspected my assets, including UK properties",
+      "sources": [
+        "Daily Trust",
+        "Nairametrics",
+        "Vanguard"
+      ],
+      "link": "https://dailytrust.com/obi-ccb-physically-inspected-my-assets-including-uk-properties/",
+      "published": "2026-12-23T15:33:35+00:00",
+      "summary": "Peter Obi, NDC presidential candidate, defended his asset declarations as Anambra governor, stating the Code of Conduct Bureau physically inspected his properties including UK assets and granted clearance after verification. He challenged critics to provide specific evidence of any alleged discrepancies in his declarations.",
+      "why": "Addresses transparency and accountability concerns regarding a major opposition presidential candidate's financial disclosures.",
+      "category": "Politics"
+    },
+    {
+      "title": "Okpebholo signs N971bn 2027 appropriation bill into law",
+      "sources": [
+        "Nairametrics",
+        "Premium Times"
+      ],
+      "link": "https://www.premiumtimesng.com/regional/south-south-regional/934468-okpebholo-signs-n971bn-2027-appropriation-bill-into-law.html",
+      "published": "2026-12-23T21:49:23+00:00",
+      "summary": "Edo State Governor Monday Okpebholo signed the N971 billion 2027 appropriation bill into law, allocating 64 percent to capital expenditure and 36 percent to recurrent spending. The budget represents a 3 percent increase from the revised 2026 budget and aims to consolidate the administration's development agenda.",
+      "why": "State budget allocations directly impact infrastructure development and public service delivery for Edo residents.",
+      "category": "National"
+    },
+    {
+      "title": "FRC Unveils Digital Platform for Financial Reporting, Corporate Governance",
+      "sources": [
+        "ThisDay",
+        "Vanguard"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/24/frc-unveils-digital-platform-for-financial-reporting-corporate-governance/",
+      "published": "2026-12-24T03:26:12+00:00",
+      "summary": "The Financial Reporting Council of Nigeria launched PROJECT OMNI, a digital regulatory platform enabling businesses to submit financial statements and corporate governance reports electronically to a single system. The platform aims to eliminate manual processes, improve regulatory efficiency, and end the practice of submitting separate reports to multiple agencies.",
+      "why": "This regulatory modernization reduces compliance burden on businesses and strengthens financial oversight across Nigeria's corporate sector.",
+      "category": "Business"
+    },
+    {
+      "title": "10 South African fintechs to watch in 2027",
+      "sources": [
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/",
+      "published": "2026-12-24T06:00:00+00:00",
+      "summary": "TechCabal profiles 10 South African fintech companies expected to shape the region's payments ecosystem in 2027, including Float (buy-now-pay-later) and Stitch (payments infrastructure), highlighting their growth and expansion strategies.",
+      "why": "South African fintech developments may influence regional payment systems and business models relevant to Nigerian tech entrepreneurs.",
+      "category": "Technology"
+    },
+    {
+      "title": "Tinubu Approves Appointment of Permanent Secretaries for Osun, Oyo, Akwa Ibom, Delta, North-central",
+      "sources": [
+        "Nairametrics",
+        "ThisDay"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/24/tinubu-approves-appointment-of-permanent-secretaries-for-osun-oyo-akwa-ibom-delta-north-central/",
+      "published": "2026-12-24T03:26:07+00:00",
+      "summary": "President Tinubu has approved the appointment of five new Permanent Secretaries in the Federal Civil Service, representing Osun, Oyo, Akwa Ibom, Delta states and the North-central zone. The appointments followed a competitive selection process aimed at strengthening administrative leadership.",
+      "why": "These senior civil service appointments affect government administrative capacity and policy implementation across multiple regions.",
+      "category": "Politics"
+    },
+    {
+      "title": "FG begins pension payments to Civil War veterans after over 40 years",
+      "sources": [
+        "Nairametrics",
+        "ThisDay"
+      ],
+      "link": "https://nairametrics.com/2026/12/23/fg-begins-pension-payments-to-civil-war-veterans-after-over-40-years/",
+      "published": "2026-12-23T18:30:41+00:00",
+      "summary": "The Federal Government has begun monthly pension payments to Nigerian Civil War veterans who were previously excluded from the military pension scheme, ending a wait exceeding 40 years following a presidential waiver.",
+      "why": "Addresses long-standing injustice for war veterans and represents significant government action on veteran welfare.",
+      "category": "National"
+    },
+    {
+      "title": "Otti Signs ₦1.2tn 2027 Budget, Approves ₦8bn For Outstanding Gratuities",
+      "sources": [
+        "Channels TV",
+        "Nairametrics"
+      ],
+      "link": "https://www.channelstv.com/2026/12/23/otti-signs-%e2%82%a61-2tn-2027-budget-approves-%e2%82%a68bn-for-outstanding-gratuities/",
+      "published": "2026-12-23T17:17:47+00:00",
+      "summary": "Abia State Governor Alex Otti signed the ₦1.2 trillion 2027 budget, allocating ₦8 billion for outstanding gratuities owed to retired civil servants from 2011-2015 and approving 13th-month salary payments to approximately 70,000 workers. The governor directed immediate settlement of these entitlements.",
+      "why": "Addresses wage arrears for public sector workers and demonstrates state commitment to clearing historical pension obligations.",
+      "category": "Business"
+    }
+  ]
+}

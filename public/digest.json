@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "fx": {
-    "usd": 1398.160694,
-    "gbp": 1788.2860186942662,
-    "eur": 1496.3704814377204,
-    "updated": "Wed, 23 Dec 2026 00:02:31 +0000",
+    "usd": 1398.91711,
+    "gbp": 1783.9871734051565,
+    "eur": 1493.777987305872,
+    "updated": "Thu, 24 Dec 2026 00:02:31 +0000",
     "fuel": {
       "petrol": 1260.0,
       "diesel": null,
@@ -14,149 +14,162 @@
   },
   "items": [
     {
-      "title": "2027: Oyo APC Launches 20,000-volunteer Campaign, Sets 2m Vote Target for Tinubu",
+      "title": "ADC Crisis: APC Campaign Council Blames Atiku, Mark For Party’s Predicament",
       "sources": [
-        "Leadership",
-        "ThisDay",
-        "Tribune"
+        "Channels TV",
+        "Premium Times",
+        "Vanguard"
       ],
-      "link": "https://www.thisdaylive.com/2026/12/23/2027-oyo-apc-launches-20000-volunteer-campaign-sets-2m-vote-target-for-tinubu/",
-      "published": "2026-12-23T03:01:24+00:00",
-      "summary": "Oyo State APC stakeholders are launching a 20,000-volunteer grassroots campaign targeting two million votes for President Tinubu's 2027 re-election bid, with door-to-door canvassing across all 33 local government areas. The campaign, tagged 'Oyo Parapo Leyin Tinubu,' will be officially launched in Ibadan.",
-      "why": "Signals major political mobilization efforts for the 2027 presidential election in a key southwestern state.",
+      "link": "https://www.channelstv.com/2026/12/23/adc-crisis-apc-campaign-council-blames-atiku-mark-for-partys-predicament/",
+      "published": "2026-12-23T22:07:03+00:00",
+      "summary": "The APC Presidential Campaign Council blamed former Vice-President Atiku Abubakar and former Senate President David Mark for the African Democratic Congress (ADC) leadership crisis, accusing them of joining the party without resolving internal disputes. The council denied Tinubu and the APC were involved in the legal setbacks facing the ADC ahead of the 2027 elections.",
+      "why": "Reflects ongoing political tensions between major opposition and ruling parties as 2027 elections approach.",
       "category": "Politics"
     },
     {
-      "title": "Johannesburg moves to disconnect Nigerian Consulate over R8.1 million municipal debt",
+      "title": "Harvestfield Healthcare FZE Completes Delivery of 1.2m Insecticide-Treated Nets Across 31 States Under World Bank-Funded Impact Project",
       "sources": [
-        "Nairametrics",
-        "Premium Times",
+        "BusinessDay",
         "ThisDay"
       ],
-      "link": "https://nairametrics.com/2026/12/22/johannesburg-moves-to-disconnect-nigerian-consulate-over-r8-1-million-municipal-debt/",
-      "published": "2026-12-22T15:16:28+00:00",
-      "summary": "The City of Johannesburg has moved to disconnect municipal services to Nigeria's Consulate over an alleged R8.1 million debt for unpaid bills, with Mayor Herman Mashaba stating the city is removing infrastructure to prevent illegal reconnections. This follows a similar disconnection in September 2026 over R7 million in arrears.",
-      "why": "Reflects ongoing financial challenges at Nigerian diplomatic missions abroad and potential strain on Nigeria-South Africa relations.",
+      "link": "https://www.thisdaylive.com/2026/12/24/harvestfield-healthcare-fze-completes-delivery-of-1-2m-insecticide-treated-nets-across-31-states-under-world-bank-funded-impact-project/",
+      "published": "2026-12-24T03:21:33+00:00",
+      "summary": "Harvestfield Healthcare FZE, a Nigerian-owned manufacturer, completed delivery of 1.2 million insecticide-treated mosquito nets across 31 states under a World Bank-funded malaria prevention programme. The achievement demonstrates local manufacturing capacity for large-scale health commodity supply.",
+      "why": "Local production of essential health commodities strengthens Nigeria's healthcare supply chain and supports malaria elimination efforts.",
       "category": "National"
     },
     {
-      "title": "UTM FLNG, NNPC Take FID on $2.5 Billion First Floating LNG Project",
+      "title": "Tinubu confers national honours on Flamingos, approves immediate rewards",
+      "sources": [
+        "Complete Sports",
+        "Daily Trust",
+        "Punch"
+      ],
+      "link": "https://punchng.com/tinubu-confers-national-honours-on-flamingos-approves-immediate-rewards/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-24T02:00:59+00:00",
+      "summary": "President Tinubu conferred Member of the Order of the Niger (MON) national honours on all players of Nigeria's U-17 women's football team (Flamingos) following their FIFA World Cup victory, and approved immediate delivery of previously announced N100 million five-year savings bonds per player. The honours were an additional reward beyond the initial package announced for the team.",
+      "why": "Recognizes national achievement in youth sports and demonstrates government commitment to rewarding athletic excellence.",
+      "category": "Sports"
+    },
+    {
+      "title": "FirstBank extends CEO Olusegun Alebiosu’s tenure by three years",
       "sources": [
         "Nairametrics",
-        "ThisDay",
+        "Premium Times",
         "Tribune"
       ],
-      "link": "https://www.thisdaylive.com/2026/12/23/utm-flng-nnpc-take-fid-on-2-5-billion-first-floating-lng-project/",
-      "published": "2026-12-23T03:12:14+00:00",
-      "summary": "UTM FLNG Limited, in partnership with NNPC and Delta State Government, has reached Final Investment Decision on Nigeria's first indigenous Floating LNG project valued at $2.5 billion, with production capacity of 1.8 million tonnes per annum from the Yoho Field. Afreximbank is leading a consortium of 11 banks to finance the project.",
-      "why": "Major energy infrastructure investment that will boost Nigeria's LNG portfolio, export revenue and energy security.",
+      "link": "https://nairametrics.com/2026/12/23/firstbank-extends-ceo-olusegun-alebiosus-tenure-by-three-years/",
+      "published": "2026-12-23T15:22:19+00:00",
+      "summary": "FirstBank's Board of Directors has approved a three-year tenure extension for Managing Director and CEO Olusegun Alebiosu. The renewal decision reflects the bank's confidence in his leadership of Nigeria's oldest banking institution.",
+      "why": "Leadership continuity at a major financial institution affects banking sector stability and investor confidence.",
       "category": "Business"
     },
     {
-      "title": "Cyberattacks hit 49 countries, 68 industries in December — Report",
+      "title": "Telephone fraud: Truecaller blocks 48.9 billion spam calls in Nigeria in 2026",
       "sources": [
-        "Punch"
+        "Nairametrics",
+        "Tribune",
+        "Vanguard"
       ],
-      "link": "https://punchng.com/cyberattacks-hit-49-countries-68-industries-in-december-report/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-12-23T07:33:12+00:00",
-      "summary": "A global cyberattack database recorded 622 incidents across 49 countries and 68 industries in December 2026, affecting government institutions, healthcare, banks, and telecommunications companies. African incidents included attacks on a Kenyan bank and Libya's state telecommunications provider, which temporarily disrupted government websites.",
-      "why": "Cyberattacks on critical infrastructure and financial institutions pose direct risks to Nigerian businesses, banks, and government systems.",
+      "link": "https://tribuneonlineng.com/truecaller-blocks-48-9-billion-spam-calls-in-nigeria/",
+      "published": "2026-12-24T03:50:00+00:00",
+      "summary": "Truecaller reported blocking 48.9 billion spam calls in Nigeria during 2026, with its detection technology improving from 65% to 74% blocking rate over the year. Nigerian users became more cautious about answering suspicious calls, with the answer rate dropping from 4.6% to 2.3%, while the platform displayed 630 million fraud warnings to users.",
+      "why": "Demonstrates scale of telephone fraud affecting Nigerian mobile users and effectiveness of technological solutions in combating it.",
       "category": "Technology"
     },
     {
-      "title": "Hollywood Giant Clint Eastwood Dead At 96",
+      "title": "Whiz Kid, Rhema Others Storm Benikrukru for Christmas Carnival",
       "sources": [
-        "Channels TV",
-        "Punch",
-        "Vanguard"
+        "ThisDay"
       ],
-      "link": "https://www.channelstv.com/2026/12/23/hollywood-giant-clint-eastwood-dead-at-96/",
-      "published": "2026-12-23T05:57:36+00:00",
-      "summary": "American actor and director Clint Eastwood, a Hollywood legend known for iconic roles in westerns and crime films and directing award-winning movies like 'Unforgiven' and 'Million Dollar Baby,' died at age 96 at his California ranch. Eastwood's seven-decade career spanned over 100 films and earned him two Best Director Oscars.",
-      "why": "Death of a globally influential entertainment figure with cultural significance.",
+      "link": "https://www.thisdaylive.com/2026/12/24/whiz-kid-rhema-others-storm-benikrukru-for-christmas-carnival/",
+      "published": "2026-12-24T07:03:00+00:00",
+      "summary": "Music stars Wizkid and Rema are expected to perform at the Benikrukru Christmas Carnival in Delta State on December 25, an annual event organized by the Esther Matthew Tonlagha Foundation that has grown over 19 years to attract thousands of visitors. The free-admission carnival features entertainment, cultural performances, pageants, and community engagement activities.",
+      "why": "Entertainment event featuring major Nigerian artists; local cultural celebration with regional appeal.",
       "category": "Entertainment"
     },
     {
-      "title": "Tinubu To Present 2027 Budget To National Assembly December 29",
+      "title": "Obi: CCB physically inspected my assets, including UK properties",
       "sources": [
-        "Channels TV",
-        "Premium Times",
+        "Daily Trust",
+        "Nairametrics",
         "Vanguard"
       ],
-      "link": "https://www.channelstv.com/2026/12/22/tinubu-to-present-2027-budget-to-national-assembly-december-29/",
-      "published": "2026-12-22T21:05:26+00:00",
-      "summary": "President Tinubu is scheduled to present the 2027 Appropriation Bill to a joint session of the National Assembly on December 29, 2026 at 1pm in the House of Representatives chamber. The House will resume plenary at 10am the same day before the joint session.",
-      "why": "Important fiscal governance event outlining federal government spending plans for the coming year.",
+      "link": "https://dailytrust.com/obi-ccb-physically-inspected-my-assets-including-uk-properties/",
+      "published": "2026-12-23T15:33:35+00:00",
+      "summary": "Peter Obi, NDC presidential candidate, defended his asset declarations as Anambra governor, stating the Code of Conduct Bureau physically inspected his properties including UK assets and granted clearance after verification. He challenged critics to provide specific evidence of any alleged discrepancies in his declarations.",
+      "why": "Addresses transparency and accountability concerns regarding a major opposition presidential candidate's financial disclosures.",
       "category": "Politics"
     },
     {
-      "title": "First Lady Commends Uba Sani For Sustaining Christmas Carol",
+      "title": "Okpebholo signs N971bn 2027 appropriation bill into law",
       "sources": [
-        "Leadership",
+        "Nairametrics",
         "Premium Times"
       ],
-      "link": "https://www.premiumtimesng.com/promoted/934293-first-lady-commends-uba-sani-for-sustaining-christmas-carol.html",
-      "published": "2026-12-22T22:59:13+00:00",
-      "summary": "First Lady Oluremi Tinubu commended Kaduna State Governor Uba Sani for sustaining Christmas carol traditions and praised his appointment of a Christian deputy, while distributing food items to Christian groups ahead of Christmas celebrations. She emphasized the importance of religious inclusion and peaceful coexistence in Nigeria.",
-      "why": "Highlights government's approach to religious harmony and social welfare during festive periods, relevant to national cohesion.",
+      "link": "https://www.premiumtimesng.com/regional/south-south-regional/934468-okpebholo-signs-n971bn-2027-appropriation-bill-into-law.html",
+      "published": "2026-12-23T21:49:23+00:00",
+      "summary": "Edo State Governor Monday Okpebholo signed the N971 billion 2027 appropriation bill into law, allocating 64 percent to capital expenditure and 36 percent to recurrent spending. The budget represents a 3 percent increase from the revised 2026 budget and aims to consolidate the administration's development agenda.",
+      "why": "State budget allocations directly impact infrastructure development and public service delivery for Edo residents.",
       "category": "National"
     },
     {
-      "title": "Nigerian stocks gain N231.83 billion as market cap reclaims N220 trillion",
-      "sources": [
-        "Nairametrics",
-        "Tribune"
-      ],
-      "link": "https://nairametrics.com/2026/12/22/nigerian-stocks-gain-n231-83-billion-as-market-cap-reclaims-n220-trillion/",
-      "published": "2026-12-22T18:54:01+00:00",
-      "summary": "The Nigerian stock market gained N231.83 billion on December 22, 2026, with market capitalization reclaiming N220 trillion as gains in hospitality, industrial goods and banking stocks drove the rally.",
-      "why": "Stock market performance is a key indicator of economic health and investor confidence in Nigeria's economy.",
-      "category": "Business"
-    },
-    {
-      "title": "Why local AI tools must earn the trust of newsrooms",
-      "sources": [
-        "TechCabal"
-      ],
-      "link": "https://techcabal.com/2026/12/22/nigerian-newsrooms-need-reliable-ai-tools/",
-      "published": "2026-12-22T10:00:00+00:00",
-      "summary": "Researchers tested four Nigerian-developed AI tools for journalists (ChatJourno, Dubawa Chatbot, ChatVE, and MyAIFactChecker) with 15 trained journalists and found uneven performance, with some tools hampered by outdated information and system failures. The study concludes that newsrooms will adopt these tools only if they consistently improve journalistic quality and support local African languages.",
-      "why": "Local AI tools for media could improve Nigerian journalism quality and efficiency, but only if developers prioritize reliability and local language support.",
-      "category": "Technology"
-    },
-    {
-      "title": "NDC to Nigerians: Help is on the Way, Decries Hunger, Insecurity, Others at Xmas",
+      "title": "FRC Unveils Digital Platform for Financial Reporting, Corporate Governance",
       "sources": [
         "ThisDay",
         "Vanguard"
       ],
-      "link": "https://www.thisdaylive.com/2026/12/23/ndc-to-nigerians-help-is-on-the-way-decries-hunger-insecurity-others-at-xmas/",
-      "published": "2026-12-23T03:12:58+00:00",
-      "summary": "The National Democratic Congress (NDC) campaign council released a Christmas message promising Nigerians that \"help is on the way\" and urging voters to use their ballots to address poverty, insecurity, and hardship. A Federal High Court in Kano barred NDC from presenting a governorship candidate for 2027 due to failure to submit membership registers to INEC within the required timeframe.",
-      "why": "Opposition party's campaign messaging and legal setback ahead of 2027 elections directly affect Nigeria's political landscape and electoral process.",
-      "category": "Politics"
+      "link": "https://www.thisdaylive.com/2026/12/24/frc-unveils-digital-platform-for-financial-reporting-corporate-governance/",
+      "published": "2026-12-24T03:26:12+00:00",
+      "summary": "The Financial Reporting Council of Nigeria launched PROJECT OMNI, a digital regulatory platform enabling businesses to submit financial statements and corporate governance reports electronically to a single system. The platform aims to eliminate manual processes, improve regulatory efficiency, and end the practice of submitting separate reports to multiple agencies.",
+      "why": "This regulatory modernization reduces compliance burden on businesses and strengthens financial oversight across Nigeria's corporate sector.",
+      "category": "Business"
     },
     {
-      "title": "Troops kill three suspected bandits in Kogi operation",
-      "sources": [
-        "Premium Times",
-        "Vanguard"
-      ],
-      "link": "https://www.premiumtimesng.com/news/top-news/934279-troops-kill-three-suspected-bandits-in-kogi-operation.html",
-      "published": "2026-12-22T20:36:45+00:00",
-      "summary": "Nigerian Army troops killed three suspected bandits during an offensive operation against a criminal camp in Kogi State linked to bandit leader Kachallah Babagida, recovering weapons and contraband materials. One soldier sustained minor injuries during the encounter.",
-      "why": "Ongoing security operations against armed criminal groups are critical to addressing Nigeria's persistent banditry and kidnapping crisis.",
-      "category": "National"
-    },
-    {
-      "title": "Nigeria’s fintechs are ignoring the fraudster inside their existing databases",
+      "title": "10 South African fintechs to watch in 2027",
       "sources": [
         "TechCabal"
       ],
-      "link": "https://techcabal.com/2026/12/22/nigeria-fintech-fraud-risks/",
-      "published": "2026-12-22T12:46:21+00:00",
-      "summary": "Nigerian fintechs are failing to detect fraud within their existing customer databases, with the EFCC revealing that one individual operated 960 fraudulent accounts at a single bank, exposing systemic gaps in identity verification and portfolio monitoring. The article argues that while onboarding verification has improved, financial institutions neglect comprehensive analysis of legacy customer records.",
-      "why": "This reveals critical vulnerabilities in Nigeria's financial system that directly threaten depositors, investors, and the integrity of the fintech sector.",
+      "link": "https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/",
+      "published": "2026-12-24T06:00:00+00:00",
+      "summary": "TechCabal profiles 10 South African fintech companies expected to shape the region's payments ecosystem in 2027, including Float (buy-now-pay-later) and Stitch (payments infrastructure), highlighting their growth and expansion strategies.",
+      "why": "South African fintech developments may influence regional payment systems and business models relevant to Nigerian tech entrepreneurs.",
+      "category": "Technology"
+    },
+    {
+      "title": "Tinubu Approves Appointment of Permanent Secretaries for Osun, Oyo, Akwa Ibom, Delta, North-central",
+      "sources": [
+        "Nairametrics",
+        "ThisDay"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/24/tinubu-approves-appointment-of-permanent-secretaries-for-osun-oyo-akwa-ibom-delta-north-central/",
+      "published": "2026-12-24T03:26:07+00:00",
+      "summary": "President Tinubu has approved the appointment of five new Permanent Secretaries in the Federal Civil Service, representing Osun, Oyo, Akwa Ibom, Delta states and the North-central zone. The appointments followed a competitive selection process aimed at strengthening administrative leadership.",
+      "why": "These senior civil service appointments affect government administrative capacity and policy implementation across multiple regions.",
+      "category": "Politics"
+    },
+    {
+      "title": "FG begins pension payments to Civil War veterans after over 40 years",
+      "sources": [
+        "Nairametrics",
+        "ThisDay"
+      ],
+      "link": "https://nairametrics.com/2026/12/23/fg-begins-pension-payments-to-civil-war-veterans-after-over-40-years/",
+      "published": "2026-12-23T18:30:41+00:00",
+      "summary": "The Federal Government has begun monthly pension payments to Nigerian Civil War veterans who were previously excluded from the military pension scheme, ending a wait exceeding 40 years following a presidential waiver.",
+      "why": "Addresses long-standing injustice for war veterans and represents significant government action on veteran welfare.",
+      "category": "National"
+    },
+    {
+      "title": "Otti Signs ₦1.2tn 2027 Budget, Approves ₦8bn For Outstanding Gratuities",
+      "sources": [
+        "Channels TV",
+        "Nairametrics"
+      ],
+      "link": "https://www.channelstv.com/2026/12/23/otti-signs-%e2%82%a61-2tn-2027-budget-approves-%e2%82%a68bn-for-outstanding-gratuities/",
+      "published": "2026-12-23T17:17:47+00:00",
+      "summary": "Abia State Governor Alex Otti signed the ₦1.2 trillion 2027 budget, allocating ₦8 billion for outstanding gratuities owed to retired civil servants from 2011-2015 and approving 13th-month salary payments to approximately 70,000 workers. The governor directed immediate settlement of these entitlements.",
+      "why": "Addresses wage arrears for public sector workers and demonstrates state commitment to clearing historical pension obligations.",
       "category": "Business"
     }
   ]
