@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "fx": {
-    "usd": 1398.91711,
-    "gbp": 1783.9871734051565,
-    "eur": 1493.777987305872,
-    "updated": "Thu, 24 Dec 2026 00:02:31 +0000",
+    "usd": 1395.704649,
+    "gbp": 1784.0265781622684,
+    "eur": 1493.8954062628443,
+    "updated": "Fri, 25 Dec 2026 00:02:31 +0000",
     "fuel": {
       "petrol": 1260.0,
       "diesel": null,
@@ -14,162 +14,110 @@
   },
   "items": [
     {
-      "title": "ADC Crisis: APC Campaign Council Blames Atiku, Mark For Party’s Predicament",
+      "title": "Christmas: Nigeria will rise again, Obi tells citizens, urges peaceful 2027 elections",
       "sources": [
-        "Channels TV",
-        "Premium Times",
+        "Punch",
         "Vanguard"
       ],
-      "link": "https://www.channelstv.com/2026/12/23/adc-crisis-apc-campaign-council-blames-atiku-mark-for-partys-predicament/",
-      "published": "2026-12-23T22:07:03+00:00",
-      "summary": "The APC Presidential Campaign Council blamed former Vice-President Atiku Abubakar and former Senate President David Mark for the African Democratic Congress (ADC) leadership crisis, accusing them of joining the party without resolving internal disputes. The council denied Tinubu and the APC were involved in the legal setbacks facing the ADC ahead of the 2027 elections.",
-      "why": "Reflects ongoing political tensions between major opposition and ruling parties as 2027 elections approach.",
+      "link": "https://www.vanguardngr.com/2026/12/christmas-nigeria-will-rise-again-obi-tells-citizens-urges-peaceful-2027-elections/",
+      "published": "2026-12-25T06:56:10+00:00",
+      "summary": "NDC presidential candidate Peter Obi issued a Christmas message urging Nigerians to maintain hope despite economic and security challenges, and called for peaceful 2027 elections free from vote-buying, violence, and ethnic or religious division. He emphasised electing leaders based on character, competence and compassion rather than partisan interests.",
+      "why": "As a leading opposition figure's statement on the upcoming 2027 elections, this reflects ongoing political discourse about electoral integrity and national unity.",
       "category": "Politics"
     },
     {
-      "title": "Harvestfield Healthcare FZE Completes Delivery of 1.2m Insecticide-Treated Nets Across 31 States Under World Bank-Funded Impact Project",
+      "title": "EFCC warns Nigerians against naira abuse, money laundering during festive season and elections",
       "sources": [
-        "BusinessDay",
-        "ThisDay"
-      ],
-      "link": "https://www.thisdaylive.com/2026/12/24/harvestfield-healthcare-fze-completes-delivery-of-1-2m-insecticide-treated-nets-across-31-states-under-world-bank-funded-impact-project/",
-      "published": "2026-12-24T03:21:33+00:00",
-      "summary": "Harvestfield Healthcare FZE, a Nigerian-owned manufacturer, completed delivery of 1.2 million insecticide-treated mosquito nets across 31 states under a World Bank-funded malaria prevention programme. The achievement demonstrates local manufacturing capacity for large-scale health commodity supply.",
-      "why": "Local production of essential health commodities strengthens Nigeria's healthcare supply chain and supports malaria elimination efforts.",
-      "category": "National"
-    },
-    {
-      "title": "Tinubu confers national honours on Flamingos, approves immediate rewards",
-      "sources": [
-        "Complete Sports",
-        "Daily Trust",
+        "Nairametrics",
         "Punch"
       ],
-      "link": "https://punchng.com/tinubu-confers-national-honours-on-flamingos-approves-immediate-rewards/?utm_source=rss.punchng.com&utm_medium=web",
-      "published": "2026-12-24T02:00:59+00:00",
-      "summary": "President Tinubu conferred Member of the Order of the Niger (MON) national honours on all players of Nigeria's U-17 women's football team (Flamingos) following their FIFA World Cup victory, and approved immediate delivery of previously announced N100 million five-year savings bonds per player. The honours were an additional reward beyond the initial package announced for the team.",
-      "why": "Recognizes national achievement in youth sports and demonstrates government commitment to rewarding athletic excellence.",
-      "category": "Sports"
+      "link": "https://nairametrics.com/2026/12/24/efcc-warns-nigerians-against-naira-abuse-money-laundering-during-festive-season-and-elections/",
+      "published": "2026-12-24T17:42:49+00:00",
+      "summary": "The Economic and Financial Crimes Commission (EFCC) has warned Nigerians against naira abuse, currency counterfeiting, and money laundering during the festive season and 2027 general elections, citing the Central Bank of Nigeria Act 2007 which prescribes penalties of at least six months imprisonment and N50,000 fines. The EFCC established a task force in 2024 to enforce laws against currency mutilation and dollarization.",
+      "why": "Important regulatory warning affecting all Nigerians on legal obligations regarding currency handling during a sensitive electoral period.",
+      "category": "National"
     },
     {
-      "title": "FirstBank extends CEO Olusegun Alebiosu’s tenure by three years",
-      "sources": [
-        "Nairametrics",
-        "Premium Times",
-        "Tribune"
-      ],
-      "link": "https://nairametrics.com/2026/12/23/firstbank-extends-ceo-olusegun-alebiosus-tenure-by-three-years/",
-      "published": "2026-12-23T15:22:19+00:00",
-      "summary": "FirstBank's Board of Directors has approved a three-year tenure extension for Managing Director and CEO Olusegun Alebiosu. The renewal decision reflects the bank's confidence in his leadership of Nigeria's oldest banking institution.",
-      "why": "Leadership continuity at a major financial institution affects banking sector stability and investor confidence.",
-      "category": "Business"
-    },
-    {
-      "title": "Telephone fraud: Truecaller blocks 48.9 billion spam calls in Nigeria in 2026",
-      "sources": [
-        "Nairametrics",
-        "Tribune",
-        "Vanguard"
-      ],
-      "link": "https://tribuneonlineng.com/truecaller-blocks-48-9-billion-spam-calls-in-nigeria/",
-      "published": "2026-12-24T03:50:00+00:00",
-      "summary": "Truecaller reported blocking 48.9 billion spam calls in Nigeria during 2026, with its detection technology improving from 65% to 74% blocking rate over the year. Nigerian users became more cautious about answering suspicious calls, with the answer rate dropping from 4.6% to 2.3%, while the platform displayed 630 million fraud warnings to users.",
-      "why": "Demonstrates scale of telephone fraud affecting Nigerian mobile users and effectiveness of technological solutions in combating it.",
-      "category": "Technology"
-    },
-    {
-      "title": "Whiz Kid, Rhema Others Storm Benikrukru for Christmas Carnival",
-      "sources": [
-        "ThisDay"
-      ],
-      "link": "https://www.thisdaylive.com/2026/12/24/whiz-kid-rhema-others-storm-benikrukru-for-christmas-carnival/",
-      "published": "2026-12-24T07:03:00+00:00",
-      "summary": "Music stars Wizkid and Rema are expected to perform at the Benikrukru Christmas Carnival in Delta State on December 25, an annual event organized by the Esther Matthew Tonlagha Foundation that has grown over 19 years to attract thousands of visitors. The free-admission carnival features entertainment, cultural performances, pageants, and community engagement activities.",
-      "why": "Entertainment event featuring major Nigerian artists; local cultural celebration with regional appeal.",
-      "category": "Entertainment"
-    },
-    {
-      "title": "Obi: CCB physically inspected my assets, including UK properties",
+      "title": "Nigerian equities gain N6.88 trillion in Christmas Eve rally",
       "sources": [
         "Daily Trust",
         "Nairametrics",
         "Vanguard"
       ],
-      "link": "https://dailytrust.com/obi-ccb-physically-inspected-my-assets-including-uk-properties/",
-      "published": "2026-12-23T15:33:35+00:00",
-      "summary": "Peter Obi, NDC presidential candidate, defended his asset declarations as Anambra governor, stating the Code of Conduct Bureau physically inspected his properties including UK assets and granted clearance after verification. He challenged critics to provide specific evidence of any alleged discrepancies in his declarations.",
-      "why": "Addresses transparency and accountability concerns regarding a major opposition presidential candidate's financial disclosures.",
-      "category": "Politics"
-    },
-    {
-      "title": "Okpebholo signs N971bn 2027 appropriation bill into law",
-      "sources": [
-        "Nairametrics",
-        "Premium Times"
-      ],
-      "link": "https://www.premiumtimesng.com/regional/south-south-regional/934468-okpebholo-signs-n971bn-2027-appropriation-bill-into-law.html",
-      "published": "2026-12-23T21:49:23+00:00",
-      "summary": "Edo State Governor Monday Okpebholo signed the N971 billion 2027 appropriation bill into law, allocating 64 percent to capital expenditure and 36 percent to recurrent spending. The budget represents a 3 percent increase from the revised 2026 budget and aims to consolidate the administration's development agenda.",
-      "why": "State budget allocations directly impact infrastructure development and public service delivery for Edo residents.",
-      "category": "National"
-    },
-    {
-      "title": "FRC Unveils Digital Platform for Financial Reporting, Corporate Governance",
-      "sources": [
-        "ThisDay",
-        "Vanguard"
-      ],
-      "link": "https://www.thisdaylive.com/2026/12/24/frc-unveils-digital-platform-for-financial-reporting-corporate-governance/",
-      "published": "2026-12-24T03:26:12+00:00",
-      "summary": "The Financial Reporting Council of Nigeria launched PROJECT OMNI, a digital regulatory platform enabling businesses to submit financial statements and corporate governance reports electronically to a single system. The platform aims to eliminate manual processes, improve regulatory efficiency, and end the practice of submitting separate reports to multiple agencies.",
-      "why": "This regulatory modernization reduces compliance burden on businesses and strengthens financial oversight across Nigeria's corporate sector.",
+      "link": "https://nairametrics.com/2026/12/24/nigerian-equities-gain-n6-88-trillion-in-christmas-eve-rally/",
+      "published": "2026-12-24T18:41:19+00:00",
+      "summary": "The Nigerian Exchange recorded a strong Christmas Eve rally, with market capitalisation gaining N6.88 trillion as renewed investor interest pushed the year-to-date return above 50%. The rally reflects growing confidence in Nigerian equities heading into the new year.",
+      "why": "Stock market performance directly affects investor wealth, pension funds, and economic sentiment for millions of Nigerians.",
       "category": "Business"
     },
     {
-      "title": "10 South African fintechs to watch in 2027",
+      "title": "As the judiciary votes out the people, By Jibrin Ibrahim",
+      "sources": [
+        "Daily Trust",
+        "Premium Times"
+      ],
+      "link": "https://www.premiumtimesng.com/opinion/934648-as-the-judiciary-votes-out-the-people-by-jibrin-ibrahim.html",
+      "published": "2026-12-25T04:33:26+00:00",
+      "summary": "An opinion piece by Jibrin Ibrahim critiques judicial decisions that eliminated opposition candidates before elections, arguing they represent partisan judicial action backing executive power and denying citizens their right to decide electoral outcomes.",
+      "why": "This commentary addresses concerns about judicial independence and the integrity of Nigeria's electoral process.",
+      "category": "Politics"
+    },
+    {
+      "title": "Jubilation As Bauchi Govt Approves N646.9m Christmas Gifts For Christians",
+      "sources": [
+        "Leadership"
+      ],
+      "link": "https://leadership.ng/jubilation-as-bauchi-govt-approves-n646-9m-christmas-gifts-for-christians/",
+      "published": "2026-12-25T07:22:31+00:00",
+      "summary": "Bauchi State government approved N646.9 million for Christmas gifts to Christians, including 186 bulls, 232 rams, rice and groundnut oil distributed through the Christian Association of Nigeria and other groups. The state also approved early December salary payments for civil servants to enable festive preparation.",
+      "why": "Demonstrates state government's religious inclusion policy and resource allocation for community welfare.",
+      "category": "National"
+    },
+    {
+      "title": "NNPC, Indorama Sign $1.65bn Deal For Methanol Plant In Rivers",
+      "sources": [
+        "Channels TV",
+        "Daily Trust",
+        "ThisDay"
+      ],
+      "link": "https://www.channelstv.com/2026/12/24/nnpc-indorama-sign-1-65bn-deal-for-methanol-plant-in-rivers/",
+      "published": "2026-12-24T17:27:38+00:00",
+      "summary": "NNPC and Indorama Universal have signed a $1.65 billion agreement to develop the Meliora Methanol Project in Rivers State, which will produce 1.75 million metric tonnes annually and utilise 170 million cubic feet of natural gas daily over 20 years. The project aligns with Nigeria's Decade of Gas initiative and aims to convert raw gas resources into higher-value industrial products for export.",
+      "why": "This major foreign investment in gas monetisation creates jobs, foreign exchange earnings, and advances Nigeria's economic diversification beyond crude oil.",
+      "category": "Business"
+    },
+    {
+      "title": "Court dismisses ADC’s suit seeking to disqualify seven APC governors",
+      "sources": [
+        "ThisDay",
+        "Tribune"
+      ],
+      "link": "https://tribuneonlineng.com/court-dismisses-adcs-suit-seeking-to-disqualify-seven-apc-governors/",
+      "published": "2026-12-25T01:30:00+00:00",
+      "summary": "A Federal High Court dismissed the African Democratic Congress's suit seeking to disqualify seven APC governors from INEC records, ruling the ADC lacked legal standing and the case was statute-barred. The governors had defected from the PDP to APC while in office.",
+      "why": "This court ruling affects the legal framework for political party defections and electoral eligibility ahead of the 2027 elections.",
+      "category": "Politics"
+    },
+    {
+      "title": "Train hits BRT bus at Lagos Ilupeju Bypass on Christmas morning",
+      "sources": [
+        "Vanguard"
+      ],
+      "link": "https://www.vanguardngr.com/2026/12/train-hits-brt-bus-at-lagos-ilupeju-bypass-on-christmas-morning/",
+      "published": "2026-12-25T07:21:42+00:00",
+      "summary": "A train collided with an empty Bus Rapid Transit vehicle at Ilupeju Bypass in Lagos on Christmas morning around 5:30am, causing significant damage to the bus's front section; the driver fled the scene and no immediate injury reports were available. The incident adds to Lagos's history of railway accidents, including a fatal 2023 collision.",
+      "why": "Highlights ongoing rail safety concerns and infrastructure risks in Lagos.",
+      "category": "National"
+    },
+    {
+      "title": "Death by a thousand rules",
       "sources": [
         "TechCabal"
       ],
-      "link": "https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/",
-      "published": "2026-12-24T06:00:00+00:00",
-      "summary": "TechCabal profiles 10 South African fintech companies expected to shape the region's payments ecosystem in 2027, including Float (buy-now-pay-later) and Stitch (payments infrastructure), highlighting their growth and expansion strategies.",
-      "why": "South African fintech developments may influence regional payment systems and business models relevant to Nigerian tech entrepreneurs.",
-      "category": "Technology"
-    },
-    {
-      "title": "Tinubu Approves Appointment of Permanent Secretaries for Osun, Oyo, Akwa Ibom, Delta, North-central",
-      "sources": [
-        "Nairametrics",
-        "ThisDay"
-      ],
-      "link": "https://www.thisdaylive.com/2026/12/24/tinubu-approves-appointment-of-permanent-secretaries-for-osun-oyo-akwa-ibom-delta-north-central/",
-      "published": "2026-12-24T03:26:07+00:00",
-      "summary": "President Tinubu has approved the appointment of five new Permanent Secretaries in the Federal Civil Service, representing Osun, Oyo, Akwa Ibom, Delta states and the North-central zone. The appointments followed a competitive selection process aimed at strengthening administrative leadership.",
-      "why": "These senior civil service appointments affect government administrative capacity and policy implementation across multiple regions.",
-      "category": "Politics"
-    },
-    {
-      "title": "FG begins pension payments to Civil War veterans after over 40 years",
-      "sources": [
-        "Nairametrics",
-        "ThisDay"
-      ],
-      "link": "https://nairametrics.com/2026/12/23/fg-begins-pension-payments-to-civil-war-veterans-after-over-40-years/",
-      "published": "2026-12-23T18:30:41+00:00",
-      "summary": "The Federal Government has begun monthly pension payments to Nigerian Civil War veterans who were previously excluded from the military pension scheme, ending a wait exceeding 40 years following a presidential waiver.",
-      "why": "Addresses long-standing injustice for war veterans and represents significant government action on veteran welfare.",
-      "category": "National"
-    },
-    {
-      "title": "Otti Signs ₦1.2tn 2027 Budget, Approves ₦8bn For Outstanding Gratuities",
-      "sources": [
-        "Channels TV",
-        "Nairametrics"
-      ],
-      "link": "https://www.channelstv.com/2026/12/23/otti-signs-%e2%82%a61-2tn-2027-budget-approves-%e2%82%a68bn-for-outstanding-gratuities/",
-      "published": "2026-12-23T17:17:47+00:00",
-      "summary": "Abia State Governor Alex Otti signed the ₦1.2 trillion 2027 budget, allocating ₦8 billion for outstanding gratuities owed to retired civil servants from 2011-2015 and approving 13th-month salary payments to approximately 70,000 workers. The governor directed immediate settlement of these entitlements.",
-      "why": "Addresses wage arrears for public sector workers and demonstrates state commitment to clearing historical pension obligations.",
+      "link": "https://techcabal.com/2026/12/24/2026-regulators-african-tech-fine-print/",
+      "published": "2026-12-24T09:21:47+00:00",
+      "summary": "Nigeria's Central Bank and Securities and Exchange Commission introduced strict regulatory requirements for stablecoins in 2026, including ₦10-15 billion capital requirements, full reserve backing with 2% excess collateral, and 40% cash reserves, while banning algorithmic stablecoins. Similar regulatory frameworks are emerging across Africa, fundamentally changing the operating costs for crypto and fintech companies.",
+      "why": "New stablecoin regulations directly affect Nigerian crypto users, fintech operations, and the broader digital economy.",
       "category": "Business"
     }
   ]
