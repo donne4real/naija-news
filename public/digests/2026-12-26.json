@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-26",
+  "fx": {
+    "usd": 1395.397551,
+    "gbp": 1784.5533058543529,
+    "eur": 1493.048922743089,
+    "updated": "Sat, 26 Dec 2026 00:02:31 +0000",
+    "fuel": {
+      "petrol": 1260.0,
+      "diesel": null,
+      "updated": "2026-12-11",
+      "source": "fueltracker.ng"
+    }
+  },
+  "items": [
+    {
+      "title": "Tinubu condoles with Cross River residents over palliative stampede",
+      "sources": [
+        "Channels TV",
+        "Daily Trust",
+        "Vanguard"
+      ],
+      "link": "https://dailytrust.com/tinubu-condoles-with-cross-river-residents-over-palliative-stampede/",
+      "published": "2026-12-25T17:44:24+00:00",
+      "summary": "President Tinubu issued a condolence message to Cross River State residents and families affected by the Calabar stampede, emphasizing that the spirit of giving should not be abandoned but improved to ensure safe and dignified aid distribution. He urged authorities to provide adequate medical support to the injured.",
+      "why": "Presidential response to a major tragedy signals government acknowledgment and sets expectations for improved public safety protocols in future relief operations.",
+      "category": "Politics"
+    },
+    {
+      "title": "Christmas Day stampede at Calabar rice distribution leaves 19 dead, 12 injured",
+      "sources": [
+        "Channels TV",
+        "Daily Trust",
+        "Nairametrics",
+        "Punch"
+      ],
+      "link": "https://nairametrics.com/2026/12/25/christmas-day-stampede-at-calabar-rice-distribution-leaves-19-dead-12-injured/",
+      "published": "2026-12-25T13:48:05+00:00",
+      "summary": "A stampede during a Christmas Day rice distribution at the City Boy Movement Secretariat in Calabar, Cross River State, killed 19 people and injured 12 others. The incident occurred as residents gathered to receive palliatives from the government.",
+      "why": "Major loss of life in a preventable public safety incident raises urgent questions about crowd management and aid distribution protocols.",
+      "category": "National"
+    },
+    {
+      "title": "Osimhen committed to Galatasaray – Club president",
+      "sources": [
+        "Complete Sports",
+        "Punch"
+      ],
+      "link": "https://punchng.com/osimhen-committed-to-galatasaray-club-president/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-26T00:56:26+00:00",
+      "summary": "Galatasaray president Dursun Özbek defended Victor Osimhen's commitment to the club despite the Nigerian striker's prolonged absence from a knee injury sustained in November. Özbek described Osimhen as the biggest transfer in Turkish football history and dismissed speculation about the player seeking an exit.",
+      "why": "Nigerian sports star's career development and international club performance matters to local fans and the nation's sporting pride.",
+      "category": "Sports"
+    },
+    {
+      "title": "Tinubu approves commissioning of additional infrastructure projects across FCT",
+      "sources": [
+        "Channels TV",
+        "Nairametrics",
+        "ThisDay"
+      ],
+      "link": "https://nairametrics.com/2026/12/25/tinubu-approves-commissioning-of-additional-infrastructure-projects-across-fct/",
+      "published": "2026-12-25T13:52:17+00:00",
+      "summary": "President Tinubu approved the commissioning of 11 completed infrastructure projects across the Federal Capital Territory, including roads, bridges, and interchanges scheduled between December 29, 2026, and January 13, 2027. The projects aim to improve connectivity, reduce traffic congestion, and enhance residents' quality of life.",
+      "why": "Infrastructure development in the nation's capital affects accessibility and economic activity for residents and government operations.",
+      "category": "Business"
+    },
+    {
+      "title": "Christmas holiday: Nigerian box office ticket sales hit N2 billion in 7 days",
+      "sources": [
+        "Leadership",
+        "Nairametrics"
+      ],
+      "link": "https://nairametrics.com/2026/12/25/christmas-holiday-nigerian-box-office-ticket-sales-hit-n2-billion-in-7-days/",
+      "published": "2026-12-25T18:01:18+00:00",
+      "summary": "Nigeria's box office achieved a historic milestone by generating over N2 billion in a single week during the Christmas period, with 265,448 cinema admissions recorded. This marks the first time the country's cinema industry has reached this revenue threshold in one week.",
+      "why": "This demonstrates the growing strength of Nigeria's entertainment industry and consumer spending during peak seasons.",
+      "category": "Entertainment"
+    },
+    {
+      "title": "22 days to go: INEC chairman tasks staff on free, fair, credible 2027 elections",
+      "sources": [
+        "ThisDay",
+        "Tribune"
+      ],
+      "link": "https://tribuneonlineng.com/22-days-to-go-inec-chairman-tasks-staff-on-free-fair-credible-2027-elections/",
+      "published": "2026-12-25T18:11:53+00:00",
+      "summary": "INEC Chairman Professor Joash Amupitan has urged staff to remain focused on delivering free, fair and credible elections as Nigeria prepares for the 2027 presidential and national assembly elections scheduled for January 16, 2027. He commended the commission's work over the past 14 months, including four off-cycle elections and 16 bye-elections, while emphasizing that staff are guardians of the people's will.",
+      "why": "The 2027 general elections are crucial for Nigeria's democratic process and national governance.",
+      "category": "Politics"
+    },
+    {
+      "title": "Police kill several bandits, rescue 21 abducted children in Zamfara",
+      "sources": [
+        "Channels TV",
+        "Daily Trust",
+        "Tribune"
+      ],
+      "link": "https://tribuneonlineng.com/police-kill-several-bandits-rescue-21-abducted-children-in-zamfara/",
+      "published": "2026-12-25T15:49:37+00:00",
+      "summary": "Zamfara State Police killed several bandits and rescued 21 abducted children in an intelligence-led operation in Gummi Local Government Area, also recovering an RPG and three motorcycles. The operation followed reports of bandit invasions in Birnin Magaji and Iyaka villages on December 25.",
+      "why": "Successful rescue of kidnapped children and elimination of armed bandits demonstrates security force effectiveness in combating kidnapping and banditry in the northwest.",
+      "category": "National"
+    },
+    {
+      "title": "2026: Tax Reliefs, Licensing Round Lift Nigeria As Indigenous Operators Supply 60% Crude",
+      "sources": [
+        "Leadership"
+      ],
+      "link": "https://leadership.ng/licensing-round-lift-nigeria-as-indigenous-operators-supply-60-crude/",
+      "published": "2026-12-26T07:00:14+00:00",
+      "summary": "Nigeria's oil sector achieved significant gains in 2026 through tax reliefs, expanded licensing, and indigenous operator growth, with local companies now supplying over 60% of daily crude output and production reaching 1.72 million barrels per day. Government reforms including Executive Order 9 redirected upstream proceeds to the Federation Account and introduced rule-based deepwater tax incentives to unlock major projects.",
+      "why": "Critical for Nigeria's economic recovery and revenue generation, directly affecting national budget and foreign exchange earnings.",
+      "category": "Business"
+    },
+    {
+      "title": "Kano NBA Promises Gwarzo Court Judgment Before Monday",
+      "sources": [
+        "Leadership"
+      ],
+      "link": "https://leadership.ng/kano-nba-promises-gwarzo-court-judgment-before-monday/",
+      "published": "2026-12-26T06:59:44+00:00",
+      "summary": "The NBA Kano branch assured that a certified copy of the Federal High Court judgment barring the NDC from fielding a governorship candidate in Kano for 2027 will be released before Monday. The December 22 judgment ruled the party failed to submit its membership register to INEC within the required 21-day period, though the NDC has vowed to appeal.",
+      "why": "Affects the 2027 gubernatorial election in Kano and raises questions about electoral processes and party compliance.",
+      "category": "Politics"
+    },
+    {
+      "title": "Troops kill four terrorists, rescue 25 kidnapped victims in Niger",
+      "sources": [
+        "Premium Times",
+        "Tribune",
+        "Vanguard"
+      ],
+      "link": "https://www.premiumtimesng.com/news/top-news/934770-troops-kill-four-terrorists-rescue-25-kidnapped-victims-in-niger.html",
+      "published": "2026-12-25T15:11:31+00:00",
+      "summary": "Nigerian Army troops killed four terrorists and rescued 25 kidnapped victims in separate operations across Mariga and Rijau local government areas of Niger State on December 20 and 23. The troops also recovered motorcycles, cattle, and other items belonging to the victims.",
+      "why": "Significant security operation demonstrates military capability in countering terrorism and kidnapping in the Niger-Kebbi border region.",
+      "category": "National"
+    },
+    {
+      "title": "Dangote’s $150bn Vision 2030 Gets Manufacturers’ Backing, Local Suppliers Seek Priority",
+      "sources": [
+        "Leadership"
+      ],
+      "link": "https://leadership.ng/dangotes-150bn-vision-2030-gets-manufacturers-backing-local-suppliers-seek-priority/",
+      "published": "2026-12-26T06:51:39+00:00",
+      "summary": "The Manufacturers Association of Nigeria endorsed Dangote Group's $150 billion Vision 2030 expansion plan covering refining, fertiliser, cement, power and mining, calling for priority access for local suppliers and deeper indigenous participation. MAN's director-general emphasised that large-scale investments create greatest value through linkages with domestic supply chains and technology transfer.",
+      "why": "Significant for Nigeria's industrial development, local manufacturing capacity, and potential job creation across interconnected sectors.",
+      "category": "Business"
+    }
+  ]
+}
