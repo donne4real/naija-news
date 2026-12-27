@@ -46,8 +46,9 @@ def _build_html(items, date_str, fx):
             bits.append(f"Petrol ₦{fuel['petrol']:,.0f}")
         if fuel.get("diesel"):
             bits.append(f"Diesel ₦{fuel['diesel']:,.0f}")
+        source = f" · {_e(fuel['source'])}" if fuel.get("source") else ""
         parts.append("<p style='font-size:13px;color:#444;margin:4px 0 12px'>⛽ <b style='color:#008751'>Fuel/litre:</b> "
-                     f"{' &nbsp; '.join(bits)} <span style='color:#888'>(as of {html.escape(str(fuel.get('updated')))})</span></p>")
+                     f"{' &nbsp; '.join(bits)} <span style='color:#888'>(as of {_e(fuel.get('updated'))}{source})</span></p>")
 
     g = _group(items)
     for cat in CATEGORIES:

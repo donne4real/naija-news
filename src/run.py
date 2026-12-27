@@ -129,7 +129,7 @@ def rerender(out_path, site_only=False):
             data = json.load(fh)
         rates = dict(data.get("fx") or {})
         if d == dates[-1]:
-            # fuel prices are manual data: show the current values on the latest page
+            # show the currently saved fuel prices on the latest page
             rates["fuel"] = fuel.get_prices()
         render.render_all(data.get("items", []), d, out_path, fx=rates, write_digest=not site_only)
     log.info(f"[run] re-rendered {len(dates)} digests (latest {dates[-1]})")
@@ -205,6 +205,7 @@ def main():
         sys.exit(1)
 
     rates = fx.get_rates()
+    fuel.refresh_live()
     rates["fuel"] = fuel.get_prices()
     log.info(f"[run] fx: {rates}")
 

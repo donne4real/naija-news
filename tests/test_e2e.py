@@ -75,12 +75,15 @@ def pipeline_env(tmp_path, monkeypatch):
     return out, seen
 
 
-def test_full_pipeline_with_mocked_network(pipeline_env):
+def test_full_pipeline_with_mocked_network(pipeline_env, monkeypatch):
     out, seen = pipeline_env
+    refreshed = []
+    monkeypatch.setattr(run.fuel, "refresh_live", lambda: refreshed.append(1))
     with patch.object(fetch, "get_with_retry", side_effect=lambda url, **kw: _fake_get(url)), \
          patch.object(enrich, "get_with_retry", side_effect=lambda url, **kw: _fake_get(url)), \
          patch.object(summarize.httpx, "post", side_effect=_fake_llm):
         run.main()
+    assert refreshed == [1]                                              # daily run updates the petrol price
 
     date = datetime.now(UTC).strftime("%Y-%m-%d")
     digest = json.loads((out / "digest.json").read_text(encoding="utf-8"))
@@ -161,6 +164,8 @@ def test_workflow_commit_step_pushes_even_with_unstaged_files_and_a_moved_remote
     (seed / "public" / "digests").mkdir(parents=True)
     (seed / "public" / "index.html").write_text("old")
     (seed / "published.json").write_text("[]")
+    (seed / "data").mkdir()
+    (seed / "data" / "fuel.json").write_text("{}")
     _git(seed, "add", "-A")
     _git(seed, "commit", "-m", "init")
     _git(seed, "push", "origin", "HEAD:main")
