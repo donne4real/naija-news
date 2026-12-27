@@ -109,17 +109,21 @@ def balance(items, cap, per_cat):
     return balanced, counts
 
 
-def rerender(out_path):
+def rerender(out_path, site_only=False):
     """Rebuild every page from the saved digest JSON files (no fetching, no LLM).
 
     Used to roll out template/SEO changes immediately instead of waiting for the
     next daily run. Dates are rendered oldest to newest so the last one wins index.html.
+    With site_only, rebuild just the generated site files (homepage, feed, sitemap, ...)
+    from the latest digest and leave the saved per-day pages untouched.
     """
     ddir = os.path.join(out_path, "digests")
     dates = sorted(f[:-5] for f in os.listdir(ddir) if f.endswith(".json")) if os.path.isdir(ddir) else []
     if not dates:
         log.warning("[run] nothing to re-render: no digest JSON files found")
         return 0
+    if site_only:
+        dates = dates[-1:]
     for d in dates:
         with open(os.path.join(ddir, f"{d}.json"), encoding="utf-8") as fh:
             data = json.load(fh)
@@ -127,7 +131,7 @@ def rerender(out_path):
         if d == dates[-1]:
             # fuel prices are manual data: show the current values on the latest page
             rates["fuel"] = fuel.get_prices()
-        render.render_all(data.get("items", []), d, out_path, fx=rates)
+        render.render_all(data.get("items", []), d, out_path, fx=rates, write_digest=not site_only)
     log.info(f"[run] re-rendered {len(dates)} digests (latest {dates[-1]})")
     return len(dates)
 
@@ -145,6 +149,9 @@ def main():
     # skip if today's digest already exists (avoid overwriting / repeats)
     if os.path.exists(digest_file) and not os.getenv("FORCE_RUN"):
         log.info(f"[run] digest for {date_str} already exists; skipping. Set FORCE_RUN=1 to override.")
+        # the workflow deploys public/ after every run and a fresh checkout only has the
+        # saved digests, so the other site files must be rebuilt or the deploy removes them
+        rerender(out_path, site_only=True)
         return
 
     log.info("[run] fetching feeds...")
@@ -174,6 +181,8 @@ def main():
         s["article_text"] = text
 
     summarized = summarize.summarize(top)
+    # only LLM results carry a relevance score; snippet fallbacks have no real category either
+    llm_ok = any("relevance" in it for it in summarized)
 
     summarized, dropped = filter_quality(summarized, env_int("MIN_RELEVANCE", 4))
     log.info(f"[run] quality filter dropped {dropped} stories")
@@ -183,8 +192,17 @@ def main():
     summarized = drop_near_duplicates(summarized, vectors=vecs)
     log.info(f"[run] dropped {before - len(summarized)} near-duplicate stories")
 
-    summarized, counts = balance(summarized, env_int("DIGEST_SIZE", 15), env_int("MAX_PER_CATEGORY", 3))
+    size = env_int("DIGEST_SIZE", 15)
+    # without the LLM nearly everything is "National", so the category cap would gut the digest
+    per_cat = env_int("MAX_PER_CATEGORY", 3) if llm_ok else size
+    summarized, counts = balance(summarized, size, per_cat)
     log.info(f"[run] balanced to {len(summarized)} items: { {c: n for c, n in counts.items() if n} }")
+
+    # fail before writing anything: the live site stays as is and the backup run can retry
+    minimum = env_int("MIN_DIGEST_STORIES", 5)
+    if len(summarized) < minimum:
+        log.error(f"[run] only {len(summarized)} stories (minimum {minimum}); not publishing")
+        sys.exit(1)
 
     rates = fx.get_rates()
     rates["fuel"] = fuel.get_prices()
