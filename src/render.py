@@ -19,7 +19,8 @@ def _env():
     return env
 
 
-def render_all(items, date_str, out_dir, fx=None):
+def render_all(items, date_str, out_dir, fx=None, write_digest=True):
+    """Write the whole site; write_digest=False leaves digests/{date}.html and .json alone."""
     os.makedirs(out_dir, exist_ok=True)
     os.makedirs(os.path.join(out_dir, "digests"), exist_ok=True)
     env = _env()
@@ -53,11 +54,9 @@ def render_all(items, date_str, out_dir, fx=None):
         "digests": digests,
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
     }
-    html = digest_tpl.render(**ctx)
-
-    digest_path = os.path.join(out_dir, "digests", f"{date_str}.html")
-    with open(digest_path, "w", encoding="utf-8") as f:
-        f.write(html)
+    if write_digest:
+        with open(os.path.join(out_dir, "digests", f"{date_str}.html"), "w", encoding="utf-8") as f:
+            f.write(digest_tpl.render(**ctx))
 
     with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
         f.write(index_tpl.render(latest_date=date_str, items=items, grouped=grouped, categories=[c for c in cats if grouped[c]], fx=fx or {}, digests=digests, subscribe_url=os.getenv("BEEHIIV_SUBSCRIBE_URL",""), generated_at=ctx["generated_at"]))
@@ -71,8 +70,9 @@ def render_all(items, date_str, out_dir, fx=None):
         json.dump({"date": date_str, "fx": fx or {}, "items": items}, f, ensure_ascii=False, indent=2)
 
     # per-day json (for archive/search)
-    with open(os.path.join(out_dir, "digests", f"{date_str}.json"), "w", encoding="utf-8") as f:
-        json.dump({"date": date_str, "fx": fx or {}, "items": items}, f, ensure_ascii=False, indent=2)
+    if write_digest:
+        with open(os.path.join(out_dir, "digests", f"{date_str}.json"), "w", encoding="utf-8") as f:
+            json.dump({"date": date_str, "fx": fx or {}, "items": items}, f, ensure_ascii=False, indent=2)
 
     # build search index from all per-day json files
     search_items = []

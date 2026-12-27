@@ -77,7 +77,7 @@ naija-news/
 
 ## 4. Pipeline (`src/run.py`)
 
-1. Compute `date_str` (UTC). **Skip** if `public/digests/{date}.html` exists (unless `FORCE_RUN=1`).
+1. Compute `date_str` (UTC). If `public/digests/{date}.html` exists (and `FORCE_RUN` is unset), only rebuild the generated site files from the latest saved digest, then stop. The workflow deploys `public/` after every run, so these files must always be present.
 2. Fetch all RSS feeds → raw items.
 3. `dedup.dedup()` clusters by title similarity (Jaccard ≥ `DEDUP_THRESHOLD`, or a headline contained in another: 3+ shared words and ≥80% of the shorter one).
 4. Filter out links already in `published.json` (prevents repeats across days). Links are compared in normalised form (`dedup.normalize_url`: no scheme/`www`/query/fragment/trailing slash).
@@ -86,7 +86,7 @@ naija-news/
 7. `enrich.fetch_many()` fetches article text for each candidate in parallel; blocked/paywalled pages are detected and fall back to the feed snippet.
 8. `summarize.summarize()` calls the LLM; falls back to snippets.
 9. `filter_quality()` drops clickbait and stories below `MIN_RELEVANCE` (skipped if it would remove most stories).
-10. `balance()` picks round-robin across categories (up to `MAX_PER_CATEGORY` each, total `DIGEST_SIZE`; no backfill past the cap).
+10. `balance()` picks round-robin across categories (up to `MAX_PER_CATEGORY` each, total `DIGEST_SIZE`; no backfill past the cap). If every LLM failed, the category cap is lifted. With fewer than `MIN_DIGEST_STORIES` (default 5) the run exits with an error before writing anything.
 11. `fx.get_rates()`.
 12. `render.render_all()` writes `index.html`, `digests/{date}.html`, `archive.html`, `digest.json`, `feed.xml`, `sitemap.xml`, `robots.txt`, `404.html`, `search.html` and copies `static/` (OG image).
 13. Record new links in `published.json` (only after a successful render).
@@ -159,4 +159,3 @@ Automated tests live in `tests/` (`python -m pytest`); CI also runs `ruff check 
 - `load_dotenv()` is called in `run.py`; modules read env via `os.getenv`.
 - Templates use Jinja2 with autoescape enabled.
 - Commits follow conventional-ish messages; the bot commits as `github-actions[bot]`.
-EOF

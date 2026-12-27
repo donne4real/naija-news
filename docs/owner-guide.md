@@ -124,7 +124,7 @@ CLOUDFLARE_API_TOKEN=... CLOUDFLARE_ACCOUNT_ID=... npx wrangler pages deploy pub
 - Dependabot opens weekly PRs for Python packages and GitHub Actions. Merge them once the CI check is green.
 - **Freshness check:** a separate workflow (`freshness.yml`, daily 14:30 UTC) opens a GitHub issue titled "Digest is stale…" if the newest digest is over 36 hours old, and closes it automatically once a fresh one appears. GitHub only emails on failed runs, so this covers runs that never fire.
 - **Roll out a template/SEO change today:** Actions -> Daily Naija News Digest -> Run workflow -> tick **rerender**. It rebuilds every page from the saved digests (no feed fetching, no AI calls) and deploys. A normal run is skipped once today's digest exists.
-- GitHub occasionally skips scheduled runs, so the workflow has a backup cron at 13:00 UTC; it does nothing if that day's digest already exists.
+- GitHub occasionally skips scheduled runs, so the workflow has a backup cron at 13:00 UTC; if that day's digest already exists it only rebuilds and redeploys the site files.
 
 ## 9. Making changes
 

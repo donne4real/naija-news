@@ -1,13 +1,13 @@
 # Naija News Digest
 
-Daily digest of top Nigerian news: fetches RSS from major outlets, dedups, ranks, summarizes top 5 with an LLM, publishes static HTML/JSON to Cloudflare Pages (and optional email via Resend).
+Daily digest of top Nigerian news: fetches RSS from major outlets, dedups, ranks, summarizes up to 15 (`DIGEST_SIZE`) with an LLM, publishes static HTML/JSON to Cloudflare Pages (and optional email via Resend).
 
 ## Run locally
 ```bash
 cd naija-news
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env  # fill OPENAI_API_KEY for real summaries
+cp .env.example .env  # set LLM_PROVIDER and its key for real summaries
 python -m src.run
 # open public/index.html
 ```
@@ -20,6 +20,7 @@ Optionally override `LLM_BASE_URL`, `LLM_MODEL`, `LLM_API_KEY`. Provider-specifi
 
 ## Tuning
 - `MIN_RELEVANCE` (default 4): the LLM scores each story 0-10 for Nigerian relevance; lower-scored stories and clickbait are dropped.
+- `MIN_DIGEST_STORIES` (default 5): with fewer stories the run fails without publishing, so the live site stays up and the backup run retries.
 - `SITE_URL`: public site URL used in the RSS feed, sitemap and canonical links.
 - `DIGEST_SIZE`, `MAX_PER_CATEGORY`, `TOP_N`, `FEED_CAP`, `DEDUP_THRESHOLD`, `RANK_*`: see `.env.example`.
 
@@ -30,7 +31,7 @@ With `GEMINI_API_KEY` set, stories are also compared by meaning (Gemini embeddin
 There is no reliable free API for Nigerian pump prices, so edit `data/fuel.json` (`petrol`, `diesel` in NGN/litre, `updated` as YYYY-MM-DD, optional `source`) when prices change. The strip is hidden while values are empty or older than 45 days (`FUEL_MAX_AGE_DAYS`). Env vars `FUEL_PETROL_NGN`, `FUEL_DIESEL_NGN`, `FUEL_UPDATED` override the file.
 
 ## Configure GitHub Actions secrets
-OPENAI_API_KEY, OPENAI_MODEL, RESEND_* (optional), CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, PAGES_PROJECT_NAME.
+`LLM_PROVIDER`, `LLM_API_KEY`, `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `SITE_URL`. Optional: `LLM_MODEL`, `LLM_FALLBACK_PROVIDER`, `GEMINI_API_KEY`, `BEEHIIV_*`, `RESEND_*`, `CF_ANALYTICS_TOKEN`; see `.github/workflows/digest.yml` for the full list.
 
 ## Documentation
 See `docs/`: [README](docs/README.md) · [User guide](docs/user-guide.md) · [Owner's guide](docs/owner-guide.md) · [Developer guide](docs/developer-guide.md).

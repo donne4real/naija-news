@@ -66,6 +66,7 @@ def pipeline_env(tmp_path, monkeypatch):
     monkeypatch.setenv("LLM_PROVIDER", "openai")
     monkeypatch.setenv("LLM_API_KEY", "test-key")
     monkeypatch.setenv("LLM_FALLBACK_PROVIDER", "")
+    monkeypatch.setenv("MIN_DIGEST_STORIES", "1")          # the mocked feeds are tiny
     for k in ("RESEND_API_KEY", "BEEHIIV_API_KEY", "FORCE_RUN"):
         monkeypatch.delenv(k, raising=False)
     monkeypatch.setattr(sites, "SOURCES", [{"name": "A", "url": "https://a.example/feed"},
