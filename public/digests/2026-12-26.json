@@ -6,10 +6,10 @@
     "eur": 1493.048922743089,
     "updated": "Sat, 26 Dec 2026 00:02:31 +0000",
     "fuel": {
-      "petrol": 1260.0,
+      "petrol": 1150.0,
       "diesel": null,
-      "updated": "2026-12-11",
-      "source": "fueltracker.ng"
+      "updated": "2026-12-27",
+      "source": "median of 15 public reports, FuelTracker.ng"
     }
   },
   "items": [
