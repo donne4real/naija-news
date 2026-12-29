@@ -41,30 +41,19 @@ Run every `gh` command from the repo folder (`naija-news`). `gh secret set NAME`
 
 ## 3. Email subscribers (decide first, then ~30 min)
 
-The site shows a "Subscribe to the daily email" link only when `BEEHIIV_SUBSCRIBE_URL` is set. The pipeline can also *send* the digest, but check which route fits your plan before you pay for anything.
+The homepage shows a "Subscribe to the daily email" link when `BEEHIIV_SUBSCRIBE_URL` is set. The digest itself is sent through Resend (free for up to 1,000 contacts).
 
-**Decide the route:**
-- **A. Beehiiv sends automatically.** The code creates a Beehiiv post each day using `BEEHIIV_API_KEY` and `BEEHIIV_PUBLICATION_ID`. Check in Beehiiv (Settings -> Integrations -> API) that your plan allows creating posts through the API. If it does not, route A will fail with an API error. Verify this before relying on it.
-- **B. Email service sends from the RSS feed.** Create the audience in any email service that offers an RSS-to-email campaign, point it at `https://<yourdomain>/feed.xml`, and skip `BEEHIIV_API_KEY`. The feed has one item per day with the top headlines and links.
-- **C. Collect subscribers now, decide sending later.** Set only `BEEHIIV_SUBSCRIBE_URL`. The link appears and you build the list.
-
-**Steps (any route):**
-1. Create the publication/audience and enable its public subscribe page. Copy that page URL.
-2. Add the link:
+1. **Signup page:** copy your Beehiiv publication's public subscribe page URL and run `gh secret set BEEHIIV_SUBSCRIBE_URL`.
+2. **Resend:** add and verify a sending domain, create a segment, and add **only your own address** to it. Create an API key with **full access**.
+3. Save the settings:
    ```bash
-   gh secret set BEEHIIV_SUBSCRIBE_URL
+   gh secret set RESEND_API_KEY
+   gh secret set RESEND_SEGMENT_ID   # the segment's ID, not the API key
+   gh secret set RESEND_FROM         # e.g. Naija News <digest@mail.yourdomain.com>
    ```
-3. Route A only:
-   ```bash
-   gh secret set BEEHIIV_API_KEY
-   gh secret set BEEHIIV_PUBLICATION_ID
-   ```
-   Do a test first: temporarily keep the post status as draft in the Beehiiv dashboard, or send to yourself only, because the code publishes with status `confirmed` (it sends to everyone).
-4. Redeploy and check that the homepage shows the subscribe link:
-   ```bash
-   gh workflow run "Daily Naija News Digest"
-   ```
-5. Add an unsubscribe and privacy line for your region (NDPR in Nigeria; CAN-SPAM/GDPR if you have readers elsewhere). A real email service handles the unsubscribe link for you.
+4. **Test:** run the workflow with **rerender** unticked. If today's digest has not been emailed yet, it is sent to the segment.
+5. When the test looks right, add your subscribers to the segment. Copy new Beehiiv signups across from time to time.
+6. Check the newsletter rules where your readers are (NDPR in Nigeria; CAN-SPAM, which asks for a postal address, or GDPR elsewhere). Resend handles the unsubscribe link.
 
 ---
 

@@ -60,7 +60,7 @@ Subscribe in any feed reader to **https://naija-news.pages.dev/feed.xml**. Each 
 
 ## 7. Getting the digest by email
 
-Subscribe via the **"Subscribe to the daily email"** button on the home page. You'll receive one email per day (around 01:00 UTC). To unsubscribe, use the link at the bottom of any email.
+Subscribe via the **"Subscribe to the daily email"** button on the home page. You'll receive one email per day (usually in the morning, Nigerian time). To unsubscribe, use the link at the bottom of any email.
 
 ## 8. Feedback and corrections
 
