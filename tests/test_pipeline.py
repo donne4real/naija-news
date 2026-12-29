@@ -111,7 +111,7 @@ def test_render_all_generates_html_json_search_and_rss(tmp_path):
     assert "Naija News Digest — 2026-11-23" in rss_xml
 
 
-def test_publish_html_and_resend_mock(monkeypatch):
+def test_email_html_shows_rates_and_stories():
     items = [
         {
             "title": "Headline One",
@@ -126,24 +126,6 @@ def test_publish_html_and_resend_mock(monkeypatch):
     assert "Naija News Digest" in html
     assert "1550.00" in html
     assert "Headline One" in html
-
-    # Unconfigured returns False cleanly
-    monkeypatch.delenv("RESEND_API_KEY", raising=False)
-    monkeypatch.delenv("BEEHIIV_API_KEY", raising=False)
-    assert publish.send_resend(items, "2026-11-23") is False
-
-    # Configured sends expected payload
-    monkeypatch.setenv("RESEND_API_KEY", "re_test_12345")
-    monkeypatch.setenv("RESEND_TO", "reader@example.com")
-    monkeypatch.setenv("RESEND_FROM", "Naija News <digest@example.com>")
-    mock_resp = MagicMock()
-    mock_resp.raise_for_status.return_value = None
-    with patch("httpx.post", return_value=mock_resp) as mock_post:
-        assert publish.send_resend(items, "2026-11-23") is True
-        assert mock_post.call_count == 1
-        sent_json = mock_post.call_args.kwargs["json"]
-        assert sent_json["to"] == ["reader@example.com"]
-        assert "2026-11-23" in sent_json["subject"]
 
 
 def test_normalize_url_collapses_variants():
@@ -236,19 +218,6 @@ def test_get_with_retry_retries_5xx_then_succeeds(monkeypatch):
     with patch.object(config.requests, "get", side_effect=[bad, good]) as g:
         assert config.get_with_retry("http://x") is good
         assert g.call_count == 2
-
-
-def test_resend_sends_one_message_per_recipient(monkeypatch):
-    monkeypatch.setenv("RESEND_API_KEY", "k")
-    monkeypatch.setenv("RESEND_TO", "a@x.com, b@x.com")
-    ok = MagicMock()
-    ok.raise_for_status.return_value = None
-    items = [{"title": "T", "sources": ["A"], "summary": "S", "link": "https://x.ng/1", "category": "National"}]
-    with patch("httpx.post", return_value=ok) as post:
-        assert publish.send_resend(items, "2026-12-09") is True
-        assert post.call_count == 2
-        assert [c.kwargs["json"]["to"] for c in post.call_args_list] == [["a@x.com"], ["b@x.com"]]
-        assert "text" in post.call_args.kwargs["json"]
 
 
 def test_dedup_merges_contained_headline_but_not_shared_name_only():

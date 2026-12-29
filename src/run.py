@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from dotenv import load_dotenv
 load_dotenv()
 
-from src import sites, fetch, dedup, enrich, summarize, render, publish, fx, fuel, embed
+from src import sites, fetch, dedup, enrich, summarize, render, fx, fuel, embed
 import logging
 
 from src.config import CATEGORIES, env_int, log
@@ -222,7 +222,6 @@ def main():
     except Exception as e:
         log.warning(f"[run] could not save published.json: {e}")
 
-    publish.publish_all(summarized, date_str, fx=rates)
     log.info("[run] done")
 
 

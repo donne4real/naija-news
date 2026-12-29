@@ -1,8 +1,21 @@
-import os
+"""Daily email newsletter, sent as a Resend broadcast.
+
+Run as `python -m src.publish` after the site is deployed. Needs RESEND_API_KEY (full
+access), RESEND_SEGMENT_ID and RESEND_FROM; does nothing when RESEND_API_KEY is unset.
+"""
 import html
+import json
+import logging
+import os
+import sys
+from datetime import datetime, timezone
+
 import httpx
 
 from src.config import log, CATEGORIES, site_url
+
+
+API = "https://api.resend.com/broadcasts"
 
 
 def _group(items):
@@ -16,7 +29,8 @@ def _group(items):
 
 
 def _e(v):
-    return html.escape(str(v or ""), quote=True)
+    # "{{{" would be read as a Resend placeholder inside third-party text
+    return html.escape(str(v or ""), quote=True).replace("{", "&#123;")
 
 
 def _safe_url(u):
@@ -66,83 +80,85 @@ def _build_html(items, date_str, fx):
             parts.append("</div>")
 
     parts.append(f"<p style='font-size:12px;color:#888;margin-top:20px'>Naija News Digest · Automated daily roundup · <a href='{_e(site_url())}' style='color:#888'>Read online</a>. "
-                 "Summaries are AI-generated; always check the original story. To unsubscribe, reply with &quot;unsubscribe&quot;.</p>")
+                 "Summaries are AI-generated; always check the original story. "
+                 "<a href='{{{RESEND_UNSUBSCRIBE_URL}}}' style='color:#888'>Unsubscribe</a>.</p>")
     parts.append("</div>")
     return "\n".join(parts)
 
 
-def _build_text(items, date_str, fx):
-    lines = [f"Naija News Digest - {date_str}", ""]
-    if fx and fx.get("usd"):
-        lines += [f"USD/NGN {fx['usd']:.2f}", ""]
-    g = _group(items)
-    for cat in CATEGORIES:
-        for it in g[cat]:
-            lines += [f"[{cat}] {it['title']}", str(it.get("summary") or ""), _safe_url(it.get("link")), ""]
-    lines.append("Summaries are AI-generated; check the original story. Reply 'unsubscribe' to stop.")
-    return "\n".join(lines)
+class SendError(Exception):
+    """The newsletter was not (or may not have been) sent; the message says why."""
 
 
-def send_beehiiv(items, date_str, fx=None):
-    api_key = os.getenv("BEEHIIV_API_KEY")
-    pub_id = os.getenv("BEEHIIV_PUBLICATION_ID")
-    if not api_key or not pub_id:
-        return False
-    html = _build_html(items, date_str, fx)
-    url = f"https://api.beehiiv.com/v2/publications/{pub_id}/posts"
-    payload = {
-        "title": f"Naija News Digest — {date_str}",
-        "subtitle": "Top stories by category",
-        "body_content": html,
-        "status": "confirmed",
-    }
+def _settings():
+    """Return (api_key, segment_id, sender), or None when email is not set up."""
+    key, segment, sender = (os.getenv(n, "").strip() for n in ("RESEND_API_KEY", "RESEND_SEGMENT_ID", "RESEND_FROM"))
+    if not key:
+        return None
+    for name, value in (("RESEND_SEGMENT_ID", segment), ("RESEND_FROM", sender)):
+        if not value:
+            raise SendError(f"{name} is not set")
+    if segment.startswith("re_"):
+        raise SendError("RESEND_SEGMENT_ID holds an API key; use the ID of the segment from Resend -> Audience -> Segments")
+    return key, segment, sender
+
+
+def _call(method, key, **kw):
     try:
-        r = httpx.post(url, headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}, json=payload, timeout=60)
-        r.raise_for_status()
-        log.info("[publish] beehiiv post created")
-        return True
-    except Exception as e:
-        log.warning(f"[publish] beehiiv failed: {e}")
-        try:
-            log.info(r.text[:300])
-        except Exception:
-            pass
+        r = method(API, headers={"Authorization": f"Bearer {key}"}, timeout=30, **kw)
+    except httpx.HTTPError as e:
+        raise SendError(f"could not reach Resend: {type(e).__name__}") from e
+    if r.is_error:
+        raise SendError(f"Resend answered HTTP {r.status_code}: {r.text[:300]}")
+    return r.json()
+
+
+def send_daily(date_str, out_dir="public"):
+    """Send the saved digest for date_str to the Resend segment. Returns True if it was sent now.
+
+    Resend's own list of broadcasts is the record of what went out, so any later run can
+    safely call this again: it sends only if the day's digest has not been sent yet.
+    """
+    settings = _settings()
+    if not settings:
+        log.info("[publish] email is not set up (no RESEND_API_KEY)")
         return False
-
-
-def send_resend(items, date_str, fx=None):
-    api_key = os.getenv("RESEND_API_KEY")
-    if not api_key:
+    path = os.path.join(out_dir, "digests", f"{date_str}.json")
+    if not os.path.exists(path):
+        log.info(f"[publish] no digest for {date_str}; nothing to send")
         return False
-    to_raw = os.getenv("RESEND_TO", "")
-    recipients = [x.strip() for x in to_raw.split(",") if x.strip()]
-    if not recipients:
+    with open(path, encoding="utf-8") as fh:
+        digest = json.load(fh)
+    key, segment, sender = settings
+
+    name = f"Naija News Digest {date_str}"
+    # newest first, so today's broadcast is always within the first page
+    earlier = [b for b in _call(httpx.get, key, params={"limit": 100}).get("data", []) if b.get("name") == name]
+    if any(b.get("status") == "draft" for b in earlier):
+        raise SendError(f"'{name}' exists in Resend as an unsent draft; send or delete it there")
+    if earlier:
+        log.info(f"[publish] '{name}' was already sent")
         return False
-    frm = os.getenv("RESEND_FROM", "Naija News <digest@example.com>")
-    html = _build_html(items, date_str, fx)
-    text = _build_text(items, date_str, fx)
-    sent = 0
-    # one message per recipient so addresses are never exposed to each other
-    for rcpt in recipients:
-        try:
-            r = httpx.post(
-                "https://api.resend.com/emails",
-                headers={"Authorization": f"Bearer {api_key}"},
-                json={"from": frm, "to": [rcpt], "subject": f"Naija News Digest — {date_str}",
-                      "html": html, "text": text},
-                timeout=30,
-            )
-            r.raise_for_status()
-            sent += 1
-        except Exception as e:
-            log.warning(f"[publish] resend failed for one recipient: {e}")
-    log.info(f"[publish] resend sent {sent}/{len(recipients)}")
-    return sent > 0
+    # no retry: after a timeout it may have gone out, and the next run checks before sending
+    _call(httpx.post, key, json={
+        "name": name, "segment_id": segment, "from": sender, "send": True,
+        "subject": f"Naija News Digest — {date_str}",
+        "html": _build_html(digest.get("items", []), date_str, digest.get("fx")),
+    })
+    log.info(f"[publish] sent '{name}'")
+    return True
 
 
-def publish_all(items, date_str, fx=None):
-    if send_beehiiv(items, date_str, fx=fx):
-        return
-    if send_resend(items, date_str, fx=fx):
-        return
-    log.info("[publish] no email provider configured")
+def main():
+    logging.basicConfig(level=logging.INFO, format="%(message)s")
+    logging.getLogger("httpx").setLevel(logging.WARNING)
+    try:
+        send_daily(datetime.now(timezone.utc).strftime("%Y-%m-%d"), os.getenv("OUT_DIR") or "public")
+    except SendError as e:
+        # fails the workflow step, so GitHub emails the owner; the site is already deployed
+        print(f"::error::Newsletter not sent: {e}")
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

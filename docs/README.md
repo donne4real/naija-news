@@ -26,7 +26,7 @@ Every day, 01:00 UTC (≈ 08:00/09:00 pm Virginia, ≈ 02:00 Lagos next day)
 │  5. categorise; drop clickbait / low Nigerian relevance      │
 │  6. fetch USD/GBP/EUR → NGN exchange rates                   │
 │  7. render static HTML + JSON + archive page                 │
-│  8. post to Beehiiv (email newsletter) — Resend fallback     │
+│  8. email the digest through Resend                          │
 │  9. commit new digest to the repo (archive)                  │
 │ 10. deploy to Cloudflare Pages                               │
 └──────────────────────────────┬───────────────────────────────┘
@@ -36,7 +36,7 @@ Every day, 01:00 UTC (≈ 08:00/09:00 pm Virginia, ≈ 02:00 Lagos next day)
 
 - **RSS feeds** from Punch, Vanguard, Premium Times, ThisDay, Daily Trust, Channels TV, BusinessDay, Leadership, Tribune, NAN, TechCabal, Nairametrics, Complete Sports supply the headlines.
 - **Anthropic Claude Haiku** writes the summaries; **Gemini Flash** is the automatic fallback.
-- **Beehiiv** distributes the email newsletter and handles subscribers/monetization; **Resend** is the fallback sender.
+- **Resend** sends the email newsletter and handles unsubscribes; **Beehiiv** hosts the signup page.
 - Every day's digest is kept forever in `public/digests/`, so the archive grows automatically.
 - A `published.json` file prevents the same story from appearing twice across days.
 

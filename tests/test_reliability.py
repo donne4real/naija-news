@@ -23,7 +23,7 @@ def offline(tmp_path, monkeypatch):
     monkeypatch.setattr(run, "OUT_DIR", str(out))
     monkeypatch.setenv("PUBLISHED_FILE", str(tmp_path / "published.json"))
     for k in ("LLM_API_KEY", "LLM_FALLBACK_PROVIDER", "OPENAI_API_KEY", "GEMINI_API_KEY", "ANTHROPIC_API_KEY",
-              "BEEHIIV_API_KEY", "RESEND_API_KEY", "FORCE_RUN", "RERENDER_ONLY", "MIN_DIGEST_STORIES",
+              "FORCE_RUN", "RERENDER_ONLY", "MIN_DIGEST_STORIES",
               "DIGEST_SIZE", "MAX_PER_CATEGORY", "TOP_N"):
         monkeypatch.setenv(k, "")
     monkeypatch.setattr(fx, "get_rates", lambda: {})

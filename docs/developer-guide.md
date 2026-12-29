@@ -45,7 +45,7 @@ naija-news/
 │   ├── summarize.py          LLM summarization + category assignment (provider-agnostic)
 │   ├── fx.py                 USD/GBP/EUR → NGN exchange rates
 │   ├── render.py             Jinja2 rendering (index, digest, archive)
-│   ├── publish.py            Beehiiv (primary) + Resend (fallback) email
+│   ├── publish.py            daily email via Resend broadcasts (separate step)
 │   └── run.py                orchestrator
 ├── templates/
 │   ├── digest.html           per-day digest template
@@ -72,8 +72,10 @@ naija-news/
 `https://open.er-api.com/v6/latest/USD` — free, no key. Computes NGN per USD/GBP/EUR.
 
 ### Email (`src/publish.py`)
-- Beehiiv: `POST /v2/publications/{id}/posts` with `body_content` (HTML). Status `confirmed` (publishes/sends immediately).
-- Resend: `POST /emails` with the same HTML. Used only if Beehiiv keys are missing or fail.
+- `python -m src.publish` runs as its own workflow step after the deploy and sends today's saved digest JSON as a Resend broadcast (`POST /broadcasts`, `send: true`) to `RESEND_SEGMENT_ID`.
+- Before sending it lists existing broadcasts and stops if one named `Naija News Digest {date}` exists, so reruns never send twice. If that check fails, nothing is sent.
+- Any failure exits non-zero, after the site is already live. Rebuild-only runs skip the step. Without `RESEND_API_KEY` it does nothing.
+- Beehiiv only hosts the signup page (`BEEHIIV_SUBSCRIBE_URL`); its sending API needs a paid plan.
 
 ## 4. Pipeline (`src/run.py`)
 
@@ -90,8 +92,8 @@ naija-news/
 11. `fx.get_rates()`.
 12. `render.render_all()` writes `index.html`, `digests/{date}.html`, `archive.html`, `digest.json`, `feed.xml`, `sitemap.xml`, `robots.txt`, `404.html`, `search.html` and copies `static/` (OG image).
 13. Record new links in `published.json` (only after a successful render).
-14. `publish.publish_all()` posts to Beehiiv (or Resend: one message per recipient, HTML + plain text).
-15. Deploy (via workflow) to Cloudflare Pages.
+14. Deploy (via workflow) to Cloudflare Pages.
+15. Email the digest (via workflow, `python -m src.publish`).
 
 ## 5. Dedup & ranking (`src/dedup.py`)
 
@@ -115,7 +117,7 @@ naija-news/
 See `.env.example`. Key groups:
 
 - **LLM:** `LLM_PROVIDER`, `LLM_API_KEY`, `LLM_MODEL`, `LLM_BASE_URL`, `LLM_FALLBACK_PROVIDER`, `LLM_FALLBACK_MODEL`, plus provider-specific keys.
-- **Email:** `BEEHIIV_API_KEY`, `BEEHIIV_PUBLICATION_ID`, `BEEHIIV_SUBSCRIBE_URL`, `RESEND_API_KEY`, `RESEND_FROM`, `RESEND_TO`.
+- **Email:** `RESEND_API_KEY`, `RESEND_SEGMENT_ID`, `RESEND_FROM`, `BEEHIIV_SUBSCRIBE_URL`.
 - **Cloudflare:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `PAGES_PROJECT_NAME`.
 - **Tuning:** `DEDUP_THRESHOLD`, `RANK_SOURCE_WEIGHT`, `RANK_RECENCY_HOURS`, `TOP_N`, `DIGEST_SIZE`, `MAX_PER_CATEGORY`, `FEED_CAP`, `MIN_RELEVANCE` (default 4).
 - **Site:** `SITE_URL` (used in RSS, sitemap, canonical/OG URLs), `CF_ANALYTICS_TOKEN` (optional Cloudflare Web Analytics beacon; omitted when unset).
@@ -124,7 +126,7 @@ See `.env.example`. Key groups:
 ## 8. Deployment
 
 - **Manual (local):** `python3 -m src.run` then `npx wrangler pages deploy public --project-name=naija-news --branch=main`.
-- **Automated:** `.github/workflows/digest.yml` runs daily at 01:00 UTC. Steps: install deps → run pipeline → commit digests + `published.json` → deploy to Cloudflare Pages.
+- **Automated:** `.github/workflows/digest.yml` runs daily at 01:00 UTC. Steps: install deps → run pipeline → commit digests + `published.json` → deploy to Cloudflare Pages → email the digest.
 - Requires GitHub secrets (see Owner's guide §3).
 - `permissions: contents: write` is needed for the commit step.
 
@@ -133,7 +135,7 @@ See `.env.example`. Key groups:
 - `.env` is git-ignored; never commit it.
 - Secrets live only in GitHub Actions secrets and your local `.env`.
 - The site is fully static — no server, no database, no user data collected.
-- Beehiiv/Resend handle subscriber data and unsubscribe compliance.
+- Resend (sending, unsubscribes) and Beehiiv (signup page) hold subscriber data.
 
 ## 10. Testing / dry runs
 
@@ -141,15 +143,15 @@ See `.env.example`. Key groups:
 
 Automated tests live in `tests/` (`python -m pytest`); CI also runs `ruff check src tests` on every push/PR. Dependabot opens weekly dependency PRs. To dry-run the pipeline safely:
 - `python3 -m src.run` — skips if today's digest exists.
-- `FORCE_RUN=1 OUT_DIR=/tmp/out RESEND_API_KEY= BEEHIIV_API_KEY= python3 -m src.run` — forces a full run into a scratch folder without sending email. (It still appends to `published.json`; `git checkout published.json` afterwards.)
-- To test publishing without re-running the pipeline, load `public/digest.json` and call `publish.publish_all(...)`.
+- `FORCE_RUN=1 OUT_DIR=/tmp/out python3 -m src.run` — forces a full run into a scratch folder. It never sends email. (It still appends to `published.json`; `git checkout published.json` afterwards.)
+- To test email, point `RESEND_SEGMENT_ID` at a segment that holds only your own address, then run the workflow.
 - To test the LLM fallback, unset `ANTHROPIC_API_KEY` and set `LLM_PROVIDER=anthropic`.
 
 ## 11. Known issues / future work
 
 - Technology section is force-injected from TechCabal; may be thin if TechCabal is down.
 - No RSS feed, search, dark mode, or custom domain yet (see `ROADMAP.md`).
-- Beehiiv post status is `confirmed` (publishes immediately) — change to `draft` in `publish.py` to review first.
+- Beehiiv signups are copied to the Resend segment by hand; an on-site signup form would remove that step.
 - The archive only includes digests committed to git; local runs don't persist unless committed.
 
 ## 12. Conventions
