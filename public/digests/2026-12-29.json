@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-29",
+  "fx": {
+    "usd": 1396.687031,
+    "gbp": 1784.1442951434085,
+    "eur": 1491.4906512664493,
+    "updated": "Tue, 29 Dec 2026 00:02:31 +0000",
+    "fuel": {
+      "petrol": 1160.0,
+      "diesel": null,
+      "updated": "2026-12-29",
+      "source": "median of 11 public reports, FuelTracker.ng"
+    }
+  },
+  "items": [
+    {
+      "title": "2027 Elections: Why Nigerians Should Trust INEC And Give Us A Chance – Amupitan",
+      "sources": [
+        "Channels TV",
+        "Premium Times",
+        "ThisDay"
+      ],
+      "link": "https://www.channelstv.com/2026/12/28/2027-elections-why-nigerians-should-trust-inec-and-give-us-a-chance-amupitan/",
+      "published": "2026-12-28T21:35:18+00:00",
+      "summary": "INEC Chairman Professor Joash Amupitan appealed to Nigerians to trust the commission and give it a chance to conduct credible 2027 elections, stating that INEC has taken steps to safeguard the electoral process and protect voters' mandates. He assured that INEC would treat all political parties fairly and declare winners regardless of party affiliation.",
+      "why": "Electoral commission's credibility is crucial for democratic legitimacy and public confidence in 2027 elections.",
+      "category": "Politics"
+    },
+    {
+      "title": "Imo crash: Four crew members killed, female co-pilot rescued  —  Keyamo",
+      "sources": [
+        "BusinessDay",
+        "Premium Times",
+        "Punch",
+        "Vanguard"
+      ],
+      "link": "https://www.vanguardngr.com/2026/12/imo-crash-four-crew-members-killed-female-co-pilot-rescued-keyamo/",
+      "published": "2026-12-29T06:06:32+00:00",
+      "summary": "A Ukrainian pilot and three female crew members died in an XEJet aircraft crash near Owerri's Sam Mbakwe International Cargo Airport on December 28, 2026, with the female first officer being the sole survivor. The aircraft was returning to pick up passengers including former Super Eagles captain Jay-Jay Okocha and former NNPC official Olufemi Soneye when it crashed while approaching the airport.",
+      "why": "Major aviation disaster with fatalities affects public safety and national aviation sector credibility.",
+      "category": "National"
+    },
+    {
+      "title": "FG Denies Diverting $20bn Reserves to Chagoury, Faults Misread of Economist Report",
+      "sources": [
+        "Nairametrics",
+        "Punch",
+        "ThisDay"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/29/fg-denies-diverting-20bn-reserves-to-chagoury-faults-misread-of-economist-report/",
+      "published": "2026-12-29T01:26:06+00:00",
+      "summary": "The federal government denied allegations that $20 billion in foreign reserves was diverted to businessman Gilbert Chagoury, clarifying that the figure represents the aggregate value of infrastructure and real estate projects involving private investments and external financing, not government payments. Minister Uzoka-Anite accused opposition figures of misrepresenting an Economist article to spread misinformation.",
+      "why": "Clarification of major financial allegations affects investor confidence and public trust in government fiscal management.",
+      "category": "Business"
+    },
+    {
+      "title": "Kenyan telcos sell bulk internet abroad as mobile phone growth cools at home",
+      "sources": [
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/28/kenyan-telcos-sell-bulk-internet-abroad/",
+      "published": "2026-12-28T17:12:11+00:00",
+      "summary": "Kenyan telecom operators Airtel and Telkom Kenya expanded international internet capacity sales to neighbouring countries by 9.2% in Q3 2026 after activating new undersea cables, positioning Kenya as East Africa's digital hub. Landlocked nations like Uganda, Rwanda, and South Sudan rely on Kenya's submarine cable infrastructure for global connectivity.",
+      "why": "Shows Kenya's strategic role in regional digital infrastructure and how telecom expansion affects East African internet access and trade.",
+      "category": "Technology"
+    },
+    {
+      "title": "How world leaders reacted to US attack on Cuba",
+      "sources": [
+        "Premium Times",
+        "ThisDay",
+        "Vanguard"
+      ],
+      "link": "https://www.premiumtimesng.com/foreign/935349-how-world-leaders-reacted-to-us-attack-on-cuba.html",
+      "published": "2026-12-28T21:03:49+00:00",
+      "summary": "The United States conducted an overnight military strike on Cuba, with President Trump claiming it targeted offensive drone and missile facilities in Havana. World leaders including China and Cuba's government have condemned the attack as a violation of international law, with Cuba's foreign minister ordering US diplomats to leave the island.",
+      "why": "A major geopolitical escalation involving a permanent UN Security Council member attacking a sovereign nation affects global stability and regional security dynamics.",
+      "category": "Politics"
+    },
+    {
+      "title": "BREAKING: XE Jet aircraft crashes near Owerri airport, kills one, three others missing",
+      "sources": [
+        "Nairametrics",
+        "Punch",
+        "Tribune",
+        "Vanguard"
+      ],
+      "link": "https://tribuneonlineng.com/breaking-xe-jet-aircraft-crashes-near-owerri-airport-kills-one-three-others-missing/",
+      "published": "2026-12-29T03:47:41+00:00",
+      "summary": "An Embraer ERJ-145 aircraft operated by XEJet crashed near Sam Mbakwe International Cargo Airport in Owerri on December 28, 2026, with five persons on board; one was rescued alive, one confirmed dead, and three initially unaccounted for at the time of reporting. The aircraft lost contact with air traffic control shortly after receiving landing clearance.",
+      "why": "Critical aviation incident requiring immediate emergency response and investigation into safety procedures.",
+      "category": "National"
+    },
+    {
+      "title": "MTN Nigeria to pay $540 million for MAFAB’s spectrum",
+      "sources": [
+        "Nairametrics",
+        "TechCabal",
+        "ThisDay"
+      ],
+      "link": "https://techcabal.com/2026/12/28/mtn-nigeria-acquires-mafab-spectrum/",
+      "published": "2026-12-28T11:09:32+00:00",
+      "summary": "MTN Nigeria will acquire spectrum licenses from MAFAB Communications for ₦754 billion ($539.55 million), with payments scheduled for 2026-2027, following NCC approval. The acquisition will expand MTN's 5G and broadband capacity as Nigeria's data consumption reaches record levels.",
+      "why": "This major telecom infrastructure investment directly impacts internet and mobile service quality for millions of Nigerian consumers and supports the country's digital economy.",
+      "category": "Business"
+    },
+    {
+      "title": "Trump Claims Oil Exports As Justification For Cuba Attack",
+      "sources": [
+        "Channels TV",
+        "Vanguard"
+      ],
+      "link": "https://www.channelstv.com/2026/12/29/trump-claims-oil-exports-as-justification-for-cuba-attack/",
+      "published": "2026-12-29T06:42:03+00:00",
+      "summary": "The Trump administration justified its Cuba attack partly on claims that Cuban drones threaten US oil and natural gas exports through shipping lanes in the Gulf of Mexico, though industry analysts dispute this rationale. The US is the world's top oil producer and exporter.",
+      "why": "US oil export disruptions could affect global energy prices and potentially impact Nigeria's oil revenues and economic planning.",
+      "category": "Politics"
+    },
+    {
+      "title": "NSIB Probes XEJet Crash, Promises Preliminary Report In 30 Days",
+      "sources": [
+        "Leadership",
+        "Punch",
+        "Vanguard"
+      ],
+      "link": "https://leadership.ng/nsib-probes-xejet-crash-promises-preliminary-report-in-30-days/",
+      "published": "2026-12-29T06:48:17+00:00",
+      "summary": "The Nigerian Safety Investigation Bureau (NSIB) has launched a formal investigation into the XEJet crash that killed four people, promising a preliminary report within 30 days. The investigation will examine the aircraft wreckage, air traffic control communications, maintenance records, and meteorological data to determine the cause.",
+      "why": "Official safety investigation into major aviation accident is essential for identifying systemic issues and preventing future incidents.",
+      "category": "National"
+    },
+    {
+      "title": "GCR gets foremost capital rating",
+      "sources": [
+        "Daily Trust",
+        "Leadership"
+      ],
+      "link": "https://dailytrust.com/gcr-gets-foremost-capital-rating/",
+      "published": "2026-12-29T06:05:35+00:00",
+      "summary": "Foremost Capital Limited, a Nigerian asset and wealth management firm, has received Management Quality ratings of MQ3(NG) and BBB(NG)(mq) from GCR Ratings, Africa's leading rating agency. The ratings assess the firm's governance, risk management, and operational practices, complementing its earlier BBB+ corporate rating from DataPro.",
+      "why": "Independent validation of a major Nigerian financial services firm's operational standards strengthens investor confidence in the asset management sector.",
+      "category": "Business"
+    }
+  ]
+}
