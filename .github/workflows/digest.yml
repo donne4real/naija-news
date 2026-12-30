@@ -54,6 +54,7 @@ jobs:
           FUEL_LIVE: ${{ vars.FUEL_LIVE }}
           CF_ANALYTICS_TOKEN: ${{ secrets.CF_ANALYTICS_TOKEN }}
           BEEHIIV_SUBSCRIBE_URL: ${{ secrets.BEEHIIV_SUBSCRIBE_URL }}
+          TURNSTILE_SITE_KEY: ${{ secrets.TURNSTILE_SITE_KEY }}
         run: python -m src.run
 
       - name: Commit daily digest to archive
@@ -68,6 +69,26 @@ jobs:
             git pull --rebase --autostash -q
             git push
           fi
+
+      # the signup form runs on Cloudflare (functions/), which only sees settings saved before a deploy
+      - name: Update signup form settings
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          RESEND_SEGMENT_ID: ${{ secrets.RESEND_SEGMENT_ID }}
+          RESEND_FROM: ${{ secrets.RESEND_FROM }}
+          TURNSTILE_SECRET_KEY: ${{ secrets.TURNSTILE_SECRET_KEY }}
+        run: |
+          if [ -z "$TURNSTILE_SECRET_KEY" ]; then
+            echo "Signup form is not set up (no TURNSTILE_SECRET_KEY)"
+            exit 0
+          fi
+          file="$RUNNER_TEMP/signup.json"
+          trap 'rm -f "$file"' EXIT
+          jq -n '{RESEND_API_KEY: env.RESEND_API_KEY, RESEND_SEGMENT_ID: env.RESEND_SEGMENT_ID, RESEND_FROM: env.RESEND_FROM, TURNSTILE_SECRET_KEY: env.TURNSTILE_SECRET_KEY}' > "$file"
+          npx --yes wrangler@3.90.0 pages secret bulk "$file" --project-name=naija-news
 
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3

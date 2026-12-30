@@ -41,9 +41,9 @@ Run every `gh` command from the repo folder (`naija-news`). `gh secret set NAME`
 
 ## 3. Email subscribers (decide first, then ~30 min)
 
-The homepage shows a "Subscribe to the daily email" link when `BEEHIIV_SUBSCRIBE_URL` is set. The digest itself is sent through Resend (free for up to 1,000 contacts).
+The homepage shows a signup form once the two Turnstile keys are set. The digest itself is sent through Resend (free for up to 1,000 contacts).
 
-1. **Signup page:** copy your Beehiiv publication's public subscribe page URL and run `gh secret set BEEHIIV_SUBSCRIBE_URL`.
+1. **Bot check for the form:** in Cloudflare, open **Turnstile**, add a widget for your domain (Managed mode), then run `gh secret set TURNSTILE_SITE_KEY` and `gh secret set TURNSTILE_SECRET_KEY`.
 2. **Resend:** add and verify a sending domain, create a segment, and add **only your own address** to it. Create an API key with **full access**.
 3. Save the settings:
    ```bash
@@ -52,7 +52,7 @@ The homepage shows a "Subscribe to the daily email" link when `BEEHIIV_SUBSCRIBE
    gh secret set RESEND_FROM         # e.g. Naija News <digest@mail.yourdomain.com>
    ```
 4. **Test:** run the workflow with **rerender** unticked. If today's digest has not been emailed yet, it is sent to the segment.
-5. When the test looks right, add your subscribers to the segment. Copy new Beehiiv signups across from time to time.
+5. When the test looks right, add your subscribers to the segment. New people join through the form.
 6. Check the newsletter rules where your readers are (NDPR in Nigeria; CAN-SPAM, which asks for a postal address, or GDPR elsewhere). Resend handles the unsubscribe link.
 
 ---
@@ -63,5 +63,5 @@ The homepage shows a "Subscribe to the daily email" link when `BEEHIIV_SUBSCRIBE
 - [ ] Share the homepage link in WhatsApp/X: the green OG preview image appears
 - [ ] `/feed.xml` and `/sitemap.xml` use the new domain
 - [ ] Analytics shows your own visit
-- [ ] Subscribe link opens your signup page
+- [ ] Signing up with your own address sends a confirmation email
 - [ ] Tomorrow morning: the scheduled run succeeded (GitHub -> Actions)

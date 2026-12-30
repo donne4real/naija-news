@@ -33,7 +33,7 @@ The daily run sets the petrol price in `data/fuel.json` to the median of the las
 To set prices by hand, set the repository variable `FUEL_LIVE` to `0` (otherwise the next daily run replaces them) and edit `data/fuel.json` (`petrol`, `diesel` in NGN/litre, `updated` as YYYY-MM-DD, optional `source`). The strip is hidden while values are empty or older than 45 days (`FUEL_MAX_AGE_DAYS`). Env vars `FUEL_PETROL_NGN`, `FUEL_DIESEL_NGN`, `FUEL_UPDATED` override the file.
 
 ## Configure GitHub Actions secrets
-`LLM_PROVIDER`, `LLM_API_KEY`, `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `SITE_URL`. Optional: `LLM_MODEL`, `LLM_FALLBACK_PROVIDER`, `GEMINI_API_KEY`, `BEEHIIV_*`, `RESEND_*`, `CF_ANALYTICS_TOKEN`; see `.github/workflows/digest.yml` for the full list.
+`LLM_PROVIDER`, `LLM_API_KEY`, `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `SITE_URL`. Optional: `LLM_MODEL`, `LLM_FALLBACK_PROVIDER`, `GEMINI_API_KEY`, `BEEHIIV_*`, `RESEND_*`, `TURNSTILE_*`, `CF_ANALYTICS_TOKEN`; see `.github/workflows/digest.yml` for the full list.
 
 ## Documentation
 See `docs/`: [README](docs/README.md) · [User guide](docs/user-guide.md) · [Owner's guide](docs/owner-guide.md) · [Developer guide](docs/developer-guide.md).
