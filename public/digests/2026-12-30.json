@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-30",
+  "fx": {
+    "usd": 1393.185855,
+    "gbp": 1777.7166279185499,
+    "eur": 1483.8679959697004,
+    "updated": "Wed, 30 Dec 2026 00:02:32 +0000",
+    "fuel": {
+      "petrol": 1160.0,
+      "diesel": null,
+      "updated": "2026-12-30",
+      "source": "median of 14 public reports, FuelTracker.ng"
+    }
+  },
+  "items": [
+    {
+      "title": "2027: Appeal Court Dashes Adebutu, PDP’s Hope, Reverses Order Directing Recognition",
+      "sources": [
+        "Premium Times",
+        "ThisDay",
+        "Tribune"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/30/2027-appeal-court-dashes-adebutu-pdps-hope-reverses-order-directing-recognition/",
+      "published": "2026-12-30T02:40:13+00:00",
+      "summary": "Nigeria's Court of Appeal reversed a Federal High Court decision and sided with INEC, ruling that PDP governorship candidate Oladipupo Adebutu was not lawfully nominated for the 2027 Ogun State election because his name was absent from the party's membership register submitted 21 days before the primary. Adebutu and the PDP have vowed to appeal the decision at the Supreme Court.",
+      "why": "Determines whether a major opposition party candidate can contest the 2027 Ogun State governorship election, affecting electoral competition and democratic participation.",
+      "category": "Politics"
+    },
+    {
+      "title": "Gas Explosion Kills Three At Panel Beater’s Workshop In Niger",
+      "sources": [
+        "Channels TV",
+        "Daily Trust",
+        "Punch"
+      ],
+      "link": "https://www.channelstv.com/2026/12/29/gas-explosion-kills-three-at-panel-beaters-workshop-in-niger/",
+      "published": "2026-12-29T20:30:58+00:00",
+      "summary": "A gas cylinder explosion at a welding workshop in Minna, Niger State killed three people including a panel beater known as 9-9 and two apprentices, with the incident occurring during welding activities and causing extensive damage to vehicles and nearby properties. The fire service confirmed the explosion and investigations into the circumstances are ongoing.",
+      "why": "Highlights workplace safety risks in welding and industrial settings across Nigeria and the need for improved safety protocols.",
+      "category": "National"
+    },
+    {
+      "title": "Local refineries receive 182.5m barrels of crude in 2026 — NUPRC",
+      "sources": [
+        "Nairametrics",
+        "Vanguard"
+      ],
+      "link": "https://www.vanguardngr.com/2026/12/local-refineries-receive-182-5m-barrels-of-crude-in-2026-nuprc/",
+      "published": "2026-12-30T06:11:44+00:00",
+      "summary": "Nigeria's local refineries received 182.5 million barrels of crude oil in 2026 under the Domestic Crude Supply Obligation, with Dangote Refinery accounting for 98 percent, while domestic crude supply compliance improved to 86 percent and oil production peaked at 1.91 million barrels per day. The NUPRC aims to achieve 2 million barrels per day production in 2027.",
+      "why": "Shows progress in Nigeria's oil production recovery and domestic refining capacity, critical for revenue generation and energy security.",
+      "category": "Business"
+    },
+    {
+      "title": "Nigeria’s data centres form coalition before January 1 CBN deadline",
+      "sources": [
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/",
+      "published": "2026-12-28T17:51:24+00:00",
+      "summary": "Nigeria's data centre and digital infrastructure providers have formed a coalition to support financial institutions ahead of the CBN's January 1, 2027 deadline requiring localisation of payment transaction data. The coalition comprises 15 organizations and aims to demonstrate that domestic facilities can securely handle banks' critical workloads.",
+      "why": "Critical deadline for financial data sovereignty affects all Nigerian banks and payment systems, with implications for data security and operational continuity.",
+      "category": "Technology"
+    },
+    {
+      "title": "Shettima: Tinubu determined to end insecurity in Sokoto",
+      "sources": [
+        "Channels TV",
+        "Daily Trust"
+      ],
+      "link": "https://dailytrust.com/shettima-tinubu-determined-to-end-insecurity-in-sokoto/",
+      "published": "2026-12-30T04:36:09+00:00",
+      "summary": "Vice President Kashim Shettima addressed an APC rally in Sokoto, reaffirming President Tinubu's commitment to ending insecurity in the North-West region through relentless federal efforts against banditry. Senior political figures including Governors Zulum and Aliyu called for national unity and support for Tinubu's re-election to consolidate ongoing reforms.",
+      "why": "Reflects government's security strategy and political positioning ahead of 2027 elections in a critical region affected by banditry.",
+      "category": "Politics"
+    },
+    {
+      "title": "Ooni of Ife meets OAUTHC doctors over strike",
+      "sources": [
+        "Punch",
+        "Vanguard"
+      ],
+      "link": "https://www.vanguardngr.com/2026/12/ooni-of-ife-meets-oauthc-doctors-over-strike/",
+      "published": "2026-12-30T07:34:26+00:00",
+      "summary": "The Ooni of Ile-Ife intervened in an indefinite strike by resident doctors at Obafemi Awolowo University Teaching Hospitals Complex, donating N1 million to an assaulted doctor and appealing for dialogue to protect patients. The doctors' strike was triggered by the alleged assault of a colleague by security personnel on December 24.",
+      "why": "A traditional ruler's intervention in a healthcare workers' dispute demonstrates efforts to resolve labour conflicts affecting patient care in a major teaching hospital.",
+      "category": "National"
+    },
+    {
+      "title": "Ogun Assembly passes N2.086 trillion 2027 budget, adjusts allocations for six agencies",
+      "sources": [
+        "Channels TV",
+        "Nairametrics"
+      ],
+      "link": "https://nairametrics.com/2026/12/30/ogun-assembly-passes-n2-086-trillion-2027-budget-adjusts-allocations-for-six-agencies/",
+      "published": "2026-12-30T06:05:35+00:00",
+      "summary": "The Ogun State House of Assembly passed the state's N2.086 trillion 2027 Appropriation Bill, approving adjustments to recurrent and capital expenditure allocations for six government agencies. The budget details the state's spending priorities and funding sources for the upcoming fiscal year.",
+      "why": "Reflects state-level fiscal planning and budget priorities for Ogun State's development and service delivery in 2027.",
+      "category": "Business"
+    },
+    {
+      "title": "INEC issues presidential election notice",
+      "sources": [
+        "Channels TV",
+        "Punch"
+      ],
+      "link": "https://punchng.com/inec-issues-presidential-election-notice/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-30T04:00:05+00:00",
+      "summary": "The Independent National Electoral Commission published the Notice of Poll confirming that the 2027 presidential and National Assembly elections will hold on January 16, 2027, with voting commencing at 8:30 am. Only registered voters with valid Permanent Voter Cards are eligible to participate.",
+      "why": "Critical electoral information establishing the official date and procedures for Nigeria's 2027 presidential elections.",
+      "category": "Politics"
+    },
+    {
+      "title": "Reps seek medical, financial aid for stampede victims",
+      "sources": [
+        "Daily Trust",
+        "Punch"
+      ],
+      "link": "https://punchng.com/reps-seek-medical-financial-aid-for-stampede-victims/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2026-12-30T01:26:04+00:00",
+      "summary": "The House of Representatives passed a motion urging the Federal Government to provide medical, financial and material assistance to victims of recent stampedes during rice distribution in Cross River, Bauchi and Ebonyi states that killed several people including women and children. Lawmakers called for strengthened crowd management and emergency response mechanisms nationwide.",
+      "why": "Addresses urgent humanitarian crisis and systemic public safety failures affecting vulnerable Nigerians during festive season.",
+      "category": "National"
+    },
+    {
+      "title": "Dangote Cement Trains 100 Machinery Specialists in Africa’s Industrialisation Drive",
+      "sources": [
+        "Leadership",
+        "ThisDay"
+      ],
+      "link": "https://www.thisdaylive.com/2026/12/30/dangote-cement-trains-100-machinery-specialists-in-africas-industrialisation-drive/",
+      "published": "2026-12-30T02:49:23+00:00",
+      "summary": "Dangote Cement Plc graduated 100 Heavy Earth-Moving Machinery specialists from a six-month training programme at its Obajana academy as part of its industrialisation drive and Vision 2030 strategy targeting $150 billion enterprise value. The training equipped participants with technical skills for mining and industrial operations across Africa.",
+      "why": "Demonstrates private sector investment in skills development and industrial capacity-building relevant to Nigeria's economic diversification.",
+      "category": "Business"
+    }
+  ]
+}
