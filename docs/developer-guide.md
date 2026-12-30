@@ -88,12 +88,13 @@ naija-news/
 7. `enrich.fetch_many()` fetches article text for each candidate in parallel; blocked/paywalled pages are detected and fall back to the feed snippet.
 8. `summarize.summarize()` calls the LLM; falls back to snippets.
 9. `filter_quality()` drops clickbait and stories below `MIN_RELEVANCE` (skipped if it would remove most stories).
-10. `balance()` picks round-robin across categories (up to `MAX_PER_CATEGORY` each, total `DIGEST_SIZE`; no backfill past the cap). If every LLM failed, the category cap is lifted. With fewer than `MIN_DIGEST_STORIES` (default 5) the run exits with an error before writing anything.
-11. `fx.get_rates()`.
-12. `render.render_all()` writes `index.html`, `digests/{date}.html`, `archive.html`, `digest.json`, `feed.xml`, `sitemap.xml`, `robots.txt`, `404.html`, `search.html` and copies `static/` (OG image).
-13. Record new links in `published.json` (only after a successful render).
-14. Deploy (via workflow) to Cloudflare Pages.
-15. Email the digest (via workflow, `python -m src.publish`).
+10. `summarize.find_same_event()` asks the LLM which finished stories report the same event, and `merge_same_event()` keeps the most complete, up-to-date one with all sources. If the check fails, the digest goes ahead without it. `drop_near_duplicates()` then compares wording. Dropped same-event links are also saved in `published.json`.
+11. `balance()` picks round-robin across categories (up to `MAX_PER_CATEGORY` each, total `DIGEST_SIZE`; no backfill past the cap). If every LLM failed, the category cap is lifted. With fewer than `MIN_DIGEST_STORIES` (default 5) the run exits with an error before writing anything.
+12. `fx.get_rates()`.
+13. `render.render_all()` writes `index.html`, `digests/{date}.html`, `archive.html`, `digest.json`, `feed.xml`, `sitemap.xml`, `robots.txt`, `404.html`, `search.html` and copies `static/` (OG image).
+14. Record new links in `published.json` (only after a successful render).
+15. Deploy (via workflow) to Cloudflare Pages.
+16. Email the digest (via workflow, `python -m src.publish`).
 
 ## 5. Dedup & ranking (`src/dedup.py`)
 

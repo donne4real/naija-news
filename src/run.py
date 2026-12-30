@@ -86,6 +86,23 @@ def drop_near_duplicates(items, min_shared=3, min_jaccard=0.25, vectors=None):
     return kept
 
 
+def merge_same_event(items, groups):
+    """Keep one report per event, at the best rank any of its reports had.
+
+    `groups` is [(positions, position to keep)]. The other reports' links go in `_also`
+    so they can be remembered and not come back as news the next day.
+    """
+    out = list(items)
+    for members, keep in groups:
+        kept = items[keep]
+        kept["sources"] = sorted({s for n in members for s in items[n]["sources"]})
+        kept["_also"] = [items[n]["link"] for n in members if n != keep]
+        for n in members:
+            out[n] = None
+        out[members[0]] = kept
+    return [it for it in out if it is not None]
+
+
 def balance(items, cap, per_cat):
     """Round-robin across categories with a hard per-category cap (no backfill by design)."""
     balanced, links = [], set()
@@ -187,6 +204,13 @@ def main():
     summarized, dropped = filter_quality(summarized, env_int("MIN_RELEVANCE", 4))
     log.info(f"[run] quality filter dropped {dropped} stories")
 
+    if llm_ok:
+        groups = summarize.find_same_event(summarized)
+        for members, keep in groups:
+            log.info(f"[run] same event: kept {summarized[keep]['title']!r}, dropped "
+                     f"{[summarized[n]['title'] for n in members if n != keep]}")
+        summarized = merge_same_event(summarized, groups)
+
     before = len(summarized)
     vecs = embed.embed_texts([f"{it.get('title', '')}. {it.get('summary', '')}" for it in summarized])
     summarized = drop_near_duplicates(summarized, vectors=vecs)
@@ -197,6 +221,8 @@ def main():
     per_cat = env_int("MAX_PER_CATEGORY", 3) if llm_ok else size
     summarized, counts = balance(summarized, size, per_cat)
     log.info(f"[run] balanced to {len(summarized)} items: { {c: n for c, n in counts.items() if n} }")
+
+    also_links = [link for it in summarized for link in it.pop("_also", [])]
 
     # fail before writing anything: the live site stays as is and the backup run can retry
     minimum = env_int("MIN_DIGEST_STORIES", 5)
@@ -214,7 +240,7 @@ def main():
 
     # record published links only after a successful render, so a crash
     # earlier in the run does not permanently burn these stories
-    new_links = [it.get("link") for it in summarized if it.get("link")]
+    new_links = [it.get("link") for it in summarized if it.get("link")] + also_links
     seen.update(new_links)
     try:
         save_seen(seen_path, seen)
