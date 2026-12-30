@@ -38,6 +38,7 @@ GitHub sometimes starts scheduled jobs 5–20 minutes late; that's normal. The d
 | `CLOUDFLARE_ACCOUNT_ID` | Cloudflare dashboard, right sidebar | `.env` + GitHub secret |
 | `PAGES_PROJECT_NAME` | — (set to `naija-news`) | `.env` + GitHub secret |
 | `BEEHIIV_SUBSCRIBE_URL` | your publication's subscribe page | `.env` + GitHub secret |
+| `TURNSTILE_SITE_KEY` / `TURNSTILE_SECRET_KEY` | Cloudflare → Turnstile → your widget (bot check on the signup form) | GitHub secret |
 | `RESEND_API_KEY` (full access) / `RESEND_SEGMENT_ID` / `RESEND_FROM` | resend.com → API keys / Audience → Segments / your verified domain | `.env` + GitHub secret |
 
 Tuning vars (optional, defaults shown): `DEDUP_THRESHOLD=0.45`, `RANK_SOURCE_WEIGHT=2`, `RANK_RECENCY_HOURS=48`, `TOP_N=24`, `DIGEST_SIZE=15`, `MAX_PER_CATEGORY=3`, `FEED_CAP=30`, `MIN_RELEVANCE=4` (stories the AI scores below this for Nigerian relevance, plus clickbait, are dropped).
@@ -110,7 +111,7 @@ CLOUDFLARE_API_TOKEN=... CLOUDFLARE_ACCOUNT_ID=... npx wrangler pages deploy pub
 - **Technology section** is force-injected from TechCabal; if TechCabal is down, the section may be thin.
 - **Exchange rates** are indicative reference rates, not bank quotes.
 - **Email** goes out through Resend after each morning's deploy, to everyone in the segment. If it fails, the run turns red and GitHub emails you; the backup run tries again.
-- **New signups must be copied by hand** from Beehiiv (the signup page) to the Resend segment. Unsubscribes are handled by Resend, so never re-add someone who has unsubscribed.
+- **New signups** go from the homepage form straight into the Resend segment once the person confirms by email. Unsubscribes are handled by Resend, so never re-add someone by hand who has unsubscribed.
 
 ## 8. Maintenance to-do
 

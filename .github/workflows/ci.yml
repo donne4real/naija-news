@@ -22,3 +22,8 @@ jobs:
         run: ruff check src tests
       - name: Run unit tests
         run: pytest -v
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+      - name: Test the signup form
+        run: node --test tests/js/*.test.mjs

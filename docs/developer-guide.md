@@ -75,7 +75,13 @@ naija-news/
 - `python -m src.publish` runs as its own workflow step after the deploy and sends today's saved digest JSON as a Resend broadcast (`POST /broadcasts`, `send: true`) to `RESEND_SEGMENT_ID`.
 - Before sending it lists existing broadcasts and stops if one named `Naija News Digest {date}` exists, so reruns never send twice. If that check fails, nothing is sent.
 - Any failure exits non-zero, after the site is already live. Rebuild-only runs skip the step. Without `RESEND_API_KEY` it does nothing.
-- Beehiiv only hosts the signup page (`BEEHIIV_SUBSCRIBE_URL`); its sending API needs a paid plan.
+
+### Signup form (`functions/api/`, `signup/lib.js`)
+- Cloudflare Pages Functions, deployed with the site. The homepage shows the form when `TURNSTILE_SITE_KEY` is set, otherwise the `BEEHIIV_SUBSCRIBE_URL` link.
+- `POST /api/subscribe` checks Turnstile and emails a signed link that expires in about 48 hours (at most one email per address per hour). It adds nobody.
+- `GET /api/confirm` shows a button, since mail scanners open links; `POST /api/confirm` adds the address to the Resend segment, or re-subscribes it.
+- The workflow copies the `RESEND_*` and `TURNSTILE_SECRET_KEY` secrets to the Pages project before each deploy.
+- Tests: `node --test tests/js/*.test.mjs` (Node 24).
 
 ## 4. Pipeline (`src/run.py`)
 
@@ -117,7 +123,7 @@ naija-news/
 See `.env.example`. Key groups:
 
 - **LLM:** `LLM_PROVIDER`, `LLM_API_KEY`, `LLM_MODEL`, `LLM_BASE_URL`, `LLM_FALLBACK_PROVIDER`, `LLM_FALLBACK_MODEL`, plus provider-specific keys.
-- **Email:** `RESEND_API_KEY`, `RESEND_SEGMENT_ID`, `RESEND_FROM`, `BEEHIIV_SUBSCRIBE_URL`.
+- **Email:** `RESEND_API_KEY`, `RESEND_SEGMENT_ID`, `RESEND_FROM`, `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`, `BEEHIIV_SUBSCRIBE_URL` (link shown until Turnstile is set).
 - **Cloudflare:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `PAGES_PROJECT_NAME`.
 - **Tuning:** `DEDUP_THRESHOLD`, `RANK_SOURCE_WEIGHT`, `RANK_RECENCY_HOURS`, `TOP_N`, `DIGEST_SIZE`, `MAX_PER_CATEGORY`, `FEED_CAP`, `MIN_RELEVANCE` (default 4).
 - **Site:** `SITE_URL` (used in RSS, sitemap, canonical/OG URLs), `CF_ANALYTICS_TOKEN` (optional Cloudflare Web Analytics beacon; omitted when unset).
@@ -134,8 +140,7 @@ See `.env.example`. Key groups:
 
 - `.env` is git-ignored; never commit it.
 - Secrets live only in GitHub Actions secrets and your local `.env`.
-- The site is fully static — no server, no database, no user data collected.
-- Resend (sending, unsubscribes) and Beehiiv (signup page) hold subscriber data.
+- The site is static apart from the signup form, which stores nothing itself. Email addresses are held by Resend.
 
 ## 10. Testing / dry runs
 
@@ -151,7 +156,6 @@ Automated tests live in `tests/` (`python -m pytest`); CI also runs `ruff check 
 
 - Technology section is force-injected from TechCabal; may be thin if TechCabal is down.
 - No RSS feed, search, dark mode, or custom domain yet (see `ROADMAP.md`).
-- Beehiiv signups are copied to the Resend segment by hand; an on-site signup form would remove that step.
 - The archive only includes digests committed to git; local runs don't persist unless committed.
 
 ## 12. Conventions

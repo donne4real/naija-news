@@ -36,7 +36,7 @@ Stories are grouped into sections: **Politics, National, Sports, Business, Techn
 - a **"Read original →"** link to the source article.
 
 ### Subscribe
-If a **"Subscribe to the daily email"** button appears, click it to join the Beehiiv newsletter and get the digest in your inbox.
+Enter your email address in the box near the bottom of the home page, then press the button in the confirmation email.
 
 ### Archive
 Click **"Past roundups →"** (top right) to browse every previous daily digest.
@@ -60,7 +60,7 @@ Subscribe in any feed reader to **https://naija-news.pages.dev/feed.xml**. Each 
 
 ## 7. Getting the digest by email
 
-Subscribe via the **"Subscribe to the daily email"** button on the home page. You'll receive one email per day (usually in the morning, Nigerian time). To unsubscribe, use the link at the bottom of any email.
+Enter your address in the signup box on the home page and confirm it from the email you receive. You'll receive one email per day (usually in the morning, Nigerian time). To unsubscribe, use the link at the bottom of any email.
 
 ## 8. Feedback and corrections
 
