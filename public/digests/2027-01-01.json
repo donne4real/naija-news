@@ -1,0 +1,151 @@
+{
+  "date": "2027-01-01",
+  "fx": {
+    "usd": 1388.940184,
+    "gbp": 1763.2253102915097,
+    "eur": 1468.4028016090751,
+    "updated": "Fri, 01 Jan 2027 00:02:31 +0000",
+    "fuel": {
+      "petrol": 1160.0,
+      "diesel": null,
+      "updated": "2027-01-01",
+      "source": "median of 12 public reports, FuelTracker.ng"
+    }
+  },
+  "items": [
+    {
+      "title": "FULL TEXT: President Bola Tinubu’s New Year Address To Nigerians",
+      "sources": [
+        "BusinessDay",
+        "Channels TV",
+        "Punch",
+        "Vanguard"
+      ],
+      "link": "https://www.channelstv.com/2027/01/01/full-text-president-bola-tinubus-new-year-address-to-nigerians/",
+      "published": "2027-01-01T06:49:14+00:00",
+      "summary": "President Tinubu delivered a New Year address asserting Nigeria's economy has entered a 'golden era' with reforms yielding results, citing improved inflation, stronger foreign reserves, and $3 billion in critical minerals investment pledges. He urged citizens to stay the course with reforms and noted that 2027 is an election year with polls scheduled for January 16 and February 6.",
+      "why": "Presidential economic outlook and election timeline directly shape national policy direction and citizen expectations.",
+      "category": "Politics"
+    },
+    {
+      "title": "Sani Signs 2027 Budget into Law,  Earmarks 68% for Capital Projects",
+      "sources": [
+        "Channels TV",
+        "ThisDay"
+      ],
+      "link": "https://www.thisdaylive.com/2027/01/01/sani-signs-2027-budget-into-law-earmarks-68-for-capital-projects/",
+      "published": "2027-01-01T07:38:04+00:00",
+      "summary": "Kaduna State Governor Uba Sani signed the N990.73 billion 2027 budget allocating 68% to capital projects, with education receiving the largest sectoral share at N251.62 billion, followed by public works at N202.31 billion. The budget prioritises infrastructure, education, healthcare, and agriculture with emphasis on transparency and quarterly public reporting.",
+      "why": "State budget allocation signals development priorities and resource distribution affecting Kaduna residents' access to services.",
+      "category": "National"
+    },
+    {
+      "title": "CBN gives banks till September 2027 to move transaction data home",
+      "sources": [
+        "Nairametrics",
+        "TechCabal",
+        "ThisDay"
+      ],
+      "link": "https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/",
+      "published": "2026-12-31T22:43:32+00:00",
+      "summary": "The Central Bank of Nigeria extended the deadline for banks and payment service providers to migrate transaction data to domestic servers from January 1 to September 30, 2027, following assessments showing local data centre capacity is available but institutional readiness remains incomplete. Compliance will be verified from October 1, 2027, with sanctions applied for non-compliance.",
+      "why": "Data localisation affects financial system security, operational costs for banks, and Nigeria's digital sovereignty.",
+      "category": "Business"
+    },
+    {
+      "title": "2026 in review: What did Africa actually do with AI?",
+      "sources": [
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/31/2026-in-review-what-did-africa-do-with-ai/",
+      "published": "2026-12-31T16:28:59+00:00",
+      "summary": "Africa announced major AI infrastructure projects in 2026, including data centres in Nigeria and Egypt worth over $1 billion, but widespread AI experimentation among African organizations has not yet translated into significant commercial returns or business scaling. The gap between pilot projects and actual enterprise adoption remains a key challenge for the continent's AI economy.",
+      "why": "Africa's AI infrastructure development and adoption patterns directly impact Nigeria's technological competitiveness and economic growth in the emerging AI sector.",
+      "category": "Technology"
+    },
+    {
+      "title": "VIDEO: Burna Boy honours Lagos concert victims, defends Seyi Vibez",
+      "sources": [
+        "Punch",
+        "Vanguard"
+      ],
+      "link": "https://punchng.com/video-burna-boy-honours-lagos-concert-victims-defends-seyi-vibez/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2027-01-01T07:10:07+00:00",
+      "summary": "Burna Boy paid tribute to three people who died at Seyi Vibez's recent concert at Tafawa Balewa Square and defended the artist, arguing that entertainers are often unfairly blamed for concert tragedies beyond their control. He called for unity and support within the entertainment industry during the difficult period.",
+      "why": "Highlights ongoing safety concerns at Lagos entertainment events and industry accountability questions.",
+      "category": "Entertainment"
+    },
+    {
+      "title": "Tinubu recalls Jimoh Ibrahim over Cuba remarks",
+      "sources": [
+        "Nairametrics",
+        "Punch"
+      ],
+      "link": "https://punchng.com/tinubu-recalls-jimoh-ibrahim-over-cuba-remarks/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2027-01-01T01:00:12+00:00",
+      "summary": "President Tinubu has ordered the immediate recall of Nigeria's UN Permanent Representative Jimoh Ibrahim after he made unauthorized remarks criticizing US military action against Cuba. The government clarified that Ibrahim's comments did not represent Nigeria's official position and reaffirmed Nigeria's strategic partnership with the United States.",
+      "why": "This diplomatic incident affects Nigeria's international relations and standing at the UN, with potential implications for Nigeria's foreign policy and bilateral relationships.",
+      "category": "Politics"
+    },
+    {
+      "title": "Sanwo-Olu urges Lagos residents to embrace enterprise in 2027",
+      "sources": [
+        "Punch",
+        "Vanguard"
+      ],
+      "link": "https://www.vanguardngr.com/2027/01/sanwo-olu-urges-lagos-residents-to-embrace-enterprise-in-2027/",
+      "published": "2027-01-01T06:50:15+00:00",
+      "summary": "Lagos Governor Sanwo-Olu urged residents at the 10th Greater Lagos Countdown to embrace ambition, resilience and enterprise in 2027, emphasising unity and collective commitment. The event, themed 'A Decade of Excellence', celebrated the state's tourism and creative economy while promoting the January 16 election.",
+      "why": "Governor's New Year messaging reflects state priorities and encourages civic participation in upcoming elections.",
+      "category": "National"
+    },
+    {
+      "title": "CBN projects N21.18tn fresh borrowing in 2027",
+      "sources": [
+        "Nairametrics",
+        "Punch"
+      ],
+      "link": "https://punchng.com/cbn-projects-n21-18tn-fresh-borrowing-in-2027/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2027-01-01T05:26:46+00:00",
+      "summary": "The Central Bank of Nigeria projects the Federal Government will borrow N21.18 trillion in 2027, with 80% from domestic markets and 20% from external sources, to finance a projected fiscal deficit of N22.55 trillion. The CBN warns that election spending, high debt-servicing costs, and rising wage demands could threaten fiscal sustainability, though it maintains the debt-to-GDP ratio should decline marginally to 31.69%.",
+      "why": "Nigeria's borrowing and fiscal projections directly affect inflation, currency stability, and economic growth that impact all citizens' purchasing power and employment.",
+      "category": "Business"
+    },
+    {
+      "title": "2027: Our Allegiance Must Remain Exclusively To The Constitution, CJN Tells Judges",
+      "sources": [
+        "Channels TV",
+        "Tribune"
+      ],
+      "link": "https://www.channelstv.com/2027/01/01/2027-cjn-urges-judges-to-resist-political-pressure-uphold-judicial-independence-in-new-year-message/",
+      "published": "2026-12-31T23:43:56+00:00",
+      "summary": "Chief Justice Kudirat Kekere-Ekun has urged judges and lawyers to resist political pressure and maintain judicial independence ahead of the 2027 general elections, emphasizing that allegiance must remain exclusively to the Constitution and law. She warned against improper approaches to judges and cautioned lawyers against abusing court processes for political ends.",
+      "why": "Judicial independence during elections is critical to Nigeria's democratic credibility and the legitimacy of electoral outcomes that determine national leadership.",
+      "category": "Politics"
+    },
+    {
+      "title": "FCCPC invites Seyi Vibez, Asake concert organisers over alleged consumer rights violations",
+      "sources": [
+        "Nairametrics",
+        "ThisDay"
+      ],
+      "link": "https://nairametrics.com/2026/12/31/fccpc-invites-seyi-vibez-asake-concert-organisers-over-alleged-consumer-rights-violations/",
+      "published": "2026-12-31T12:39:01+00:00",
+      "summary": "The Federal Competition and Consumer Protection Commission has invited organisers of concerts by Seyi Vibez and Asake to explain alleged violations of consumer protection laws. The investigation follows reported issues with consumer services at these events.",
+      "why": "Regulatory action on major entertainment events affects consumer rights and industry standards in Nigeria's growing concert sector.",
+      "category": "National"
+    },
+    {
+      "title": "Nigerian stocks closes 2026 at record N230.24 trillion after N1.31 trillion final-day gain",
+      "sources": [
+        "Leadership",
+        "Nairametrics"
+      ],
+      "link": "https://nairametrics.com/2026/12/31/nigerian-stocks-closes-2026-at-record-n230-24-trillion-after-n1-31-trillion-final-day-gain/",
+      "published": "2026-12-31T18:01:00+00:00",
+      "summary": "The Nigerian Exchange Limited closed 2026 with equities market capitalisation reaching a record N230.24 trillion, gaining N1.31 trillion (0.57%) on the final trading day of the year.",
+      "why": "Stock market performance signals investor confidence and economic health, affecting savings, pensions, and investment returns for millions of Nigerians.",
+      "category": "Business"
+    }
+  ]
+}
