@@ -1,0 +1,188 @@
+{
+  "date": "2027-01-02",
+  "fx": {
+    "usd": 1388.621653,
+    "gbp": 1762.0626356168136,
+    "eur": 1466.5760355960738,
+    "updated": "Sat, 02 Jan 2027 00:02:31 +0000",
+    "fuel": {
+      "petrol": 1160.0,
+      "diesel": null,
+      "updated": "2027-01-02",
+      "source": "median of 12 public reports, FuelTracker.ng"
+    }
+  },
+  "items": [
+    {
+      "title": "Morning recap: US, Israel strike Iran, US protest precedes Jimoh Ibrahim’s recall, other top stories",
+      "sources": [
+        "Punch"
+      ],
+      "link": "https://punchng.com/morning-recap-us-israel-strike-iran-us-protest-precedes-jimoh-ibrahims-recall-other-top-stories/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2027-01-02T08:28:13+00:00",
+      "summary": "The US and Israel launched fresh military strikes against Iran on January 1-2, 2027, prompting President Trump to warn Tehran against retaliation. Nigeria's UN Permanent Representative Jimoh Ibrahim was recalled to Abuja after a US cabinet official protested his comments condemning US military action against Cuba, citing the UN Charter.",
+      "why": "Nigeria's diplomatic position at the UN and its relationship with the US administration directly affect the country's international standing and foreign policy.",
+      "category": "Politics"
+    },
+    {
+      "title": "Iranian missile strikes force Israelis into underground shelters",
+      "sources": [
+        "Punch",
+        "Vanguard"
+      ],
+      "link": "https://punchng.com/iranian-missile-strikes-force-israelis-into-underground-shelters/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2027-01-02T07:27:07+00:00",
+      "summary": "Iran fired missiles at Israel in response to US-Israeli strikes, forcing Tel Aviv residents into bomb shelters early Saturday. Despite the air raid sirens, some Israelis maintained their resilience by organizing underground parties, while Israeli Prime Minister Gadi Eisenkot stated the joint operation targeted Iran's nuclear and military capabilities.",
+      "why": "Escalating US-Iran-Israel military conflict has regional security implications affecting global stability and oil markets.",
+      "category": "National"
+    },
+    {
+      "title": "Ilechukwu Confident Rangers Will Revive Title Defence After Mid-season Slump",
+      "sources": [
+        "Complete Sports",
+        "ThisDay"
+      ],
+      "link": "https://www.thisdaylive.com/2027/01/02/ilechukwu-confident-rangers-will-revive-title-defence-after-mid-season-slump/",
+      "published": "2027-01-02T01:29:21+00:00",
+      "summary": "Enugu Rangers head coach Fidelis Ilechukwu expressed confidence that the reigning NPFL champions can recover from consecutive defeats and reclaim the title lead when the season resumes in February, citing the need for rest and strategic mid-season signings. Rangers currently sit third on 35 points, level with Rivers United and one point behind leaders Kano Pillars.",
+      "why": "Tracks progress of Nigeria's defending football champions as the league enters its decisive second half.",
+      "category": "Sports"
+    },
+    {
+      "title": "Oil Makes Year-end Twist: Brent Jumps 7% to $90 on Trump’s Iran Strike Fears",
+      "sources": [
+        "Leadership"
+      ],
+      "link": "https://leadership.ng/oil-makes-year-end-twist-brent-jumps-7-to-90-on-trumps-iran-strike-fears/",
+      "published": "2027-01-02T07:31:12+00:00",
+      "summary": "Brent crude oil jumped 7.1% to $90.33 per barrel on December 31, 2026, driven by fears of US strikes on Iran, capping oil's strongest annual rally since 2021 with a 48% yearly gain. The US and Israel subsequently launched military strikes on Iran on January 1-2, 2027, affecting global oil markets and Nigeria's petroleum revenues.",
+      "why": "Oil price volatility directly impacts Nigeria's government revenues, foreign exchange earnings, and economic stability as Africa's largest oil producer.",
+      "category": "Business"
+    },
+    {
+      "title": "Why the UK has become the cheapest Western testing ground for African startups",
+      "sources": [
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/31/uk-african-startups/",
+      "published": "2026-12-31T15:41:02+00:00",
+      "summary": "The UK is increasingly replacing Delaware as the preferred foreign registration hub for African startups due to lower costs (£100 to register, £13 to close) and growing European capital availability, with 47% of UK-linked African tech companies maintaining active operations there compared to 3% of US-registered firms.",
+      "why": "Shift in African startup infrastructure preferences affects where Nigerian founders establish international operations and access capital.",
+      "category": "Technology"
+    },
+    {
+      "title": "US, Israel launch joint strikes on Iran, raise fears of wider war",
+      "sources": [
+        "Vanguard"
+      ],
+      "link": "https://www.vanguardngr.com/2027/01/us-israel-launch-joint-strikes-on-iran-raise-fears-of-wider-war/",
+      "published": "2027-01-02T07:11:46+00:00",
+      "summary": "The United States and Israel launched coordinated military strikes against Iran targeting military commanders, missile sites, and air defenses, prompting Iranian retaliatory strikes and escalating Middle East tensions. President Trump justified the operation as necessary to prevent Iran from acquiring nuclear weapons and cited 47 years of Iranian attacks on American interests.",
+      "why": "Regional military escalation affects global oil prices, which directly impacts Nigeria's crude oil revenues and foreign exchange earnings.",
+      "category": "Other"
+    },
+    {
+      "title": "The real cost and risk of Nigeria’s new state police",
+      "sources": [
+        "Nairametrics"
+      ],
+      "link": "https://nairametrics.com/2027/01/02/the-real-cost-and-risk-of-nigerias-new-state-police/",
+      "published": "2027-01-02T07:30:22+00:00",
+      "summary": "An analysis examines the implications of President Tinubu's signing of the State Police Act, which moves policing from the Exclusive List to the Concurrent List, allowing states to establish their own police forces—a fundamental shift in how coercion is organized in Nigeria. The piece highlights concerns about police training standards and capacity, noting Nigeria has only 371,000 police for over 200 million people against a UN benchmark of 1:450.",
+      "why": "State police implementation represents a major constitutional and security reform with long-term consequences for law enforcement, governance, and public safety across Nigeria.",
+      "category": "Politics"
+    },
+    {
+      "title": "Iran confirms former nuclear negotiator Saeed Jalili killed in strikes",
+      "sources": [
+        "Punch",
+        "Vanguard"
+      ],
+      "link": "https://www.vanguardngr.com/2027/01/iran-confirms-former-nuclear-negotiator-saeed-jalili-killed-in-strikes/",
+      "published": "2027-01-02T07:23:54+00:00",
+      "summary": "Iran's state television confirmed that Saeed Jalili, a former chief nuclear negotiator and three-time presidential candidate, was killed in US-Israeli airstrikes on Saturday at age 61. Jalili, who served as a representative of Iran's Supreme Leader on the Supreme National Security Council, was known for his hardline stance against Western nuclear agreements.",
+      "why": "Death of a senior Iranian security official signals escalation in US-Iran military confrontation with potential diplomatic and strategic consequences.",
+      "category": "National"
+    },
+    {
+      "title": "Lookman Returns To Atlético Group Training After Injury Layoff",
+      "sources": [
+        "Complete Sports",
+        "Punch"
+      ],
+      "link": "https://www.completesports.com/lookman-returns-to-atletico-group-training-after-injury-layoff/",
+      "published": "2027-01-01T16:25:41+00:00",
+      "summary": "Nigerian international Ademola Lookman returned to full team training at Atlético Madrid after nearly seven weeks recovering from a knee injury sustained while playing for the Super Eagles in November. The 29-year-old winger is now in contention for Atlético's upcoming fixture against Rayo Vallecano.",
+      "why": "Tracks recovery of a key Nigerian player in European football and his availability for club competition.",
+      "category": "Sports"
+    },
+    {
+      "title": "Nigeria’s N69.38 trillion 2027 budget only works if the revenue arrives",
+      "sources": [
+        "Nairametrics"
+      ],
+      "link": "https://nairametrics.com/2027/01/02/nigerias-n69-38-trillion-2027-budget-only-works-if-the-revenue-arrives/",
+      "published": "2027-01-02T07:22:19+00:00",
+      "summary": "President Tinubu presented Nigeria's N69.38 trillion 2027 budget to the National Assembly, projecting N41.03 trillion in revenue against N28.35 trillion deficit, based on assumptions of $74/barrel oil and 1.9 million barrels daily output. The budget's viability depends critically on revenue collection, which fell to only 56% of target by October 2026, raising concerns about increased borrowing if oil production and revenue targets are missed.",
+      "why": "Budget execution directly affects government service delivery, inflation, and economic stability for all Nigerians.",
+      "category": "Business"
+    },
+    {
+      "title": "Why Africa’s startup funding system needs angel investors to take the first risk",
+      "sources": [
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2026/12/31/angel-investors-africa-funding-landscape/",
+      "published": "2026-12-31T14:34:42+00:00",
+      "summary": "Angel investors are critical to African startup ecosystems, providing 56% of first funding rounds and bridging the gap between founders and venture capitalists; Africa has over 5,000 individual angels and 75 active networks that have backed 620 deals over the past decade.",
+      "why": "Highlights funding mechanisms essential for African entrepreneurship and innovation ecosystem development.",
+      "category": "Technology"
+    },
+    {
+      "title": "Lagos Must Translate Population Into Votes, Sanwo-Olu Charges Residents",
+      "sources": [
+        "Leadership"
+      ],
+      "link": "https://leadership.ng/lagos-must-translate-population-into-votes-sanwo-olu-charges-residents/",
+      "published": "2027-01-02T07:27:35+00:00",
+      "summary": "Lagos Governor Babajide Sanwo-Olu urged residents to translate the state's 7 million voters into massive turnout in forthcoming elections, citing benefits Lagos has received from President Tinubu's administration including infrastructure projects, airport development, and transportation improvements. Sanwo-Olu visited Tinubu to exchange New Year greetings and reported the President was in high spirits.",
+      "why": "This reflects electoral mobilization efforts ahead of elections and highlights the political dynamics between state and federal leadership in Nigeria.",
+      "category": "Politics"
+    },
+    {
+      "title": "Iran’s supreme leader may have been hit in fresh US strikes – Trump",
+      "sources": [
+        "Punch",
+        "Vanguard"
+      ],
+      "link": "https://punchng.com/irans-supreme-leader-may-have-been-hit-in-fresh-us-strikes-trump/?utm_source=rss.punchng.com&utm_medium=web",
+      "published": "2027-01-02T07:07:47+00:00",
+      "summary": "President Trump told the New York Times that US strikes targeted a meeting involving Iran's Supreme Leader Mojtaba Khamenei and the head of Iran's Revolutionary Guards, estimating a 50-70% chance both were killed. Trump stated he is no longer interested in negotiations with Iran and wants 'victory' instead, and confirmed the use of the GBU-43 'Mother of All Bombs' in the operation.",
+      "why": "Potential death of Iran's top leadership would represent a major escalation with unpredictable consequences for Middle East stability and global security.",
+      "category": "National"
+    },
+    {
+      "title": "Everton ‘Submit Bid’ To Forest For Aina",
+      "sources": [
+        "Complete Sports",
+        "Punch"
+      ],
+      "link": "https://www.completesports.com/everton-submit-bid-to-forest-for-aina/",
+      "published": "2027-01-01T13:18:55+00:00",
+      "summary": "Everton have submitted a reported £12.5 million bid to sign Nottingham Forest's Nigerian defender Ola Aina, who has fallen down the pecking order under new manager Oliver Glasner. The 30-year-old's versatility at both full-back positions appeals to Everton manager David Moyes as the club seeks defensive depth.",
+      "why": "Covers transfer activity involving a Nigerian Premier League player in the English top flight.",
+      "category": "Sports"
+    },
+    {
+      "title": "Foreign banks inject $33 million into Kenyan units as capital deadline expires",
+      "sources": [
+        "TechCabal"
+      ],
+      "link": "https://techcabal.com/2027/01/01/foreign-parents-bail-kenya-units-bank/",
+      "published": "2027-01-01T17:56:43+00:00",
+      "summary": "Foreign parent banks injected over $33 million into their Kenyan subsidiaries before December 31 to meet Kenya's new minimum core capital requirement of $38.5 million, part of a regulatory push to consolidate the banking sector and strengthen financial stability.",
+      "why": "Kenya's banking reforms signal regional financial sector tightening that may affect Nigerian banks operating across East Africa.",
+      "category": "Business"
+    }
+  ]
+}
